@@ -76,11 +76,20 @@ function useManifest() {
 function useSubject(id?: string) {
   const [d, setD] = useState<SubjectData>();
   useEffect(() => {
-    if (id) {
-      fetch(DATA(`${id}.json`))
-        .then((r) => r.json())
-        .then(setD);
+    if (!id) {
+      setD(undefined);
+      return;
     }
+    let active = true;
+    setD(undefined);
+    fetch(DATA(`${id}.json`))
+      .then((r) => r.json())
+      .then((data) => {
+        if (active) setD(data);
+      });
+    return () => {
+      active = false;
+    };
   }, [id]);
   return d;
 }
@@ -692,6 +701,22 @@ function saveDoneStats(subjectId: string, stats: { correct: number; total: numbe
   localStorage.setItem(`sq_free_stats_${subjectId}`, JSON.stringify(stats));
 }
 
+const DIFFICULTY_MAP: Record<string, number> = {
+  easy: 1,
+  medium: 2,
+  hard: 3,
+  "1": 1,
+  "2": 2,
+  "3": 3,
+};
+
+function normalizeDifficultyValue(v: string): string {
+  if (v === "easy") return "1";
+  if (v === "medium") return "2";
+  if (v === "hard") return "3";
+  return v;
+}
+
 function FreeStudyZone({ data }: { data: SubjectData }) {
   const [activeSubTab, setActiveSubTab] = useState<"codex" | "practice" | "chapter-drill">("codex");
   const [selectedChapter, setSelectedChapter] = useState<string>("all");
@@ -708,7 +733,13 @@ function FreeStudyZone({ data }: { data: SubjectData }) {
     const base = { chapterId: "all", count: 30, difficulty: "all", random: true, includeDone: false };
     try {
       const raw = localStorage.getItem(`sq_free_cfg_${data.id}`);
-      if (raw) return { ...base, ...JSON.parse(raw) };
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (typeof parsed.difficulty === "string") {
+          parsed.difficulty = normalizeDifficultyValue(parsed.difficulty);
+        }
+        return { ...base, ...parsed };
+      }
     } catch {}
     return base;
   });
@@ -768,7 +799,10 @@ function FreeStudyZone({ data }: { data: SubjectData }) {
       pool = pool.filter((q) => q.chapterId === practiceConfig.chapterId);
     }
     if (practiceConfig.difficulty !== "all") {
-      pool = pool.filter((q) => q.difficulty === Number(practiceConfig.difficulty));
+      const targetDiff = DIFFICULTY_MAP[practiceConfig.difficulty] ?? Number(practiceConfig.difficulty);
+      if (!Number.isNaN(targetDiff)) {
+        pool = pool.filter((q) => q.difficulty === targetDiff);
+      }
     }
     return pickQuestions(pool, practiceConfig.count, practiceConfig.random);
   }, [cleanQuestions, practiceConfig, doneIds]);
@@ -881,6 +915,7 @@ function FreeStudyZone({ data }: { data: SubjectData }) {
           <FreeQuizArena
             questions={chapterDrillQuestions}
             onFinish={(score) => setChapterDrillScore(score)}
+            onQuestionDone={handleQuestionDone}
             doneIds={doneIds}
           />
         )}
@@ -1183,9 +1218,9 @@ function FreeStudyZone({ data }: { data: SubjectData }) {
                 onChange={(e) => setCfg({ difficulty: e.target.value })}
               >
                 <option value="all">Tất cả mức độ</option>
-                <option value="easy">Dễ (Easy)</option>
-                <option value="medium">Trung bình (Medium)</option>
-                <option value="hard">Nâng cao (Hard)</option>
+                <option value="1">Dễ (Easy)</option>
+                <option value="2">Trung bình (Medium)</option>
+                <option value="3">Nâng cao (Hard)</option>
               </select>
             </div>
 
@@ -1400,7 +1435,7 @@ function World() {
       </div>
 
       {worldMode === "free" ? (
-        <FreeStudyZone data={data} />
+        <FreeStudyZone key={data.id} data={data} />
       ) : (
         <>
           {lockedNotice && (
