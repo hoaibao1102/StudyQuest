@@ -108,6 +108,8 @@ export function SubjectIcon({ name, size = 24, className }: { name?: string; siz
       return <Compass size={size} className={className} />;
     case "Layers":
       return <Layers size={size} className={className} />;
+    case "Star":
+      return <Star size={size} className={className} />;
     default:
       return <BookOpen size={size} className={className} />;
   }

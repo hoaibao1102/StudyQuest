@@ -1,6 +1,6 @@
 # VNR202 — Master Question Bank
 
-> Nguồn tham khảo: bộ thẻ Quizlet "VNR" (429 thẻ). Câu hỏi được biên soạn lại, gộp trùng; câu có đáp án nguồn đáng ngờ để `needs_review`.
+> Nguồn tham khảo: bộ thẻ Quizlet "VNR" (429 thẻ). Câu hỏi được biên soạn lại, gộp trùng; câu có đáp án nguồn đáng ngờ để `needs_review`. Mỗi câu có giải thích ngắn; đáp án đã được đối chiếu lại theo giáo trình.
 
 ## VNR202-Q0001
 
@@ -118,6 +118,8 @@
 
 **Đáp án nguồn:** A — **A.** Cơ cấu kinh tế mất cân đối, lạc hậu, nghèo nàn
 
+**Giải thích nguồn:** Pháp khai thác để vơ vét tài nguyên và bóc lột sức lao động, chỉ phát triển những ngành có lợi cho chúng (mỏ, đồn điền). Kinh tế Việt Nam vì vậy mất cân đối, lạc hậu và lệ thuộc vào Pháp.
+
 ---
 
 ## VNR202-Q0007
@@ -135,6 +137,8 @@
 - D. Chiếm hữu nô lệ
 
 **Đáp án nguồn:** A — **A.** Thuộc địa, nửa phong kiến
+
+**Giải thích nguồn:** Pháp vừa biến Việt Nam thành thuộc địa, vừa giữ lại giai cấp địa chủ phong kiến làm chỗ dựa. Vì thế xã hội mang tính chất thuộc địa, nửa phong kiến.
 
 ---
 
@@ -154,6 +158,8 @@
 
 **Đáp án nguồn:** A — **A.** Toàn thể dân tộc Việt Nam với đế quốc xâm lược và phong kiến tay sai
 
+**Giải thích nguồn:** Có hai mâu thuẫn: dân tộc Việt Nam với đế quốc và tay sai, và nông dân với địa chủ. Mâu thuẫn chủ yếu, gay gắt nhất là giữa toàn thể dân tộc với đế quốc xâm lược và phong kiến tay sai.
+
 ---
 
 ## VNR202-Q0009
@@ -171,6 +177,8 @@
 - D. Dân tộc Việt Nam và đế quốc Pháp
 
 **Đáp án nguồn:** D — **D.** Dân tộc Việt Nam và đế quốc Pháp
+
+**Giải thích nguồn:** Khi Pháp đã đặt ách thống trị, mâu thuẫn dân tộc (cả dân tộc Việt Nam với đế quốc Pháp) nổi lên hàng đầu, bao trùm các mâu thuẫn giai cấp.
 
 ---
 
@@ -210,6 +218,8 @@
 
 **Đáp án nguồn:** B — **B.** Công nhân
 
+**Giải thích nguồn:** Đảng xác định giai cấp công nhân, thông qua đội tiên phong là Đảng Cộng sản, là giai cấp lãnh đạo cách mạng Việt Nam.
+
 ---
 
 ## VNR202-Q0012
@@ -227,6 +237,8 @@
 - D. Thành lập đoàn thể quần chúng
 
 **Đáp án nguồn:** A — **A.** Thành lập chính đảng của mình
+
+**Giải thích nguồn:** Giai cấp công nhân chỉ trở thành lực lượng lãnh đạo khi có chính đảng của mình để đề ra đường lối và tổ chức phong trào. Vì vậy trước hết phải thành lập Đảng Cộng sản.
 
 ---
 
@@ -246,6 +258,8 @@
 
 **Đáp án nguồn:** C — **C.** Dân chủ tư sản
 
+**Giải thích nguồn:** Việt Nam Quốc dân Đảng (1927) do Nguyễn Thái Học lãnh đạo, theo mô hình Trung Hoa Quốc dân Đảng, nên thuộc khuynh hướng dân chủ tư sản.
+
 ---
 
 ## VNR202-Q0014
@@ -263,6 +277,8 @@
 - D. Cổ vũ, thức tỉnh lòng yêu nước của nhân dân
 
 **Đáp án nguồn:** D — **D.** Cổ vũ, thức tỉnh lòng yêu nước của nhân dân
+
+**Giải thích nguồn:** Các phong trào của Phan Bội Châu, Phan Châu Trinh tuy thất bại và chưa tìm ra đường lối đúng, nhưng có tác dụng lớn trong việc cổ vũ, thức tỉnh lòng yêu nước của nhân dân.
 
 ---
 
@@ -282,6 +298,8 @@
 
 **Đáp án nguồn:** A — **A.** Phan Châu Trinh
 
+**Giải thích nguồn:** Phan Châu Trinh chủ trương cải cách, duy tân (khai dân trí, chấn dân khí, hậu dân sinh), dựa vào Pháp để cải cách. Phan Bội Châu theo con đường bạo động, cầu viện Nhật.
+
 ---
 
 ## VNR202-Q0016
@@ -299,6 +317,8 @@
 - D. Được Liên Xô, Trung Quốc trực tiếp giúp đỡ
 
 **Đáp án nguồn:** A — **A.** Có hai khuynh hướng (tư sản và vô sản) cùng tồn tại, cạnh tranh
+
+**Giải thích nguồn:** Sau Chiến tranh thế giới thứ nhất, bên cạnh khuynh hướng dân chủ tư sản xuất hiện khuynh hướng vô sản. Hai khuynh hướng cùng tồn tại và cạnh tranh giành quyền lãnh đạo.
 
 ---
 
@@ -318,6 +338,8 @@
 
 **Đáp án nguồn:** D — **D.** Thức tỉnh phong trào giải phóng dân tộc ở các nước thuộc địa, phụ thuộc
 
+**Giải thích nguồn:** Cách mạng Tháng Mười mở ra thời đại mới, còn Quốc tế Cộng sản ủng hộ cách mạng thuộc địa. Hai sự kiện này thức tỉnh phong trào giải phóng dân tộc ở các nước thuộc địa, phụ thuộc.
+
 ---
 
 ## VNR202-Q0018
@@ -336,6 +358,8 @@
 
 **Đáp án nguồn:** B — **B.** 1919
 
+**Giải thích nguồn:** Quốc tế Cộng sản (Quốc tế III) do Lênin sáng lập tháng 3/1919 tại Mátxcơva.
+
 ---
 
 ## VNR202-Q0019
@@ -353,6 +377,8 @@
 - D. Thành lập Đông Dương Cộng sản Đảng
 
 **Đáp án nguồn:** A — **A.** Tìm ra con đường cứu nước đúng đắn
+
+**Giải thích nguồn:** Công lao đầu tiên của Nguyễn Ái Quốc là tìm ra con đường cứu nước đúng đắn: con đường cách mạng vô sản. Đây là tiền đề cho mọi hoạt động sau này.
 
 ---
 
@@ -392,6 +418,8 @@
 
 **Đáp án nguồn:** A — **A.** 1919
 
+**Giải thích nguồn:** Năm 1919, Nguyễn Tất Thành gia nhập Đảng Xã hội Pháp, vì đây là đảng duy nhất ở Pháp bênh vực các dân tộc thuộc địa.
+
 ---
 
 ## VNR202-Q0022
@@ -430,6 +458,8 @@
 
 **Đáp án nguồn:** C — **C.** Đọc Sơ thảo luận cương của Lênin về vấn đề dân tộc và thuộc địa (7/1920)
 
+**Giải thích nguồn:** Tháng 7/1920, đọc Sơ thảo luận cương của Lênin, Nguyễn Ái Quốc tìm thấy con đường cứu nước. Việc bỏ phiếu tán thành Quốc tế III (12/1920) là bước chuyển về lập trường chính trị, diễn ra sau đó.
+
 ---
 
 ## VNR202-Q0024
@@ -446,6 +476,8 @@
 - C. Liên hiệp các dân tộc thuộc địa
 
 **Đáp án nguồn:** B — **B.** Quốc tế Nông dân
+
+**Giải thích nguồn:** Tháng 6/1923, Nguyễn Ái Quốc rời Pháp sang Liên Xô. Tháng 10/1923, Người dự Hội nghị Quốc tế Nông dân và được bầu vào Ban Chấp hành.
 
 ---
 
@@ -465,6 +497,8 @@
 
 **Đáp án nguồn:** B — **B.** Đại hội V Quốc tế Cộng sản
 
+**Giải thích nguồn:** Tháng 6–7/1924, Nguyễn Ái Quốc dự Đại hội V Quốc tế Cộng sản và phát biểu về vấn đề thuộc địa.
+
 ---
 
 ## VNR202-Q0026
@@ -482,6 +516,8 @@
 - D. Cao Bằng
 
 **Đáp án nguồn:** B — **B.** Quảng Châu
+
+**Giải thích nguồn:** Tháng 6/1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu (Trung Quốc), với nòng cốt là Cộng sản đoàn.
 
 ---
 
@@ -501,6 +537,8 @@
 
 **Đáp án nguồn:** A — **A.** Hội Việt Nam Cách mạng Thanh niên
 
+**Giải thích nguồn:** Hội Việt Nam Cách mạng Thanh niên ra đời tháng 6/1925 tại Quảng Châu. Ba tổ chức cộng sản ra đời năm 1929, còn Đảng Cộng sản Việt Nam ra đời năm 1930.
+
 ---
 
 ## VNR202-Q0028
@@ -518,6 +556,8 @@
 - D. Sự thành lập Hội Việt Nam Cách mạng Thanh niên
 
 **Đáp án nguồn:** D — **D.** Sự thành lập Hội Việt Nam Cách mạng Thanh niên
+
+**Giải thích nguồn:** Nguyễn Ái Quốc ví Hội Việt Nam Cách mạng Thanh niên là "quả trứng", từ đó nở ra "con chim non cộng sản", tức các tổ chức cộng sản và Đảng sau này.
 
 ---
 
@@ -537,6 +577,8 @@
 
 **Đáp án nguồn:** A — **A.** Tổ chức
 
+**Giải thích nguồn:** Hội Việt Nam Cách mạng Thanh niên đào tạo cán bộ, xây dựng cơ sở trong nước. Đó chủ yếu là sự chuẩn bị về tổ chức cho Đảng ra đời.
+
 ---
 
 ## VNR202-Q0030
@@ -554,6 +596,8 @@
 - D. Đạo đức
 
 **Đáp án nguồn:** A — **A.** Tư tưởng
+
+**Giải thích nguồn:** Báo Le Paria (Người cùng khổ) tố cáo chủ nghĩa thực dân và truyền bá chủ nghĩa Mác - Lênin vào thuộc địa. Đó là sự chuẩn bị về tư tưởng.
 
 ---
 
@@ -573,6 +617,8 @@
 
 **Đáp án nguồn:** A — **A.** Đường Kách mệnh
 
+**Giải thích nguồn:** "Đường Kách mệnh" (1927) tập hợp bài giảng cho cán bộ Hội Thanh niên, nêu những vấn đề cơ bản của cương lĩnh chính trị, chuẩn bị về tư tưởng chính trị cho việc lập Đảng.
+
 ---
 
 ## VNR202-Q0032
@@ -590,6 +636,8 @@
 - D. Chính sách bóc lột ở chính quốc và ở thuộc địa
 
 **Đáp án nguồn:** B — **B.** Cách mạng vô sản ở chính quốc và phong trào giải phóng dân tộc ở thuộc địa
+
+**Giải thích nguồn:** Nguyễn Ái Quốc ví chủ nghĩa tư bản như con đỉa có một vòi bám vào chính quốc, một vòi bám vào thuộc địa. Vì vậy cách mạng vô sản ở chính quốc và cách mạng thuộc địa phải như hai cánh của một con chim.
 
 ---
 
@@ -609,6 +657,8 @@
 
 **Đáp án nguồn:** B — **B.** Vô sản
 
+**Giải thích nguồn:** Hội Việt Nam Cách mạng Thanh niên do Nguyễn Ái Quốc sáng lập, truyền bá chủ nghĩa Mác - Lênin, nên theo khuynh hướng vô sản.
+
 ---
 
 ## VNR202-Q0034
@@ -627,6 +677,8 @@
 
 **Đáp án nguồn:** C — **C.** Là tổ chức tiền thân của Đảng Cộng sản Việt Nam
 
+**Giải thích nguồn:** Hội Việt Nam Cách mạng Thanh niên chưa phải là đảng cộng sản, nhưng là tổ chức tiền thân, chuẩn bị trực tiếp cho sự ra đời của Đảng.
+
 ---
 
 ## VNR202-Q0035
@@ -644,6 +696,8 @@
 - D. Xây dựng cơ sở trong nước
 
 **Đáp án nguồn:** C — **C.** Mở lớp huấn luyện chính trị, đào tạo cán bộ cách mạng
+
+**Giải thích nguồn:** Hoạt động chủ yếu của Hội là mở lớp huấn luyện chính trị ở Quảng Châu để đào tạo cán bộ, rồi đưa về nước hoạt động.
 
 ---
 
@@ -703,6 +757,8 @@
 
 **Đáp án nguồn:** A — **A.** Đông Dương Cộng sản Liên đoàn
 
+**Giải thích nguồn:** Hội nghị đầu năm 1930 có đại biểu Đông Dương Cộng sản Đảng, An Nam Cộng sản Đảng và Nguyễn Ái Quốc (đại diện Quốc tế Cộng sản). Đông Dương Cộng sản Liên đoàn chưa kịp dự, đến 24/2/1930 mới được chấp nhận vào Đảng.
+
 ---
 
 ## VNR202-Q0039
@@ -721,6 +777,8 @@
 
 **Đáp án nguồn:** B — **B.** Đông Dương Cộng sản Liên đoàn
 
+**Giải thích nguồn:** Ngày 24/2/1930, Đông Dương Cộng sản Liên đoàn được chấp nhận gia nhập Đảng Cộng sản Việt Nam, hoàn tất việc hợp nhất ba tổ chức cộng sản.
+
 ---
 
 ## VNR202-Q0040
@@ -738,6 +796,8 @@
 - D. Quảng Châu (Trung Quốc)
 
 **Đáp án nguồn:** C — **C.** Cửu Long, Hương Cảng (Trung Quốc)
+
+**Giải thích nguồn:** Hội nghị hợp nhất các tổ chức cộng sản họp từ 6/1 đến 7/2/1930 tại Cửu Long, Hương Cảng (Trung Quốc), do Nguyễn Ái Quốc chủ trì.
 
 ---
 
@@ -777,6 +837,8 @@
 
 **Đáp án nguồn:** A — **A.** Đảng Cộng sản Việt Nam ra đời
 
+**Giải thích nguồn:** Nguyễn Ái Quốc đánh giá việc thành lập Đảng là "bước ngoặt vô cùng quan trọng trong lịch sử cách mạng Việt Nam", chấm dứt khủng hoảng về đường lối cứu nước.
+
 ---
 
 ## VNR202-Q0043
@@ -795,6 +857,8 @@
 
 **Đáp án nguồn:** D — **D.** Đảng Cộng sản Việt Nam ra đời (1930)
 
+**Giải thích nguồn:** Nguyễn Ái Quốc viết: việc thành lập Đảng chứng tỏ giai cấp vô sản ta đã trưởng thành và đủ sức lãnh đạo cách mạng.
+
 ---
 
 ## VNR202-Q0044
@@ -812,6 +876,8 @@
 - D. Đảng Cộng sản Việt Nam được thành lập
 
 **Đáp án nguồn:** D — **D.** Đảng Cộng sản Việt Nam được thành lập
+
+**Giải thích nguồn:** Đảng Cộng sản Việt Nam ra đời (2/1930) đánh dấu khuynh hướng vô sản thắng thế, chính thức giành quyền lãnh đạo cách mạng Việt Nam.
 
 ---
 
@@ -851,6 +917,8 @@
 
 **Đáp án nguồn:** B — **B.** Đảng là đội tiên phong của giai cấp vô sản, lãnh đạo dân chúng làm cách mạng
 
+**Giải thích nguồn:** Hội nghị xác định Đảng là đội tiên phong của giai cấp vô sản, phải thu phục đa số dân cày và lãnh đạo dân chúng làm cách mạng.
+
 ---
 
 ## VNR202-Q0047
@@ -868,6 +936,8 @@
 - D. Luận cương chính trị
 
 **Đáp án nguồn:** B — **B.** Chánh cương vắn tắt và Sách lược vắn tắt
+
+**Giải thích nguồn:** Chánh cương vắn tắt và Sách lược vắn tắt (2/1930) hợp thành Cương lĩnh chính trị đầu tiên của Đảng. Luận cương chính trị là của Hội nghị tháng 10/1930.
 
 ---
 
@@ -907,6 +977,8 @@
 
 **Đáp án nguồn:** C — **C.** Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản
 
+**Giải thích nguồn:** Cương lĩnh xác định: làm "tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản". Phương án D giống Luận cương tháng 10/1930 hơn.
+
 ---
 
 ## VNR202-Q0050
@@ -924,6 +996,8 @@
 - D. Chống đế quốc
 
 **Đáp án nguồn:** D — **D.** Chống đế quốc
+
+**Giải thích nguồn:** Cương lĩnh đặt nhiệm vụ chống đế quốc, giành độc lập dân tộc lên hàng đầu. Đây là điểm khác so với Luận cương tháng 10/1930.
 
 ---
 
@@ -943,6 +1017,8 @@
 
 **Đáp án nguồn:** C — **C.** Đánh đổ đế quốc Pháp, phong kiến và tư sản phản cách mạng, làm cho nước Việt Nam độc lập, tự do
 
+**Giải thích nguồn:** Nhiệm vụ: đánh đổ đế quốc Pháp, phong kiến và tư sản phản cách mạng, làm cho nước Việt Nam hoàn toàn độc lập, tự do.
+
 ---
 
 ## VNR202-Q0052
@@ -961,6 +1037,8 @@
 
 **Đáp án nguồn:** D — **D.** Đế quốc, phong kiến và tư sản phản cách mạng
 
+**Giải thích nguồn:** Kẻ thù của cách mạng gồm đế quốc, phong kiến và tư sản phản cách mạng. Tư sản dân tộc thì được lợi dụng hoặc trung lập, không coi là kẻ thù.
+
 ---
 
 ## VNR202-Q0053
@@ -978,6 +1056,8 @@
 - D. Đảng có vững cách mạng mới thành công
 
 **Đáp án nguồn:** A — **A.** Đánh đổ đế quốc Pháp và bọn phong kiến, làm cho nước Nam hoàn toàn độc lập
+
+**Giải thích nguồn:** Đây là câu trong Chánh cương vắn tắt. B và C là quan điểm của Luận cương tháng 10/1930; D là câu trong "Đường Kách mệnh".
 
 ---
 
@@ -1017,6 +1097,8 @@
 
 **Đáp án nguồn:** C — **C.** Đảng Cộng sản Đông Dương
 
+**Giải thích nguồn:** Hội nghị Trung ương lần thứ nhất (10/1930) đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương, theo chỉ thị của Quốc tế Cộng sản.
+
 ---
 
 ## VNR202-Q0056
@@ -1034,6 +1116,8 @@
 - D. Nguyễn Văn Cừ
 
 **Đáp án nguồn:** A — **A.** Trần Phú
+
+**Giải thích nguồn:** Hội nghị tháng 10/1930 thông qua Luận cương chính trị do Trần Phú soạn thảo và bầu Trần Phú làm Tổng Bí thư.
 
 ---
 
@@ -1053,6 +1137,8 @@
 
 **Đáp án nguồn:** A — **A.** Trần Phú
 
+**Giải thích nguồn:** Trần Phú là Tổng Bí thư đầu tiên của Đảng (10/1930). Ông bị bắt và hy sinh năm 1931, để lại lời nhắn "Hãy giữ vững chí khí chiến đấu".
+
 ---
 
 ## VNR202-Q0058
@@ -1070,6 +1156,8 @@
 - D. Cho rằng cách mạng Đông Dương bỏ qua thời kỳ tư bản
 
 **Đáp án nguồn:** B — **B.** Không đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, nặng về đấu tranh giai cấp
+
+**Giải thích nguồn:** Hạn chế lớn nhất của Luận cương là không nêu được mâu thuẫn chủ yếu là dân tộc với đế quốc, nên không đặt giải phóng dân tộc lên hàng đầu mà nặng về đấu tranh giai cấp, cách mạng ruộng đất.
 
 ---
 
@@ -1089,6 +1177,8 @@
 
 **Đáp án nguồn:** A — **A.** Đặt nhiệm vụ chống đế quốc, giải phóng dân tộc lên hàng đầu
 
+**Giải thích nguồn:** Đặt chống đế quốc, giải phóng dân tộc lên hàng đầu là ưu điểm của Cương lĩnh tháng 2/1930, không phải của Luận cương. Ba ý còn lại đều là hạn chế của Luận cương.
+
 ---
 
 ## VNR202-Q0060
@@ -1106,6 +1196,8 @@
 - D. Phải lập liên minh dân tộc và giai cấp rộng rãi
 
 **Đáp án nguồn:** A — **A.** Mâu thuẫn giai cấp diễn ra gay gắt
+
+**Giải thích nguồn:** Luận cương nhấn mạnh mâu thuẫn giai cấp giữa thợ thuyền, dân cày với địa chủ, tư bản, đế quốc, nên coi trọng cách mạng ruộng đất.
 
 ---
 
@@ -1145,6 +1237,8 @@
 
 **Đáp án nguồn:** A — **A.** Đánh đổ phong kiến và đế quốc
 
+**Giải thích nguồn:** Luận cương xác định cách mạng tư sản dân quyền có hai nhiệm vụ đánh đổ phong kiến và đánh đổ đế quốc, trong đó vấn đề ruộng đất là "cái cốt" của cách mạng.
+
 ---
 
 ## VNR202-Q0063
@@ -1162,6 +1256,8 @@
 - D. Công nhân, nông dân và tư sản dân tộc
 
 **Đáp án nguồn:** A — **A.** Công nhân và nông dân
+
+**Giải thích nguồn:** Luận cương xác định động lực chính của cách mạng là giai cấp vô sản và nông dân. Tiểu tư sản, tư sản dân tộc không được đánh giá đúng.
 
 ---
 
@@ -1181,6 +1277,8 @@
 
 **Đáp án nguồn:** A — **A.** Khẳng định vai trò lãnh đạo của Đảng Cộng sản
 
+**Giải thích nguồn:** Cả hai văn kiện đều khẳng định cách mạng phải do Đảng Cộng sản, đội tiên phong của giai cấp công nhân, lãnh đạo. Chúng khác nhau ở nhiệm vụ hàng đầu và cách tập hợp lực lượng.
+
 ---
 
 ## VNR202-Q0065
@@ -1198,6 +1296,8 @@
 - D. Không có điểm khác nhau
 
 **Đáp án nguồn:** B — **B.** Đường lối tập hợp lực lượng cách mạng trong nước
+
+**Giải thích nguồn:** Khác biệt cơ bản nằm ở cách tập hợp lực lượng: Cương lĩnh chủ trương đoàn kết rộng rãi các tầng lớp, còn Luận cương chỉ dựa vào công nhân và nông dân.
 
 ---
 
@@ -1217,7 +1317,7 @@
 
 **Đáp án nguồn:** D — **D.** Coi phản đế và phản phong kiến ngang nhau, gắn khăng khít
 
-**Giải thích nguồn:** Nguồn chọn D; nhiều tài liệu nhấn mạnh Luận cương "không nêu được mâu thuẫn dân tộc là chủ yếu" và coi vấn đề thổ địa là cốt lõi — cần kiểm tra lại với đề thật.
+**Giải thích nguồn:** Luận cương (10/1930) xác định chống đế quốc và chống phong kiến là hai nhiệm vụ có quan hệ khăng khít. Tuy vậy, Luận cương nặng về đấu tranh giai cấp, coi vấn đề thổ địa là cốt lõi và chưa đặt nhiệm vụ chống đế quốc lên hàng đầu như Cương lĩnh đầu tiên. Vì vậy A cũng dễ được chọn.
 
 ---
 
@@ -1237,6 +1337,8 @@
 
 **Đáp án nguồn:** C — **C.** Cuộc khủng hoảng kinh tế thế giới 1929–1933
 
+**Giải thích nguồn:** Khủng hoảng kinh tế thế giới 1929–1933 làm đời sống nhân dân thuộc địa cực khổ, mâu thuẫn xã hội gay gắt, tạo nên nguyên nhân sâu xa cho phong trào 1930–1931.
+
 ---
 
 ## VNR202-Q0068
@@ -1254,6 +1356,8 @@
 - D. Sự lãnh đạo của Đảng Cộng sản Việt Nam
 
 **Đáp án nguồn:** D — **D.** Sự lãnh đạo của Đảng Cộng sản Việt Nam
+
+**Giải thích nguồn:** Khủng hoảng kinh tế và khủng bố trắng chỉ là điều kiện. Nhân tố quyết định là Đảng ra đời, kịp thời lãnh đạo, thống nhất phong trào trong cả nước.
 
 ---
 
@@ -1273,6 +1377,8 @@
 
 **Đáp án nguồn:** A — **A.** 1/5/1930
 
+**Giải thích nguồn:** Phong trào bắt đầu từ ngày Quốc tế Lao động 1/5/1930 với các cuộc đấu tranh khắp cả nước, đỉnh cao là Xô viết Nghệ Tĩnh (9/1930).
+
 ---
 
 ## VNR202-Q0070
@@ -1290,6 +1396,8 @@
 - D. Đưa yêu sách cải thiện đời sống
 
 **Đáp án nguồn:** B — **B.** Biểu tình có vũ trang tự vệ
+
+**Giải thích nguồn:** Ở Nghệ Tĩnh, nông dân biểu tình có vũ trang tự vệ (như ở Hưng Nguyên, 12/9/1930), làm tê liệt chính quyền địch, dẫn tới lập chính quyền Xô viết.
 
 ---
 
@@ -1309,6 +1417,8 @@
 
 **Đáp án nguồn:** A — **A.** "Độc lập dân tộc" và "Ruộng đất dân cày"
 
+**Giải thích nguồn:** Hai khẩu hiệu chiến lược "Độc lập dân tộc" và "Ruộng đất dân cày" thể hiện hai nhiệm vụ chống đế quốc và chống phong kiến.
+
 ---
 
 ## VNR202-Q0072
@@ -1326,6 +1436,8 @@
 - D. Địa chủ và tư sản
 
 **Đáp án nguồn:** C — **C.** Đế quốc và phong kiến
+
+**Giải thích nguồn:** Thời kỳ 1930–1931, Đảng xác định kẻ thù là đế quốc và phong kiến tay sai, gắn với hai khẩu hiệu độc lập dân tộc và ruộng đất dân cày.
 
 ---
 
@@ -1345,6 +1457,8 @@
 
 **Đáp án nguồn:** C — **C.** Công nhân và nông dân
 
+**Giải thích nguồn:** Lực lượng chủ yếu của phong trào 1930–1931 là công nhân và nông dân, liên minh công nông hình thành trong thực tế đấu tranh.
+
 ---
 
 ## VNR202-Q0074
@@ -1362,6 +1476,8 @@
 - D. Vì Vinh – Bến Thủy là trung tâm công nghiệp lớn nhất nước
 
 **Đáp án nguồn:** B — **B.** Vì nơi đây có tổ chức cộng sản và cơ sở Đảng khá mạnh
+
+**Giải thích nguồn:** Nghệ Tĩnh có truyền thống đấu tranh, có khu công nghiệp Vinh - Bến Thủy, và đặc biệt có tổ chức Đảng sớm, khá mạnh. Nhờ đó phong trào ở đây lên cao nhất.
 
 ---
 
@@ -1381,6 +1497,8 @@
 
 **Đáp án nguồn:** C — **C.** Hội phản đế đồng minh Đông Dương
 
+**Giải thích nguồn:** Hội phản đế đồng minh Đông Dương (11/1930) là hình thức mặt trận đầu tiên của Đảng. Các mặt trận khác ra đời muộn hơn.
+
 ---
 
 ## VNR202-Q0076
@@ -1398,6 +1516,8 @@
 - D. 1945–1954
 
 **Đáp án nguồn:** A — **A.** 1930–1931
+
+**Giải thích nguồn:** Phong trào 1930–1931 là cuộc tập dượt đầu tiên. Cuộc tập dượt thứ hai là phong trào dân chủ 1936–1939, thứ ba là cao trào 1939–1945.
 
 ---
 
@@ -1417,6 +1537,8 @@
 
 **Đáp án nguồn:** A — **A.** Một chi bộ độc lập của Quốc tế Cộng sản
 
+**Giải thích nguồn:** Tháng 4/1931, Quốc tế Cộng sản công nhận Đảng Cộng sản Đông Dương là chi bộ độc lập, đánh giá cao vai trò của Đảng trong phong trào 1930–1931.
+
 ---
 
 ## VNR202-Q0078
@@ -1434,6 +1556,8 @@
 - D. Hợp tác với Mặt trận nhân dân Pháp
 
 **Đáp án nguồn:** B — **B.** Đấu tranh khôi phục hệ thống tổ chức Đảng và phong trào cách mạng
+
+**Giải thích nguồn:** Sau khủng bố trắng, tổ chức Đảng bị tổn thất nặng. Giai đoạn 1932–1935 tập trung khôi phục tổ chức Đảng và phong trào cách mạng, tiến tới Đại hội I (1935).
 
 ---
 
@@ -1453,6 +1577,8 @@
 
 **Đáp án nguồn:** B — **B.** Tổ chức các cuộc bút chiến công khai
 
+**Giải thích nguồn:** Năm 1933, Đảng viên dùng báo chí công khai tổ chức bút chiến (như tranh luận "duy tâm hay duy vật" với Phan Khôi) để tuyên truyền chủ nghĩa Mác.
+
 ---
 
 ## VNR202-Q0080
@@ -1470,6 +1596,8 @@
 - D. Trần Phú
 
 **Đáp án nguồn:** A — **A.** Lê Hồng Phong
+
+**Giải thích nguồn:** Năm 1932, theo chỉ thị của Quốc tế Cộng sản, Lê Hồng Phong cùng một số đồng chí lập Ban lãnh đạo của Đảng ở nước ngoài để khôi phục phong trào.
 
 ---
 
@@ -1489,6 +1617,8 @@
 
 **Đáp án nguồn:** C — **C.** Ma Cao
 
+**Giải thích nguồn:** Đại hội đại biểu lần thứ I của Đảng họp tháng 3/1935 tại Ma Cao (Trung Quốc), đánh dấu sự phục hồi hệ thống tổ chức Đảng.
+
 ---
 
 ## VNR202-Q0082
@@ -1506,6 +1636,8 @@
 - D. Hà Huy Tập
 
 **Đáp án nguồn:** C — **C.** Lê Hồng Phong
+
+**Giải thích nguồn:** Đại hội I (3/1935) cử Lê Hồng Phong làm Tổng Bí thư. Nguyễn Ái Quốc được cử làm đại diện của Đảng tại Quốc tế Cộng sản.
 
 ---
 
@@ -1525,6 +1657,8 @@
 
 **Đáp án nguồn:** B — **B.** 1935
 
+**Giải thích nguồn:** Đại hội VII Quốc tế Cộng sản họp tháng 7/1935 tại Mátxcơva, chuyển hướng sang lập mặt trận nhân dân chống phát xít.
+
 ---
 
 ## VNR202-Q0084
@@ -1542,6 +1676,8 @@
 - D. Chủ nghĩa Trotsky
 
 **Đáp án nguồn:** A — **A.** Chủ nghĩa phát xít
+
+**Giải thích nguồn:** Đại hội VII Quốc tế Cộng sản xác định kẻ thù nguy hiểm trước mắt là chủ nghĩa phát xít, kêu gọi lập mặt trận nhân dân rộng rãi chống phát xít, chống chiến tranh.
 
 ---
 
@@ -1561,6 +1697,8 @@
 
 **Đáp án nguồn:** D — **D.** Chính phủ Mặt trận nhân dân lên cầm quyền ở Pháp
 
+**Giải thích nguồn:** Năm 1936, Mặt trận nhân dân lên cầm quyền ở Pháp, nới rộng một số quyền tự do dân chủ ở thuộc địa. Điều này trực tiếp mở đường cho phong trào dân chủ ở Đông Dương.
+
 ---
 
 ## VNR202-Q0086
@@ -1578,6 +1716,8 @@
 - D. Mặt trận nhân dân Pháp tan vỡ, chính quyền thuộc địa thi hành chính sách phát xít
 
 **Đáp án nguồn:** D — **D.** Mặt trận nhân dân Pháp tan vỡ, chính quyền thuộc địa thi hành chính sách phát xít
+
+**Giải thích nguồn:** Mặt trận nhân dân Pháp tan vỡ (1938) và chính sách phát xít hóa ở thuộc địa làm mất khả năng đấu tranh công khai, không tạo điều kiện cho nó.
 
 ---
 
@@ -1597,6 +1737,8 @@
 
 **Đáp án nguồn:** A — **A.** Chế độ phản động thuộc địa, phát xít, chiến tranh đế quốc
 
+**Giải thích nguồn:** Thời kỳ 1936–1939, Đảng tạm gác khẩu hiệu đánh đổ đế quốc và chia ruộng đất, nhằm vào kẻ thù trước mắt là phản động thuộc địa, phát xít và chiến tranh đế quốc.
+
 ---
 
 ## VNR202-Q0088
@@ -1614,6 +1756,8 @@
 - D. 1945–1954
 
 **Đáp án nguồn:** B — **B.** 1936–1939
+
+**Giải thích nguồn:** Đây là nhiệm vụ trực tiếp của phong trào dân chủ 1936–1939, phù hợp với chủ trương chống phát xít của Quốc tế Cộng sản.
 
 ---
 
@@ -1633,6 +1777,8 @@
 
 **Đáp án nguồn:** B — **B.** Các quyền tự do, dân chủ, cơm áo và hòa bình
 
+**Giải thích nguồn:** Mục tiêu trước mắt của phong trào 1936–1939 là đòi tự do, dân chủ, cơm áo, hòa bình. Mục tiêu độc lập dân tộc và ruộng đất tạm gác lại.
+
 ---
 
 ## VNR202-Q0090
@@ -1650,6 +1796,8 @@
 - D. Đòi các quyền tự do ngôn luận, đi lại, hội họp...
 
 **Đáp án nguồn:** D — **D.** Đòi các quyền tự do ngôn luận, đi lại, hội họp...
+
+**Giải thích nguồn:** Phong trào 1936–1939 đòi các quyền dân sinh, dân chủ như tự do ngôn luận, báo chí, hội họp, đi lại, chứ không đòi ngay độc lập hoàn toàn.
 
 ---
 
@@ -1689,6 +1837,8 @@
 
 **Đáp án nguồn:** B — **B.** 1938
 
+**Giải thích nguồn:** Tháng 3/1938, Mặt trận thống nhất nhân dân phản đế Đông Dương đổi thành Mặt trận dân chủ Đông Dương để tập hợp rộng rãi hơn.
+
 ---
 
 ## VNR202-Q0093
@@ -1706,6 +1856,8 @@
 - D. Ngoại giao kết hợp vận động quần chúng
 
 **Đáp án nguồn:** B — **B.** Đấu tranh nghị trường và báo chí công khai
+
+**Giải thích nguồn:** Thời kỳ 1936–1939, Đảng tận dụng khả năng hợp pháp: đưa người ra tranh cử vào Viện Dân biểu, Hội đồng thành phố, ra báo công khai. Đây là điểm mới so với 1930–1931.
 
 ---
 
@@ -1725,7 +1877,7 @@
 
 **Đáp án nguồn:** D — **D.** Đấu tranh công khai và nửa công khai, hợp pháp và nửa hợp pháp
 
-**Giải thích nguồn:** Nguồn Quizlet chọn "chính trị và vũ trang" — đó là đặc điểm 1930–1931/1939–1945; theo giáo trình, 1936–1939 kết hợp công khai, nửa công khai, hợp pháp, nửa hợp pháp. Cần kiểm tra với đề thật.
+**Giải thích nguồn:** Thời kỳ 1936–1939, Đảng kết hợp các hình thức công khai và bí mật, hợp pháp và bất hợp pháp, chủ yếu đấu tranh công khai, hợp pháp đòi dân sinh, dân chủ. Kết hợp đấu tranh chính trị với vũ trang là đặc điểm của thời kỳ 1939–1945.
 
 ---
 
@@ -1765,6 +1917,8 @@
 
 **Đáp án nguồn:** C — **C.** 1939–1945
 
+**Giải thích nguồn:** Khi Chiến tranh thế giới thứ hai bùng nổ (9/1939), Pháp thi hành chính sách "kinh tế chỉ huy", cai trị thời chiến, đàn áp phong trào và vơ vét để phục vụ chiến tranh.
+
 ---
 
 ## VNR202-Q0097
@@ -1782,6 +1936,8 @@
 - D. 26/9/1940
 
 **Đáp án nguồn:** B — **B.** 22/9/1940
+
+**Giải thích nguồn:** Ngày 22/9/1940, quân Nhật tiến vào Lạng Sơn, đánh Pháp. Từ đó nhân dân ta chịu cảnh "một cổ hai tròng" Pháp - Nhật.
 
 ---
 
@@ -1821,6 +1977,8 @@
 
 **Đáp án nguồn:** C — **C.** 11/1939
 
+**Giải thích nguồn:** Hội nghị Trung ương 6 (11/1939) chủ trương lập Mặt trận dân tộc thống nhất phản đế Đông Dương thay cho Mặt trận dân chủ.
+
 ---
 
 ## VNR202-Q0100
@@ -1838,6 +1996,8 @@
 - D. Do yêu cầu giải quyết vấn đề dân tộc ở từng nước
 
 **Đáp án nguồn:** C — **C.** Do yêu cầu giải phóng dân tộc trở nên cấp thiết
+
+**Giải thích nguồn:** Chiến tranh thế giới thứ hai và ách thống trị Pháp - Nhật làm mâu thuẫn dân tộc gay gắt. Yêu cầu giải phóng dân tộc trở nên cấp thiết nên Đảng phải chuyển hướng.
 
 ---
 
@@ -1857,6 +2017,8 @@
 
 **Đáp án nguồn:** D — **D.** Mâu thuẫn giữa dân tộc ta với Pháp – Nhật trở nên gay gắt
 
+**Giải thích nguồn:** Ách thống trị của Pháp - Nhật làm mâu thuẫn giữa dân tộc ta với đế quốc, phát xít trở nên gay gắt nhất. Đây là nguyên nhân trực tiếp để đặt giải phóng dân tộc lên hàng đầu.
+
 ---
 
 ## VNR202-Q0102
@@ -1874,6 +2036,8 @@
 - D. Có sự liên kết quốc tế
 
 **Đáp án nguồn:** B — **B.** Nhiệm vụ giải phóng dân tộc được đặt ra cấp thiết
+
+**Giải thích nguồn:** Điểm khác căn bản là giai đoạn này nhiệm vụ giải phóng dân tộc được đặt lên hàng đầu, cấp thiết hơn bao giờ hết. Các giai đoạn trước nặng về ruộng đất hoặc dân chủ.
 
 ---
 
@@ -1893,6 +2057,8 @@
 
 **Đáp án nguồn:** A — **A.** Tạm gác khẩu hiệu cách mạng ruộng đất, chỉ tịch thu ruộng đất của đế quốc, Việt gian
 
+**Giải thích nguồn:** Để tập trung giải phóng dân tộc, Đảng tạm gác khẩu hiệu cách mạng ruộng đất. Đảng chỉ tịch thu ruộng đất của đế quốc, Việt gian chia cho dân cày nghèo, giảm tô, giảm tức.
+
 ---
 
 ## VNR202-Q0104
@@ -1910,6 +2076,8 @@
 - D. Việt Nam Dân chủ Cộng hòa
 
 **Đáp án nguồn:** D — **D.** Việt Nam Dân chủ Cộng hòa
+
+**Giải thích nguồn:** Hội nghị Trung ương 8 (5/1941) chủ trương sau khi đánh đuổi Pháp - Nhật sẽ lập nước Việt Nam Dân chủ Cộng hòa.
 
 ---
 
@@ -1929,6 +2097,8 @@
 
 **Đáp án nguồn:** A — **A.** Cộng hòa dân chủ
 
+**Giải thích nguồn:** Hội nghị Trung ương 8 chủ trương lập chính quyền nhà nước theo hình thức cộng hòa dân chủ, thay cho hình thức Xô viết công - nông - binh trước đây.
+
 ---
 
 ## VNR202-Q0106
@@ -1946,6 +2116,8 @@
 - D. Hội nghị Trung ương 8 (5/1941)
 
 **Đáp án nguồn:** D — **D.** Hội nghị Trung ương 8 (5/1941)
+
+**Giải thích nguồn:** Hội nghị Trung ương 8 (5/1941), do Nguyễn Ái Quốc chủ trì, khẳng định giải phóng dân tộc là nhiệm vụ bức thiết nhất, hoàn chỉnh việc chuyển hướng chỉ đạo chiến lược.
 
 ---
 
@@ -1965,6 +2137,8 @@
 
 **Đáp án nguồn:** C — **C.** Hội nghị Trung ương 8 (5/1941)
 
+**Giải thích nguồn:** Câu này là nguyên văn Nghị quyết Hội nghị Trung ương 8 (5/1941): quyền lợi bộ phận, giai cấp phải đặt dưới sự sinh tử, tồn vong của quốc gia, dân tộc.
+
 ---
 
 ## VNR202-Q0108
@@ -1982,6 +2156,8 @@
 - D. Khởi nghĩa từng phần ngay
 
 **Đáp án nguồn:** C — **C.** Chuẩn bị khởi nghĩa
+
+**Giải thích nguồn:** Hội nghị Trung ương 8 xác định chuẩn bị khởi nghĩa là nhiệm vụ trung tâm, đi từ khởi nghĩa từng phần tiến lên tổng khởi nghĩa.
 
 ---
 
@@ -2001,6 +2177,8 @@
 
 **Đáp án nguồn:** B — **B.** Thực hiện ngay khẩu hiệu "đánh đổ địa chủ, chia ruộng đất cho dân cày"
 
+**Giải thích nguồn:** Hội nghị Trung ương 8 tạm gác khẩu hiệu "đánh đổ địa chủ, chia ruộng đất cho dân cày". Ba nội dung còn lại đều có trong Hội nghị.
+
 ---
 
 ## VNR202-Q0110
@@ -2018,6 +2196,8 @@
 - D. Tranh thủ lực lượng Đồng minh chống Nhật
 
 **Đáp án nguồn:** C — **C.** Đoàn kết, tập hợp mọi lực lượng yêu nước nhằm giải phóng dân tộc
+
+**Giải thích nguồn:** Mặt trận Việt Minh được lập để đoàn kết mọi tầng lớp, giai cấp, tôn giáo yêu nước, cùng đánh đuổi Pháp - Nhật, giành độc lập.
 
 ---
 
@@ -2037,6 +2217,8 @@
 
 **Đáp án nguồn:** B — **B.** 19/5/1941
 
+**Giải thích nguồn:** Mặt trận Việt Nam độc lập đồng minh (Việt Minh) được thành lập ngày 19/5/1941, theo chủ trương của Hội nghị Trung ương 8.
+
 ---
 
 ## VNR202-Q0112
@@ -2054,6 +2236,8 @@
 - D. Lê Duẩn
 
 **Đáp án nguồn:** C — **C.** Trường Chinh
+
+**Giải thích nguồn:** Hội nghị Trung ương 8 (5/1941) bầu Trường Chinh làm Tổng Bí thư.
 
 ---
 
@@ -2073,6 +2257,8 @@
 
 **Đáp án nguồn:** B — **B.** Bắc Sơn – Võ Nhai
 
+**Giải thích nguồn:** Sau khởi nghĩa Bắc Sơn (9/1940), Đảng xây dựng căn cứ Bắc Sơn - Võ Nhai. Đây là căn cứ địa cách mạng đầu tiên. Cao Bằng được xây dựng từ năm 1941.
+
 ---
 
 ## VNR202-Q0114
@@ -2090,6 +2276,8 @@
 - D. Đại hội toàn quốc của Đảng
 
 **Đáp án nguồn:** A — **A.** Ban Thường vụ Trung ương Đảng
+
+**Giải thích nguồn:** Ngày 12/3/1945, Ban Thường vụ Trung ương ra Chỉ thị "Nhật - Pháp bắn nhau và hành động của chúng ta", xác định kẻ thù chính là phát xít Nhật.
 
 ---
 
@@ -2149,6 +2337,8 @@
 
 **Đáp án nguồn:** D — **D.** Tất cả các lý do trên
 
+**Giải thích nguồn:** Phải giành chính quyền trước khi Đồng minh vào. Lúc đó Nhật đã gục ngã, quân Đồng minh chưa đến, và nếu chậm, Đồng minh có thể dựng chính quyền trái ý dân. Cả ba lý do đều đúng.
+
 ---
 
 ## VNR202-Q0118
@@ -2166,6 +2356,8 @@
 - D. Tổng bộ Việt Minh
 
 **Đáp án nguồn:** D — **D.** Tổng bộ Việt Minh
+
+**Giải thích nguồn:** Quốc dân Đại hội Tân Trào (16/8/1945) do Tổng bộ Việt Minh triệu tập. Đại hội tán thành lệnh Tổng khởi nghĩa và bầu Ủy ban Dân tộc giải phóng Việt Nam.
 
 ---
 
@@ -2185,6 +2377,8 @@
 
 **Đáp án nguồn:** B — **B.** Ủy ban Dân tộc giải phóng Việt Nam
 
+**Giải thích nguồn:** Ủy ban Dân tộc giải phóng Việt Nam do Quốc dân Đại hội Tân Trào bầu ra, sau đó được cải tổ thành Chính phủ lâm thời nước Việt Nam Dân chủ Cộng hòa.
+
 ---
 
 ## VNR202-Q0120
@@ -2202,6 +2396,8 @@
 - D. Nghệ An
 
 **Đáp án nguồn:** A — **A.** Hà Nội
+
+**Giải thích nguồn:** Ngày 19/8/1945, khởi nghĩa giành chính quyền ở Hà Nội thắng lợi, cổ vũ mạnh mẽ cả nước. Ngày này được lấy làm ngày Cách mạng Tháng Tám.
 
 ---
 
@@ -2221,6 +2417,8 @@
 
 **Đáp án nguồn:** B — **B.** Hà Nội
 
+**Giải thích nguồn:** Thắng lợi ở Hà Nội, trung tâm chính trị của cả nước, có ý nghĩa quyết định, làm chính quyền tay sai tan rã và thúc đẩy các nơi nổi dậy.
+
 ---
 
 ## VNR202-Q0122
@@ -2238,6 +2436,8 @@
 - D. Ruộng đất
 
 **Đáp án nguồn:** C — **C.** Giải phóng dân tộc
+
+**Giải thích nguồn:** Cách mạng Tháng Tám là cuộc cách mạng giải phóng dân tộc, giải quyết nhiệm vụ hàng đầu là giành độc lập, lập chính quyền nhân dân.
 
 ---
 
@@ -2257,6 +2457,8 @@
 
 **Đáp án nguồn:** C — **C.** Chủ tịch Hồ Chí Minh đọc Tuyên ngôn độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa
 
+**Giải thích nguồn:** Ngày 2/9/1945, tại Quảng trường Ba Đình, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.
+
 ---
 
 ## VNR202-Q0124
@@ -2274,6 +2476,8 @@
 - D. Cách mạng Tháng Mười Nga
 
 **Đáp án nguồn:** A — **A.** Cách mạng Tháng Tám
+
+**Giải thích nguồn:** Đây là bài học đầu tiên Đảng rút ra từ Cách mạng Tháng Tám: giương cao ngọn cờ độc lập dân tộc, kết hợp đúng hai nhiệm vụ chống đế quốc và chống phong kiến.
 
 ---
 
@@ -2293,6 +2497,8 @@
 
 **Đáp án nguồn:** B — **B.** Dựa vào lực lượng vũ trang áp đảo để tiêu diệt kẻ thù
 
+**Giải thích nguồn:** Cách mạng Tháng Tám thắng lợi nhờ sức mạnh toàn dân, kết hợp lực lượng chính trị với vũ trang, chứ không nhờ lực lượng vũ trang áp đảo. Phương án B vì vậy sai.
+
 ---
 
 ## VNR202-Q0126
@@ -2310,6 +2516,8 @@
 - D. Nghìn trùng vây hãm
 
 **Đáp án nguồn:** C — **C.** Ngàn cân treo sợi tóc
+
+**Giải thích nguồn:** Sau Cách mạng Tháng Tám, nước ta cùng lúc phải đối phó giặc đói, giặc dốt, giặc ngoại xâm và nội phản. Tình thế được ví như "ngàn cân treo sợi tóc".
 
 ---
 
@@ -2329,6 +2537,8 @@
 
 **Đáp án nguồn:** A — **A.** Ngay sau Cách mạng Tháng Tám 1945 thành công
 
+**Giải thích nguồn:** Tình thế "ngàn cân treo sợi tóc" là hoàn cảnh của chính quyền non trẻ ngay sau Cách mạng Tháng Tám 1945, kéo dài đến cuối năm 1946.
+
 ---
 
 ## VNR202-Q0128
@@ -2346,6 +2556,8 @@
 - D. Hơn 90% dân số mù chữ
 
 **Đáp án nguồn:** A — **A.** Thù trong, giặc ngoài
+
+**Giải thích nguồn:** Khó khăn nghiêm trọng nhất là thù trong, giặc ngoài: gần 30 vạn quân Tưởng ở miền Bắc, quân Anh - Pháp ở miền Nam, cùng các lực lượng phản động trong nước.
 
 ---
 
@@ -2365,6 +2577,8 @@
 
 **Đáp án nguồn:** D — **D.** Hơn 90%
 
+**Giải thích nguồn:** Chính sách ngu dân của Pháp để lại hơn 90% dân số mù chữ. Vì vậy "giặc dốt" là một trong ba thứ giặc phải chống.
+
 ---
 
 ## VNR202-Q0130
@@ -2382,6 +2596,8 @@
 - D. Truyền bá quốc ngữ
 
 **Đáp án nguồn:** C — **C.** Bình dân học vụ
+
+**Giải thích nguồn:** Ngày 8/9/1945, Chủ tịch Hồ Chí Minh ký sắc lệnh lập Nha Bình dân học vụ, phát động phong trào xóa nạn mù chữ để chống giặc dốt.
 
 ---
 
@@ -2401,7 +2617,7 @@
 
 **Đáp án nguồn:** C — **C.** 6
 
-**Giải thích nguồn:** Thẻ nguồn ghi đáp án 5 nhưng chính người tạo thẻ chú thích đúng phải là 6 (chống đói, chống dốt, tổng tuyển cử, giáo dục cần kiệm liêm chính, bỏ thuế thân..., tín ngưỡng tự do).
+**Giải thích nguồn:** Ngày 3/9/1945, Chủ tịch Hồ Chí Minh nêu 6 nhiệm vụ cấp bách: chống đói, chống dốt, tổ chức tổng tuyển cử, giáo dục cần kiệm liêm chính, bỏ thuế thân - thuế chợ - thuế đò - cấm thuốc phiện, và thực hiện tự do tín ngưỡng, đoàn kết lương giáo.
 
 ---
 
@@ -2421,6 +2637,8 @@
 
 **Đáp án nguồn:** C — **C.** Chưa được nước nào công nhận, ủng hộ
 
+**Giải thích nguồn:** Nước Việt Nam Dân chủ Cộng hòa mới ra đời chưa được nước nào công nhận, bị bao vây. Đến năm 1950 mới được Trung Quốc, Liên Xô và các nước xã hội chủ nghĩa công nhận.
+
 ---
 
 ## VNR202-Q0133
@@ -2438,6 +2656,8 @@
 - D. Hội nghiên cứu chủ nghĩa Mác ở Đông Dương
 
 **Đáp án nguồn:** D — **D.** Hội nghiên cứu chủ nghĩa Mác ở Đông Dương
+
+**Giải thích nguồn:** Để tránh mũi nhọn tấn công, ngày 11/11/1945 Đảng tuyên bố "tự giải tán", thực chất rút vào bí mật, để lại bộ phận công khai là Hội nghiên cứu chủ nghĩa Mác ở Đông Dương.
 
 ---
 
@@ -2457,6 +2677,8 @@
 
 **Đáp án nguồn:** A — **A.** Củng cố, bảo vệ chính quyền cách mạng
 
+**Giải thích nguồn:** Chỉ thị "Kháng chiến kiến quốc" xác định nhiệm vụ trung tâm là củng cố chính quyền, cùng với chống Pháp, bài trừ nội phản và cải thiện đời sống nhân dân.
+
 ---
 
 ## VNR202-Q0135
@@ -2474,6 +2696,8 @@
 - D. Phát xít Nhật
 
 **Đáp án nguồn:** A — **A.** Thực dân Pháp
+
+**Giải thích nguồn:** Chỉ thị "Kháng chiến kiến quốc" chỉ rõ kẻ thù chính là thực dân Pháp xâm lược, phải tập trung mũi nhọn đấu tranh vào chúng.
 
 ---
 
@@ -2493,6 +2717,8 @@
 
 **Đáp án nguồn:** B — **B.** Chỉ thị Kháng chiến kiến quốc (25/11/1945)
 
+**Giải thích nguồn:** Về đối ngoại, Chỉ thị "Kháng chiến kiến quốc" chủ trương thêm bạn bớt thù: làm cho nước mình ít kẻ thù hơn hết, nhiều bạn đồng minh hơn hết.
+
 ---
 
 ## VNR202-Q0137
@@ -2510,6 +2736,8 @@
 - D. Việt Minh muôn năm
 
 **Đáp án nguồn:** B — **B.** Dân tộc trên hết, Tổ quốc trên hết
+
+**Giải thích nguồn:** Khẩu hiệu "Dân tộc trên hết, Tổ quốc trên hết" nhằm đoàn kết toàn dân, đặt lợi ích dân tộc lên trên hết để giữ vững chính quyền non trẻ.
 
 ---
 
@@ -2529,6 +2757,8 @@
 
 **Đáp án nguồn:** B — **B.** Dân chủ nhân dân
 
+**Giải thích nguồn:** Khẩu hiệu này là nền tảng tư tưởng của chế độ dân chủ nhân dân mới ra đời, đặt lợi ích dân tộc lên trên hết.
+
 ---
 
 ## VNR202-Q0139
@@ -2546,6 +2776,8 @@
 - D. An toàn khu
 
 **Đáp án nguồn:** A — **A.** Sài Gòn – Chợ Lớn
+
+**Giải thích nguồn:** Ngày 2/9/1945, khi nhân dân Sài Gòn - Chợ Lớn mít tinh mừng độc lập, thực dân Pháp đã nổ súng làm nhiều người chết và bị thương.
 
 ---
 
@@ -2565,6 +2797,8 @@
 
 **Đáp án nguồn:** A — **A.** Pháp nổ súng đánh chiếm Sài Gòn, mở đầu xâm lược lần thứ hai
 
+**Giải thích nguồn:** Đêm 22 rạng sáng 23/9/1945, Pháp nổ súng đánh chiếm Sài Gòn, mở đầu cuộc xâm lược Việt Nam lần thứ hai. Nam Bộ đứng lên kháng chiến.
+
 ---
 
 ## VNR202-Q0141
@@ -2582,6 +2816,8 @@
 - D. Tuần lễ vàng
 
 **Đáp án nguồn:** C — **C.** Nam tiến
+
+**Giải thích nguồn:** Sau ngày 23/9/1945, hàng vạn thanh niên miền Bắc, miền Trung tham gia đoàn quân "Nam tiến" vào chi viện cho Nam Bộ kháng chiến.
 
 ---
 
@@ -2601,6 +2837,8 @@
 
 **Đáp án nguồn:** A — **A.** Hòa với Tưởng để tập trung chống Pháp ở miền Nam
 
+**Giải thích nguồn:** Từ tháng 9/1945 đến tháng 3/1946, ta hòa hoãn với quân Tưởng ở miền Bắc để tập trung lực lượng chống Pháp ở miền Nam.
+
 ---
 
 ## VNR202-Q0143
@@ -2618,6 +2856,8 @@
 - D. Hoa – Việt đồng minh
 
 **Đáp án nguồn:** A — **A.** Hoa – Việt thân thiện
+
+**Giải thích nguồn:** Với quân Tưởng, Đảng chủ trương "Hoa - Việt thân thiện", nhân nhượng có nguyên tắc, tránh xung đột để tập trung chống Pháp.
 
 ---
 
@@ -2637,6 +2877,8 @@
 
 **Đáp án nguồn:** B — **B.** Cho tiêu tiền Trung Quốc, cung cấp một phần lương thực, thực phẩm
 
+**Giải thích nguồn:** Ta nhân nhượng Tưởng một số quyền lợi kinh tế như cho tiêu tiền Quan kim, Quốc tệ và cung cấp một phần lương thực. Ta không nhượng bộ về chủ quyền.
+
 ---
 
 ## VNR202-Q0145
@@ -2654,6 +2896,8 @@
 - D. Hòa hoãn, thương lượng với Pháp để đuổi Tưởng về nước
 
 **Đáp án nguồn:** D — **D.** Hòa hoãn, thương lượng với Pháp để đuổi Tưởng về nước
+
+**Giải thích nguồn:** Hiệp ước Trùng Khánh cho phép Pháp đưa quân ra Bắc thay Tưởng. Đảng chọn hòa hoãn với Pháp để đuổi nhanh quân Tưởng về nước, tránh đánh cùng lúc nhiều kẻ thù.
 
 ---
 
@@ -2673,6 +2917,8 @@
 
 **Đáp án nguồn:** B — **B.** Ký Hiệp định Sơ bộ Việt – Pháp (6/3/1946)
 
+**Giải thích nguồn:** Hiệp định Sơ bộ (6/3/1946) mở đầu giai đoạn "hòa với Pháp để đuổi Tưởng". Ta tranh thủ thời gian hòa hoãn để chuẩn bị lực lượng.
+
 ---
 
 ## VNR202-Q0147
@@ -2690,6 +2936,8 @@
 - D. 10/12/1946
 
 **Đáp án nguồn:** A — **A.** 6/3/1946
+
+**Giải thích nguồn:** Ngày 6/3/1946, Chủ tịch Hồ Chí Minh ký Hiệp định Sơ bộ với đại diện Pháp là Sainteny tại Hà Nội.
 
 ---
 
@@ -2709,6 +2957,8 @@
 
 **Đáp án nguồn:** C — **C.** Quốc gia tự do trong Liên hiệp Pháp
 
+**Giải thích nguồn:** Theo Hiệp định Sơ bộ, Pháp công nhận Việt Nam là một quốc gia tự do, có chính phủ, nghị viện, quân đội, tài chính riêng, nằm trong Liên bang Đông Dương và khối Liên hiệp Pháp.
+
 ---
 
 ## VNR202-Q0149
@@ -2726,6 +2976,8 @@
 - D. Hai bên tập kết, chuyển quân
 
 **Đáp án nguồn:** C — **C.** Hai bên ngừng bắn ở Nam Bộ
+
+**Giải thích nguồn:** Điều khoản ngừng bắn ở Nam Bộ tạo khoảng thời gian hòa hoãn để ta củng cố chính quyền, xây dựng lực lượng, chuẩn bị cho kháng chiến lâu dài.
 
 ---
 
@@ -2745,6 +2997,8 @@
 
 **Đáp án nguồn:** A — **A.** Hòa để tiến
 
+**Giải thích nguồn:** Sách lược "hòa để tiến" nghĩa là chủ động hòa hoãn với Pháp để loại bớt kẻ thù và có thời gian chuẩn bị lực lượng.
+
 ---
 
 ## VNR202-Q0151
@@ -2762,6 +3016,8 @@
 - D. Tạm ước
 
 **Đáp án nguồn:** D — **D.** Tạm ước
+
+**Giải thích nguồn:** Hội nghị Fontainebleau thất bại. Ngày 14/9/1946, Chủ tịch Hồ Chí Minh ký Tạm ước với Pháp để kéo dài thêm thời gian hòa hoãn.
 
 ---
 
@@ -2781,6 +3037,8 @@
 
 **Đáp án nguồn:** D — **D.** 9/11/1946
 
+**Giải thích nguồn:** Ngày 9/11/1946, Quốc hội khóa I thông qua Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa.
+
 ---
 
 ## VNR202-Q0153
@@ -2798,6 +3056,8 @@
 - D. "Chỉ cần giữ hòa hoãn là đủ"
 
 **Đáp án nguồn:** A — **A.** "Không sớm thì muộn, Pháp sẽ đánh mình và mình nhất định phải đánh Pháp"
+
+**Giải thích nguồn:** Hội nghị quân sự toàn quốc (10/1946) nhận định Pháp nhất định sẽ đánh ta. Vì vậy phải chuẩn bị sẵn sàng kháng chiến.
 
 ---
 
@@ -2817,6 +3077,8 @@
 
 **Đáp án nguồn:** A — **A.** Kẻ thù chính
 
+**Giải thích nguồn:** Ngay sau Cách mạng Tháng Tám, Đảng xác định thực dân Pháp là kẻ thù chính, vì chúng âm mưu quay lại xâm lược nước ta.
+
 ---
 
 ## VNR202-Q0155
@@ -2834,6 +3096,8 @@
 - D. Lời kêu gọi toàn quốc kháng chiến
 
 **Đáp án nguồn:** C — **C.** Chỉ thị Toàn dân kháng chiến
+
+**Giải thích nguồn:** Ngày 12/12/1946, Ban Thường vụ Trung ương ra Chỉ thị "Toàn dân kháng chiến", nêu những nội dung cơ bản của đường lối kháng chiến.
 
 ---
 
@@ -2853,6 +3117,8 @@
 
 **Đáp án nguồn:** B — **B.** Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh
 
+**Giải thích nguồn:** Câu nói nổi tiếng này nằm trong "Lời kêu gọi toàn quốc kháng chiến" của Chủ tịch Hồ Chí Minh, đêm 19/12/1946.
+
 ---
 
 ## VNR202-Q0157
@@ -2870,6 +3136,8 @@
 - D. 19/12/1946
 
 **Đáp án nguồn:** D — **D.** 19/12/1946
+
+**Giải thích nguồn:** Đêm 19/12/1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Cuộc kháng chiến bắt đầu từ Hà Nội.
 
 ---
 
@@ -2889,6 +3157,8 @@
 
 **Đáp án nguồn:** A — **A.** Chỉ thị Toàn dân kháng chiến; Lời kêu gọi toàn quốc kháng chiến; tác phẩm "Kháng chiến nhất định thắng lợi"
 
+**Giải thích nguồn:** Đường lối kháng chiến thể hiện trong Chỉ thị "Toàn dân kháng chiến" (12/12/1946), Lời kêu gọi toàn quốc kháng chiến (19/12/1946) và tác phẩm "Kháng chiến nhất định thắng lợi" (1947).
+
 ---
 
 ## VNR202-Q0159
@@ -2906,6 +3176,8 @@
 - D. Phạm Văn Đồng
 
 **Đáp án nguồn:** A — **A.** Trường Chinh
+
+**Giải thích nguồn:** Tác phẩm "Kháng chiến nhất định thắng lợi" (1947) do Tổng Bí thư Trường Chinh viết, giải thích và cụ thể hóa đường lối kháng chiến.
 
 ---
 
@@ -2925,6 +3197,8 @@
 
 **Đáp án nguồn:** A — **A.** Toàn dân, toàn diện, lâu dài, tự lực cánh sinh
 
+**Giải thích nguồn:** Phương châm kháng chiến là: toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính (tự lực cánh sinh).
+
 ---
 
 ## VNR202-Q0161
@@ -2942,6 +3216,8 @@
 - D. Dựa vào sức mình
 
 **Đáp án nguồn:** A — **A.** Kháng chiến trên mọi mặt: quân sự, chính trị, kinh tế, văn hóa, ngoại giao
+
+**Giải thích nguồn:** Kháng chiến toàn diện là đánh địch trên mọi mặt: quân sự, chính trị, kinh tế, văn hóa, ngoại giao. "Toàn dân" mới là mọi người cùng tham gia.
 
 ---
 
@@ -2961,6 +3237,8 @@
 
 **Đáp án nguồn:** A — **A.** Phải tự cấp, tự túc về mọi mặt
 
+**Giải thích nguồn:** Tự lực cánh sinh là phải tự cấp, tự túc về mọi mặt, vì lúc đầu ta bị bao vây, chưa có viện trợ. Điều đó không có nghĩa là từ chối giúp đỡ của quốc tế.
+
 ---
 
 ## VNR202-Q0163
@@ -2978,6 +3256,8 @@
 - D. Sức mình là chính
 
 **Đáp án nguồn:** D — **D.** Sức mình là chính
+
+**Giải thích nguồn:** Năm 1947–1949 ta chưa được nước nào công nhận, chưa có viện trợ, nên kháng chiến dựa vào sức mình là chính. Từ năm 1950 mới có viện trợ của Trung Quốc, Liên Xô.
 
 ---
 
@@ -2997,6 +3277,8 @@
 
 **Đáp án nguồn:** A — **A.** Đánh thực dân Pháp xâm lược, giành thống nhất và độc lập
 
+**Giải thích nguồn:** Mục tiêu của kháng chiến là đánh thực dân Pháp xâm lược, giành độc lập và thống nhất thật sự cho Tổ quốc.
+
 ---
 
 ## VNR202-Q0165
@@ -3014,6 +3296,8 @@
 - D. Thắng lợi phụ thuộc vào Đồng minh
 
 **Đáp án nguồn:** A — **A.** Lâu dài, gian khổ nhưng nhất định thắng lợi
+
+**Giải thích nguồn:** Đường lối của Đảng khẳng định kháng chiến sẽ lâu dài, gian khổ nhưng nhất định thắng lợi, vì ta có chính nghĩa và sức mạnh toàn dân.
 
 ---
 
@@ -3033,6 +3317,8 @@
 
 **Đáp án nguồn:** A — **A.** Pháp
 
+**Giải thích nguồn:** Từ sau Cách mạng Tháng Tám đến năm 1954, kẻ thù chính là thực dân Pháp xâm lược, có sự can thiệp ngày càng sâu của Mỹ.
+
 ---
 
 ## VNR202-Q0167
@@ -3050,6 +3336,8 @@
 - D. Điện Biên Phủ
 
 **Đáp án nguồn:** C — **C.** Việt Bắc
+
+**Giải thích nguồn:** Việt Bắc là căn cứ địa chính, nơi đặt cơ quan đầu não của Đảng, Chính phủ trong kháng chiến chống Pháp.
 
 ---
 
@@ -3069,6 +3357,8 @@
 
 **Đáp án nguồn:** A — **A.** Đánh bại kế hoạch "đánh nhanh thắng nhanh" của Pháp
 
+**Giải thích nguồn:** Chiến dịch Việt Bắc thu - đông 1947 bảo vệ được cơ quan đầu não, làm phá sản chiến lược "đánh nhanh thắng nhanh" của Pháp, buộc chúng chuyển sang đánh lâu dài.
+
 ---
 
 ## VNR202-Q0169
@@ -3086,6 +3376,8 @@
 - D. 1952
 
 **Đáp án nguồn:** B — **B.** 1950
+
+**Giải thích nguồn:** Đầu năm 1950, Trung Quốc, Liên Xô và các nước dân chủ nhân dân lần lượt công nhận, đặt quan hệ ngoại giao với Việt Nam Dân chủ Cộng hòa.
 
 ---
 
@@ -3125,6 +3417,8 @@
 
 **Đáp án nguồn:** C — **C.** Đại hội II của Đảng 1951
 
+**Giải thích nguồn:** Đại hội II (2/1951) đề ra đường lối đưa kháng chiến đến thắng lợi, nên được gọi là "Đại hội kháng chiến thắng lợi".
+
 ---
 
 ## VNR202-Q0172
@@ -3142,6 +3436,8 @@
 - D. Chỉ thành lập đảng ở Việt Nam, giải thể ở Lào, Campuchia
 
 **Đáp án nguồn:** B, C — **B.** Đảng ở Việt Nam ra hoạt động công khai với tên Đảng Lao động Việt Nam; **C.** Xây dựng ở Lào và Campuchia các đảng cách mạng riêng
+
+**Giải thích nguồn:** Đại hội II quyết định tách Đảng Cộng sản Đông Dương. Ở Việt Nam, Đảng ra công khai với tên Đảng Lao động Việt Nam; Lào và Campuchia xây dựng đảng cách mạng riêng.
 
 ---
 
@@ -3161,6 +3457,8 @@
 
 **Đáp án nguồn:** A — **A.** Đảng Lao động Việt Nam
 
+**Giải thích nguồn:** Tại Đại hội II (2/1951), Đảng ra hoạt động công khai với tên Đảng Lao động Việt Nam.
+
 ---
 
 ## VNR202-Q0174
@@ -3179,6 +3477,8 @@
 
 **Đáp án nguồn:** C — **C.** Trường Chinh
 
+**Giải thích nguồn:** Đại hội II bầu Hồ Chí Minh làm Chủ tịch Đảng và Trường Chinh làm Tổng Bí thư.
+
 ---
 
 ## VNR202-Q0175
@@ -3196,6 +3496,8 @@
 - D. Thuộc địa, nửa phong kiến
 
 **Đáp án nguồn:** A — **A.** Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến
+
+**Giải thích nguồn:** Chính cương 1951 xác định xã hội Việt Nam có ba tính chất: dân chủ nhân dân, một phần thuộc địa và nửa phong kiến. Ba tính chất này đang đấu tranh lẫn nhau.
 
 ---
 
@@ -3235,6 +3537,8 @@
 
 **Đáp án nguồn:** A — **A.** Đánh đuổi đế quốc xâm lược, giành độc lập và thống nhất thật sự; xóa bỏ di tích phong kiến, nửa phong kiến, người cày có ruộng; phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội
 
+**Giải thích nguồn:** Chính cương 1951 nêu ba nhiệm vụ: đánh đuổi đế quốc, giành độc lập thống nhất; xóa bỏ di tích phong kiến, người cày có ruộng; phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội.
+
 ---
 
 ## VNR202-Q0178
@@ -3273,6 +3577,8 @@
 
 **Đáp án nguồn:** B — **B.** Tiến tới chủ nghĩa xã hội
 
+**Giải thích nguồn:** Chính cương 1951 xác định cách mạng dân tộc dân chủ nhân dân nhất định sẽ tiến lên chủ nghĩa xã hội.
+
 ---
 
 ## VNR202-Q0180
@@ -3290,6 +3596,8 @@
 - D. Đấu tranh kiên trì, trải qua hai giai đoạn
 
 **Đáp án nguồn:** A — **A.** Đấu tranh lâu dài, đại thể trải qua ba giai đoạn
+
+**Giải thích nguồn:** Đại hội II xác định con đường lên chủ nghĩa xã hội là cuộc đấu tranh lâu dài, đại thể trải qua ba giai đoạn.
 
 ---
 
@@ -3309,6 +3617,8 @@
 
 **Đáp án nguồn:** B — **B.** 3/1951
 
+**Giải thích nguồn:** Ngày 11/3/1951, Liên minh nhân dân Việt - Miên - Lào được thành lập để đoàn kết ba nước chống kẻ thù chung.
+
 ---
 
 ## VNR202-Q0182
@@ -3326,6 +3636,8 @@
 - D. Leclerc
 
 **Đáp án nguồn:** A — **A.** Navarre
+
+**Giải thích nguồn:** Tháng 5/1953, Pháp - Mỹ cử tướng Navarre sang Đông Dương. Kế hoạch Navarre nhằm trong 18 tháng giành thắng lợi quyết định để kết thúc chiến tranh trong danh dự.
 
 ---
 
@@ -3345,6 +3657,8 @@
 
 **Đáp án nguồn:** B — **B.** Kế hoạch Navarre
 
+**Giải thích nguồn:** Kế hoạch Navarre (1953) là kế hoạch quân sự lớn nhất, có quy mô và tham vọng cao nhất của Pháp với sự giúp đỡ của Mỹ.
+
 ---
 
 ## VNR202-Q0184
@@ -3362,6 +3676,8 @@
 - D. Đánh chắc, tiến chắc
 
 **Đáp án nguồn:** D — **D.** Đánh chắc, tiến chắc
+
+**Giải thích nguồn:** Ban đầu dự định "đánh nhanh, thắng nhanh", sau đó Đại tướng Võ Nguyên Giáp quyết định chuyển sang "đánh chắc, tiến chắc" để bảo đảm thắng lợi.
 
 ---
 
@@ -3381,6 +3697,8 @@
 
 **Đáp án nguồn:** B — **B.** 3
 
+**Giải thích nguồn:** Chiến dịch Điện Biên Phủ gồm 3 đợt tiến công: đợt 1 (13–17/3), đợt 2 (30/3–30/4), đợt 3 (1–7/5/1954).
+
 ---
 
 ## VNR202-Q0186
@@ -3398,6 +3716,8 @@
 - D. 2/3/1954 – 10/5/1954
 
 **Đáp án nguồn:** A — **A.** 13/3/1954 – 7/5/1954
+
+**Giải thích nguồn:** Chiến dịch bắt đầu ngày 13/3/1954 (đánh Him Lam) và kết thúc ngày 7/5/1954 khi bắt sống tướng De Castries.
 
 ---
 
@@ -3417,6 +3737,8 @@
 
 **Đáp án nguồn:** C — **C.** Điện Biên Phủ 1954
 
+**Giải thích nguồn:** Chiến thắng Điện Biên Phủ làm phá sản hoàn toàn kế hoạch Navarre. Các chiến thắng Đông - Xuân trước đó mới bước đầu làm phá sản kế hoạch này.
+
 ---
 
 ## VNR202-Q0188
@@ -3434,6 +3756,8 @@
 - D. Chỉ bước đầu làm phá sản kế hoạch Navarre
 
 **Đáp án nguồn:** B — **B.** Làm phá sản hoàn toàn kế hoạch Navarre
+
+**Giải thích nguồn:** Ý nghĩa trực tiếp nhất là làm phá sản hoàn toàn kế hoạch Navarre. Chiến thắng này cũng tạo cơ sở cho Hiệp định Genève, chứ chưa phải mốc kết thúc kháng chiến.
 
 ---
 
@@ -3453,6 +3777,8 @@
 
 **Đáp án nguồn:** B — **B.** Cuộc kháng chiến chống Pháp
 
+**Giải thích nguồn:** Chiến thắng Điện Biên Phủ là đỉnh cao của cuộc kháng chiến chống thực dân Pháp, đập tan kế hoạch quân sự lớn nhất của Pháp.
+
 ---
 
 ## VNR202-Q0190
@@ -3470,6 +3796,8 @@
 - D. Chiến dịch Hồ Chí Minh 1975
 
 **Đáp án nguồn:** B — **B.** Điện Biên Phủ 1954
+
+**Giải thích nguồn:** Chiến thắng Điện Biên Phủ được đánh giá như "một Bạch Đằng, một Chi Lăng, một Đống Đa của thế kỷ XX", tức là những chiến công oanh liệt nhất của dân tộc.
 
 ---
 
@@ -3489,6 +3817,8 @@
 
 **Đáp án nguồn:** C — **C.** Điện Biên Phủ 1954
 
+**Giải thích nguồn:** Chiến thắng Điện Biên Phủ (7/5/1954) diễn ra ngay trước Hội nghị Genève (8/5/1954), là đòn quyết định buộc Pháp phải ký hiệp định.
+
 ---
 
 ## VNR202-Q0192
@@ -3506,6 +3836,8 @@
 - D. Sợ Trung Quốc đưa quân giúp Việt Nam
 
 **Đáp án nguồn:** B — **B.** Thất bại ở Điện Biên Phủ
+
+**Giải thích nguồn:** Thất bại nặng nề ở Điện Biên Phủ khiến Pháp không còn khả năng tiếp tục chiến tranh, buộc phải đàm phán nghiêm túc tại Genève.
 
 ---
 
@@ -3525,6 +3857,8 @@
 
 **Đáp án nguồn:** C — **C.** Phạm Văn Đồng
 
+**Giải thích nguồn:** Phó Thủ tướng Phạm Văn Đồng làm trưởng đoàn Việt Nam Dân chủ Cộng hòa tại Hội nghị Genève 1954.
+
 ---
 
 ## VNR202-Q0194
@@ -3542,6 +3876,8 @@
 - D. 81 ngày
 
 **Đáp án nguồn:** C — **C.** 75 ngày
+
+**Giải thích nguồn:** Hội nghị Genève họp từ 8/5 đến 21/7/1954, tức khoảng 75 ngày.
 
 ---
 
@@ -3561,6 +3897,8 @@
 
 **Đáp án nguồn:** A — **A.** Vĩ tuyến 17
 
+**Giải thích nguồn:** Hiệp định Genève lấy vĩ tuyến 17 (sông Bến Hải) làm giới tuyến quân sự tạm thời, chờ tổng tuyển cử thống nhất vào năm 1956.
+
 ---
 
 ## VNR202-Q0196
@@ -3578,6 +3916,8 @@
 - D. Ngừng bắn, lập lại hòa bình
 
 **Đáp án nguồn:** A — **A.** Độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ
+
+**Giải thích nguồn:** Hiệp định Genève ghi nhận các quyền dân tộc cơ bản: độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam, Lào, Campuchia.
 
 ---
 
@@ -3597,6 +3937,8 @@
 
 **Đáp án nguồn:** C — **C.** Các nước cam kết tôn trọng các quyền dân tộc cơ bản của nhân dân Việt Nam
 
+**Giải thích nguồn:** Cả hai hiệp định đều buộc các nước cam kết tôn trọng các quyền dân tộc cơ bản của Việt Nam. Hội nghị Paris không có đủ 5 nước thường trực Hội đồng Bảo an như Genève.
+
 ---
 
 ## VNR202-Q0198
@@ -3614,6 +3956,8 @@
 - D. Văn hóa
 
 **Đáp án nguồn:** A — **A.** Chính trị (Hiệp định Genève)
+
+**Giải thích nguồn:** Kháng chiến chống Pháp kết thúc bằng giải pháp chính trị: Hiệp định Genève 1954, trên cơ sở thắng lợi quân sự Điện Biên Phủ.
 
 ---
 
@@ -3633,6 +3977,8 @@
 
 **Đáp án nguồn:** C — **C.** Hiệp định Genève 1954
 
+**Giải thích nguồn:** Hiệp định Genève 1954 buộc Pháp chấm dứt chiến tranh, rút quân, công nhận các quyền dân tộc cơ bản. Đây là thắng lợi ngoại giao lớn nhất trong kháng chiến chống Pháp.
+
 ---
 
 ## VNR202-Q0200
@@ -3650,6 +3996,8 @@
 - D. Liên minh Việt – Lào – Campuchia và sự ủng hộ quốc tế
 
 **Đáp án nguồn:** A — **A.** Sự lãnh đạo của Đảng với đường lối kháng chiến đúng đắn
+
+**Giải thích nguồn:** Nguyên nhân căn bản nhất là sự lãnh đạo của Đảng với đường lối kháng chiến đúng đắn: toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính.
 
 ---
 
@@ -3669,6 +4017,8 @@
 
 **Đáp án nguồn:** C — **C.** Đề ra đường lối đúng đắn, sáng tạo, phù hợp thực tiễn ngay từ đầu
 
+**Giải thích nguồn:** Kinh nghiệm quan trọng là đề ra đường lối đúng đắn, sáng tạo, phù hợp thực tiễn ngay từ đầu, rồi bổ sung, phát triển trong quá trình kháng chiến.
+
 ---
 
 ## VNR202-Q0202
@@ -3686,6 +4036,8 @@
 - D. Nhiều điều khoản của Hiệp định Genève chưa được thực hiện
 
 **Đáp án nguồn:** D — **D.** Nhiều điều khoản của Hiệp định Genève chưa được thực hiện
+
+**Giải thích nguồn:** Năm 1956, Pháp rút khỏi miền Nam khi nhiều điều khoản của Hiệp định Genève, nhất là tổng tuyển cử thống nhất, chưa được thực hiện. Mỹ thay chân Pháp.
 
 ---
 
@@ -3705,6 +4057,8 @@
 
 **Đáp án nguồn:** C — **C.** Đất nước bị chia cắt thành hai miền với hai chế độ chính trị – xã hội khác nhau
 
+**Giải thích nguồn:** Sau Hiệp định Genève, đất nước bị chia cắt tạm thời ở vĩ tuyến 17: miền Bắc đi lên chủ nghĩa xã hội, miền Nam dưới ách thống trị của Mỹ - Diệm.
+
 ---
 
 ## VNR202-Q0204
@@ -3722,6 +4076,8 @@
 - D. Đất nước tạm chia làm hai miền với hai chế độ chính trị – xã hội khác nhau
 
 **Đáp án nguồn:** D — **D.** Đất nước tạm chia làm hai miền với hai chế độ chính trị – xã hội khác nhau
+
+**Giải thích nguồn:** Đặc điểm lớn nhất là một đảng lãnh đạo một nước bị chia làm hai miền, có hai chế độ chính trị - xã hội khác nhau. Các ý còn lại chỉ là những biểu hiện cụ thể.
 
 ---
 
@@ -3741,6 +4097,8 @@
 
 **Đáp án nguồn:** D — **D.** Tiến hành đồng thời cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam
 
+**Giải thích nguồn:** Điểm đặc biệt là cùng lúc tiến hành hai chiến lược cách mạng: cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam.
+
 ---
 
 ## VNR202-Q0206
@@ -3758,6 +4116,8 @@
 - D. Mỹ âm mưu bá chủ toàn cầu
 
 **Đáp án nguồn:** A, B, C — **A.** Hệ thống xã hội chủ nghĩa lớn mạnh; **B.** Phong trào giải phóng dân tộc trên thế giới dâng cao; **C.** Miền Bắc được giải phóng, trở thành hậu phương lớn
+
+**Giải thích nguồn:** Thuận lợi gồm hệ thống xã hội chủ nghĩa lớn mạnh, phong trào giải phóng dân tộc dâng cao và miền Bắc được giải phóng làm hậu phương. Âm mưu bá chủ của Mỹ là khó khăn.
 
 ---
 
@@ -3777,6 +4137,8 @@
 
 **Đáp án nguồn:** D — **D.** Hàn gắn vết thương chiến tranh, khôi phục kinh tế
 
+**Giải thích nguồn:** Ngay sau năm 1954, miền Bắc bị chiến tranh tàn phá nặng nề. Nhiệm vụ trước mắt là hàn gắn vết thương chiến tranh, khôi phục kinh tế (1954–1957).
+
 ---
 
 ## VNR202-Q0208
@@ -3794,6 +4156,8 @@
 - D. Khôi phục thương nghiệp
 
 **Đáp án nguồn:** A — **A.** Khôi phục và phát triển sản xuất nông nghiệp
+
+**Giải thích nguồn:** Miền Bắc là nền kinh tế nông nghiệp, lại vừa qua nạn đói, nên trọng tâm là khôi phục và phát triển sản xuất nông nghiệp, gắn với cải cách ruộng đất.
 
 ---
 
@@ -3813,6 +4177,8 @@
 
 **Đáp án nguồn:** D — **D.** Tất cả các cách trên
 
+**Giải thích nguồn:** Mỹ - Diệm phá hoại Hiệp định Genève bằng nhiều cách: từ chối hiệp thương, tổng tuyển cử, ban hành Luật 10/59 để đàn áp, lập ấp chiến lược để kìm kẹp nhân dân.
+
 ---
 
 ## VNR202-Q0210
@@ -3830,6 +4196,8 @@
 - D. Luật cải cách điền địa
 
 **Đáp án nguồn:** A — **A.** Luật 10/59
+
+**Giải thích nguồn:** Năm 1959, chính quyền Diệm ban hành Luật 10/59, đặt "cộng sản ra ngoài vòng pháp luật", lê máy chém khắp miền Nam để đàn áp người yêu nước.
 
 ---
 
@@ -3849,6 +4217,8 @@
 
 **Đáp án nguồn:** B — **B.** Chính quyền Diệm ban hành Luật 10/59
 
+**Giải thích nguồn:** Luật 10/59 đẩy chính sách khủng bố lên cao, khiến nhân dân miền Nam không thể sống như cũ. Đó là nguyên nhân trực tiếp làm bùng nổ Đồng khởi.
+
 ---
 
 ## VNR202-Q0212
@@ -3866,6 +4236,8 @@
 - D. Hội nghị Trung ương 15 khóa II (1/1959)
 
 **Đáp án nguồn:** D — **D.** Hội nghị Trung ương 15 khóa II (1/1959)
+
+**Giải thích nguồn:** Nghị quyết Trung ương 15 (1/1959) cho phép nhân dân miền Nam dùng bạo lực cách mạng đánh đổ Mỹ - Diệm, mở đường cho phong trào Đồng khởi (1959–1960).
 
 ---
 
@@ -3885,6 +4257,8 @@
 
 **Đáp án nguồn:** A — **A.** Hội nghị Trung ương 15 (1/1959)
 
+**Giải thích nguồn:** Hội nghị Trung ương 15 khóa II (1/1959) xác định con đường cơ bản của cách mạng miền Nam là dùng bạo lực cách mạng, khởi nghĩa giành chính quyền.
+
 ---
 
 ## VNR202-Q0214
@@ -3902,6 +4276,8 @@
 - D. Tập trung toàn lực đấu tranh ngoại giao
 
 **Đáp án nguồn:** B — **B.** Kết hợp đấu tranh chính trị với vũ trang, tiến tới khởi nghĩa giành chính quyền về tay nhân dân
+
+**Giải thích nguồn:** Nghị quyết 15 chuyển từ đấu tranh chính trị đơn thuần sang kết hợp đấu tranh chính trị với vũ trang, tiến tới khởi nghĩa giành chính quyền về tay nhân dân.
 
 ---
 
@@ -3941,6 +4317,8 @@
 
 **Đáp án nguồn:** A — **A.** Chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công
 
+**Giải thích nguồn:** Đồng khởi đánh dấu bước phát triển nhảy vọt: cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công. Chính quyền Diệm chưa bị lật đổ hoàn toàn.
+
 ---
 
 ## VNR202-Q0217
@@ -3958,6 +4336,8 @@
 - D. Việt Nam hóa chiến tranh
 
 **Đáp án nguồn:** A — **A.** Chiến tranh đơn phương
+
+**Giải thích nguồn:** Đồng khởi (1959–1960) làm phá sản chiến lược "chiến tranh đơn phương" của Mỹ - Diệm, buộc Mỹ chuyển sang "chiến tranh đặc biệt".
 
 ---
 
@@ -3977,6 +4357,8 @@
 
 **Đáp án nguồn:** B — **B.** Tây Ninh
 
+**Giải thích nguồn:** Mặt trận Dân tộc giải phóng miền Nam Việt Nam được thành lập ngày 20/12/1960 tại Tân Lập (Tây Ninh).
+
 ---
 
 ## VNR202-Q0219
@@ -3994,6 +4376,8 @@
 - D. Trường Chinh
 
 **Đáp án nguồn:** A — **A.** Nguyễn Hữu Thọ
+
+**Giải thích nguồn:** Luật sư Nguyễn Hữu Thọ được bầu làm Chủ tịch Mặt trận Dân tộc giải phóng miền Nam Việt Nam.
 
 ---
 
@@ -4013,6 +4397,8 @@
 
 **Đáp án nguồn:** B — **B.** 1959
 
+**Giải thích nguồn:** Tháng 5/1959, Đoàn 559 được thành lập để mở đường Trường Sơn (đường Hồ Chí Minh trên bộ), chi viện cho miền Nam.
+
 ---
 
 ## VNR202-Q0221
@@ -4030,6 +4416,8 @@
 - D. Thương nghiệp tư nhân được ưu tiên, chiếm lĩnh thị trường
 
 **Đáp án nguồn:** D — **D.** Thương nghiệp tư nhân được ưu tiên, chiếm lĩnh thị trường
+
+**Giải thích nguồn:** Kế hoạch 5 năm lần thứ nhất ưu tiên công nghiệp nặng và kinh tế quốc doanh, cải tạo thương nghiệp tư nhân. Vì vậy D không phải thành tựu.
 
 ---
 
@@ -4049,6 +4437,8 @@
 
 **Đáp án nguồn:** B — **B.** Hà Nội
 
+**Giải thích nguồn:** Đại hội III họp tháng 9/1960 tại Hà Nội. Đây là Đại hội đầu tiên Đảng họp ở thủ đô.
+
 ---
 
 ## VNR202-Q0223
@@ -4066,6 +4456,8 @@
 - D. Cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam
 
 **Đáp án nguồn:** D — **D.** Cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam
+
+**Giải thích nguồn:** Đại hội III đề ra đường lối tiến hành đồng thời hai chiến lược cách mạng: xã hội chủ nghĩa ở miền Bắc và dân tộc dân chủ nhân dân ở miền Nam.
 
 ---
 
@@ -4085,6 +4477,8 @@
 
 **Đáp án nguồn:** A — **A.** Tiến hành cách mạng XHCN ở miền Bắc; giải phóng miền Nam, thống nhất nước nhà
 
+**Giải thích nguồn:** Hai nhiệm vụ chiến lược là tiến hành cách mạng xã hội chủ nghĩa ở miền Bắc, và giải phóng miền Nam, thống nhất nước nhà.
+
 ---
 
 ## VNR202-Q0225
@@ -4102,6 +4496,8 @@
 - D. 5
 
 **Đáp án nguồn:** A — **A.** 2
+
+**Giải thích nguồn:** Đại hội III xác định phải tiến hành đồng thời 2 chiến lược cách mạng ở hai miền.
 
 ---
 
@@ -4121,6 +4517,8 @@
 
 **Đáp án nguồn:** A — **A.** Cách mạng XHCN ở miền Bắc
 
+**Giải thích nguồn:** Cách mạng xã hội chủ nghĩa ở miền Bắc giữ vai trò quyết định nhất đối với cách mạng cả nước, vì miền Bắc là hậu phương lớn.
+
 ---
 
 ## VNR202-Q0227
@@ -4138,6 +4536,8 @@
 - D. Vì nó trực tiếp đánh đổ ách thống trị của Mỹ và chính quyền tay sai
 
 **Đáp án nguồn:** D — **D.** Vì nó trực tiếp đánh đổ ách thống trị của Mỹ và chính quyền tay sai
+
+**Giải thích nguồn:** Cách mạng miền Nam trực tiếp đánh đổ ách thống trị của Mỹ và tay sai, nên giữ vai trò quyết định trực tiếp đối với việc giải phóng miền Nam.
 
 ---
 
@@ -4157,6 +4557,8 @@
 
 **Đáp án nguồn:** A — **A.** Có quan hệ mật thiết và thúc đẩy lẫn nhau
 
+**Giải thích nguồn:** Đại hội III khẳng định nhiệm vụ cách mạng hai miền có quan hệ mật thiết và thúc đẩy lẫn nhau, nhằm mục tiêu chung là hòa bình, thống nhất Tổ quốc.
+
 ---
 
 ## VNR202-Q0229
@@ -4174,6 +4576,8 @@
 - D. Giải phóng miền Nam, hòa bình, thống nhất Tổ quốc
 
 **Đáp án nguồn:** D — **D.** Giải phóng miền Nam, hòa bình, thống nhất Tổ quốc
+
+**Giải thích nguồn:** Mục tiêu chung trước mắt của cách mạng cả nước là giải phóng miền Nam, thực hiện hòa bình, thống nhất Tổ quốc.
 
 ---
 
@@ -4193,6 +4597,8 @@
 
 **Đáp án nguồn:** B — **B.** Đại hội III
 
+**Giải thích nguồn:** Đại hội III (1960) đề ra đường lối chung của cách mạng xã hội chủ nghĩa ở miền Bắc.
+
 ---
 
 ## VNR202-Q0231
@@ -4210,6 +4616,8 @@
 - D. Đại hội IV
 
 **Đáp án nguồn:** C — **C.** Đại hội III
+
+**Giải thích nguồn:** Đại hội III (1960) thông qua nghị quyết về đường lối cách mạng hai miền, trong đó có đường lối cách mạng miền Nam.
 
 ---
 
@@ -4229,6 +4637,8 @@
 
 **Đáp án nguồn:** B — **B.** Công nghiệp hóa xã hội chủ nghĩa
 
+**Giải thích nguồn:** Đại hội III xác định công nghiệp hóa xã hội chủ nghĩa là nhiệm vụ trung tâm của cả thời kỳ quá độ ở miền Bắc.
+
 ---
 
 ## VNR202-Q0233
@@ -4246,6 +4656,8 @@
 - D. Nhận thức về con đường đi lên CNXH còn giản đơn
 
 **Đáp án nguồn:** D — **D.** Nhận thức về con đường đi lên CNXH còn giản đơn
+
+**Giải thích nguồn:** Đại hội III còn nhận thức giản đơn về con đường lên chủ nghĩa xã hội, muốn đi nhanh, nóng vội trong cải tạo và xây dựng.
 
 ---
 
@@ -4285,6 +4697,8 @@
 
 **Đáp án nguồn:** B — **B.** 1961–1965
 
+**Giải thích nguồn:** Mỹ thực hiện "chiến tranh đặc biệt" từ năm 1961 đến 1965, dưới thời Kennedy và Johnson.
+
 ---
 
 ## VNR202-Q0236
@@ -4302,6 +4716,8 @@
 - D. Chiến tranh thực dân mới, dùng quân đội tay sai do cố vấn Mỹ chỉ huy, vũ khí Mỹ
 
 **Đáp án nguồn:** D — **D.** Chiến tranh thực dân mới, dùng quân đội tay sai do cố vấn Mỹ chỉ huy, vũ khí Mỹ
+
+**Giải thích nguồn:** "Chiến tranh đặc biệt" là chiến tranh thực dân mới, dùng quân đội Sài Gòn làm lực lượng chính, do cố vấn Mỹ chỉ huy, dựa vào vũ khí và trang bị của Mỹ.
 
 ---
 
@@ -4321,6 +4737,8 @@
 
 **Đáp án nguồn:** A — **A.** Dùng người Việt đánh người Việt
 
+**Giải thích nguồn:** Âm mưu cơ bản của "chiến tranh đặc biệt" là "dùng người Việt đánh người Việt". "Dùng người Đông Dương đánh người Đông Dương" là của "Việt Nam hóa chiến tranh".
+
 ---
 
 ## VNR202-Q0238
@@ -4338,6 +4756,8 @@
 - D. Đông Dương hóa chiến tranh
 
 **Đáp án nguồn:** B — **B.** Chiến tranh cục bộ
+
+**Giải thích nguồn:** Thất bại của "chiến tranh đặc biệt" buộc Mỹ trực tiếp đưa quân viễn chinh vào miền Nam từ năm 1965, chuyển sang "chiến tranh cục bộ".
 
 ---
 
@@ -4357,6 +4777,8 @@
 
 **Đáp án nguồn:** C — **C.** Chiến tranh cục bộ
 
+**Giải thích nguồn:** Giai đoạn 1965–1968, Mỹ tiến hành "chiến tranh cục bộ" ở miền Nam, đồng thời dùng không quân, hải quân đánh phá miền Bắc.
+
 ---
 
 ## VNR202-Q0240
@@ -4374,6 +4796,8 @@
 - D. Chỉ quân đội Mỹ
 
 **Đáp án nguồn:** A — **A.** Quân Mỹ, quân đồng minh và quân đội Sài Gòn
+
+**Giải thích nguồn:** "Chiến tranh cục bộ" dùng quân Mỹ làm lực lượng chủ yếu, cùng quân đồng minh và quân đội Sài Gòn.
 
 ---
 
@@ -4393,6 +4817,8 @@
 
 **Đáp án nguồn:** A — **A.** Đó là chiến tranh xâm lược thực dân mới, thực hiện trong thế thua, bị động nên chứa đầy mâu thuẫn chiến lược
 
+**Giải thích nguồn:** Đảng nhận định "chiến tranh cục bộ" vẫn là chiến tranh thực dân mới, được tiến hành trong thế thua, bị động, nên chứa đầy mâu thuẫn và nhất định thất bại.
+
 ---
 
 ## VNR202-Q0242
@@ -4410,6 +4836,8 @@
 - D. Cả ba khẩu hiệu trên
 
 **Đáp án nguồn:** A — **A.** Tất cả để đánh thắng giặc Mỹ xâm lược
+
+**Giải thích nguồn:** Hội nghị Trung ương 11 và 12 (1965) nêu khẩu hiệu "Tất cả để đánh thắng giặc Mỹ xâm lược", phát động kháng chiến chống Mỹ trên phạm vi cả nước.
 
 ---
 
@@ -4429,6 +4857,8 @@
 
 **Đáp án nguồn:** A — **A.** Miền Nam là tiền tuyến lớn, miền Bắc là hậu phương lớn; bảo vệ miền Bắc là nhiệm vụ của cả nước
 
+**Giải thích nguồn:** Đảng xác định miền Nam là tiền tuyến lớn, miền Bắc là hậu phương lớn. Bảo vệ miền Bắc là nhiệm vụ của cả nước.
+
 ---
 
 ## VNR202-Q0244
@@ -4446,6 +4876,8 @@
 - D. Không chuyển hướng kinh tế
 
 **Đáp án nguồn:** A — **A.** Chuyển hướng xây dựng kinh tế, tiếp tục xây dựng miền Bắc vững mạnh trong điều kiện có chiến tranh
+
+**Giải thích nguồn:** Khi Mỹ đánh phá miền Bắc, Đảng chủ trương chuyển hướng xây dựng kinh tế, vừa sản xuất vừa chiến đấu, tiếp tục xây dựng miền Bắc vững mạnh trong điều kiện có chiến tranh.
 
 ---
 
@@ -4465,6 +4897,8 @@
 
 **Đáp án nguồn:** D — **D.** Ngoại giao
 
+**Giải thích nguồn:** Hội nghị Trung ương 13 (1/1967) chủ trương mở mặt trận ngoại giao, kết hợp đánh và đàm, tiến công địch trên mặt trận đấu tranh ngoại giao.
+
 ---
 
 ## VNR202-Q0246
@@ -4482,6 +4916,8 @@
 - D. Di chúc
 
 **Đáp án nguồn:** A — **A.** Lời kêu gọi (17/7/1966)
+
+**Giải thích nguồn:** Câu này nằm trong Lời kêu gọi ngày 17/7/1966 của Chủ tịch Hồ Chí Minh, khi Mỹ leo thang đánh phá Hà Nội, Hải Phòng.
 
 ---
 
@@ -4501,6 +4937,8 @@
 
 **Đáp án nguồn:** A — **A.** Đã giáng đòn mạnh, buộc Mỹ phải ngồi vào bàn đàm phán
 
+**Giải thích nguồn:** Tết Mậu Thân giáng đòn bất ngờ, làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ xuống thang chiến tranh và ngồi vào bàn đàm phán ở Paris.
+
 ---
 
 ## VNR202-Q0248
@@ -4518,6 +4956,8 @@
 - D. Lật đổ chính quyền Sài Gòn
 
 **Đáp án nguồn:** A — **A.** Làm lung lay ý chí xâm lược của Mỹ
+
+**Giải thích nguồn:** Thành quả lớn nhất của Tết Mậu Thân là làm lung lay ý chí xâm lược của Mỹ, buộc Mỹ tuyên bố "phi Mỹ hóa" chiến tranh và đàm phán.
 
 ---
 
@@ -4537,6 +4977,8 @@
 
 **Đáp án nguồn:** B — **B.** Có biểu hiện chủ quan trong đánh giá tình hình, đề ra yêu cầu chưa sát thực tế
 
+**Giải thích nguồn:** Năm 1968, Đảng có biểu hiện chủ quan, đánh giá chưa đúng so sánh lực lượng, đề ra yêu cầu chưa sát thực tế, nên ta bị tổn thất nặng trong các đợt sau.
+
 ---
 
 ## VNR202-Q0250
@@ -4555,7 +4997,7 @@
 
 **Đáp án nguồn:** B — **B.** Thất bại nặng nề trong chiến tranh phá hoại miền Bắc
 
-**Giải thích nguồn:** Nguồn chọn B nhưng chính người tạo thẻ ghi chú: đúng nhất là "bị thiệt hại nặng nề ở cả hai miền". Cần đối chiếu đề thật.
+**Giải thích nguồn:** Cuối năm 1968, Mỹ bị thất bại nặng nề ở cả hai miền: chiến tranh phá hoại miền Bắc bị đánh bại, còn ở miền Nam bị đòn Tết Mậu Thân. Trong các phương án, B sát nhất với việc Mỹ phải ngừng ném bom miền Bắc (1/11/1968).
 
 ---
 
@@ -4575,6 +5017,8 @@
 
 **Đáp án nguồn:** D — **D.** Việt Nam hóa chiến tranh
 
+**Giải thích nguồn:** Năm 1969, Tổng thống Nixon chuyển sang chiến lược "Việt Nam hóa chiến tranh", rút dần quân Mỹ, tăng cường quân đội Sài Gòn.
+
 ---
 
 ## VNR202-Q0252
@@ -4592,6 +5036,8 @@
 - D. 27/1/1973
 
 **Đáp án nguồn:** D — **D.** 27/1/1973
+
+**Giải thích nguồn:** Ngày 27/1/1973, Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký chính thức.
 
 ---
 
@@ -4611,6 +5057,8 @@
 
 **Đáp án nguồn:** A — **A.** Nước Việt Nam
 
+**Giải thích nguồn:** Hiệp định Paris buộc Mỹ cam kết tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của nước Việt Nam (cả nước, không riêng miền nào).
+
 ---
 
 ## VNR202-Q0254
@@ -4628,6 +5076,8 @@
 - D. Kết thúc chiến tranh
 
 **Đáp án nguồn:** C — **C.** "Đánh cho Mỹ cút" – buộc quân Mỹ rút khỏi miền Nam
+
+**Giải thích nguồn:** Hiệp định Paris buộc quân Mỹ và đồng minh rút khỏi miền Nam, tức hoàn thành nhiệm vụ "đánh cho Mỹ cút". Nhiệm vụ "đánh cho ngụy nhào" hoàn thành năm 1975.
 
 ---
 
@@ -4647,6 +5097,8 @@
 
 **Đáp án nguồn:** C — **C.** Nó phản ánh tập trung những mâu thuẫn cơ bản của thời đại
 
+**Giải thích nguồn:** Kháng chiến chống Mỹ là "cuộc đụng đầu lịch sử" vì nó phản ánh tập trung các mâu thuẫn cơ bản của thời đại: giữa độc lập dân tộc, chủ nghĩa xã hội với chủ nghĩa đế quốc.
+
 ---
 
 ## VNR202-Q0256
@@ -4663,6 +5115,8 @@
 - C. Kết hợp khởi nghĩa từng phần của quần chúng với chiến tranh cách mạng
 
 **Đáp án nguồn:** C — **C.** Kết hợp khởi nghĩa từng phần của quần chúng với chiến tranh cách mạng
+
+**Giải thích nguồn:** Điểm mới là kết hợp khởi nghĩa của quần chúng với chiến tranh cách mạng, từ Đồng khởi đến Tổng tiến công và nổi dậy năm 1975.
 
 ---
 
@@ -4681,6 +5135,8 @@
 - D. Chỉ là người bạn của tiền tuyến
 
 **Đáp án nguồn:** A — **A.** Không thể phân biệt rạch ròi với tiền tuyến chỉ bằng yếu tố không gian
+
+**Giải thích nguồn:** Trong chiến tranh nhân dân, hậu phương và tiền tuyến đan xen nhau. Hậu phương không chỉ ở phía sau mà có cả trong lòng địch.
 
 ---
 
@@ -4720,6 +5176,8 @@
 
 **Đáp án nguồn:** B — **B.** 2
 
+**Giải thích nguồn:** Bộ Chính trị đề ra hai kế hoạch: kế hoạch chính giải phóng miền Nam trong hai năm 1975–1976, và kế hoạch dự phòng giải phóng ngay năm 1975 nếu có thời cơ.
+
 ---
 
 ## VNR202-Q0260
@@ -4737,6 +5195,8 @@
 - D. Giải phóng miền Nam trước mùa mưa 1975
 
 **Đáp án nguồn:** A — **A.** Giải phóng miền Nam ngay trong năm 1975
+
+**Giải thích nguồn:** Sau thắng lợi Buôn Ma Thuột, ngày 18/3/1975 Bộ Chính trị quyết định giải phóng miền Nam ngay trong năm 1975.
 
 ---
 
@@ -4756,6 +5216,8 @@
 
 **Đáp án nguồn:** D — **D.** Trước mùa mưa năm 1975
 
+**Giải thích nguồn:** Ngày 25/3/1975, Bộ Chính trị bổ sung quyết tâm: giải phóng miền Nam trước mùa mưa năm 1975 (tức trước tháng 5/1975).
+
 ---
 
 ## VNR202-Q0262
@@ -4773,6 +5235,8 @@
 - D. Hồ Chí Minh (4/1975)
 
 **Đáp án nguồn:** B — **B.** Tây Nguyên (3/1975)
+
+**Giải thích nguồn:** Tổng tiến công và nổi dậy mùa Xuân 1975 mở đầu bằng chiến dịch Tây Nguyên, với trận then chốt Buôn Ma Thuột (10/3/1975).
 
 ---
 
@@ -4792,6 +5256,8 @@
 
 **Đáp án nguồn:** A — **A.** Võ Nguyên Giáp
 
+**Giải thích nguồn:** Đại tướng Võ Nguyên Giáp ra mệnh lệnh "thần tốc, thần tốc hơn nữa, táo bạo, táo bạo hơn nữa..." (7/4/1975).
+
 ---
 
 ## VNR202-Q0264
@@ -4809,6 +5275,8 @@
 - D. Hoàng Văn Thái
 
 **Đáp án nguồn:** B — **B.** Văn Tiến Dũng
+
+**Giải thích nguồn:** Đại tướng Văn Tiến Dũng là Tư lệnh Chiến dịch Hồ Chí Minh, Phạm Hùng là Chính ủy.
 
 ---
 
@@ -4828,6 +5296,8 @@
 
 **Đáp án nguồn:** A — **A.** Hồ Chí Minh
 
+**Giải thích nguồn:** Chiến dịch Hồ Chí Minh (26–30/4/1975) giải phóng Sài Gòn, kết thúc thắng lợi cuộc kháng chiến chống Mỹ, cứu nước.
+
 ---
 
 ## VNR202-Q0266
@@ -4846,6 +5316,8 @@
 
 **Đáp án nguồn:** D — **D.** Kết thúc hoàn toàn chiến tranh giải phóng dân tộc, chấm dứt ách thống trị thực dân – đế quốc trên cả nước
 
+**Giải thích nguồn:** Điện Biên Phủ chỉ đập tan kế hoạch Navarre và giải phóng miền Bắc. Chiến dịch Hồ Chí Minh kết thúc hoàn toàn chiến tranh giải phóng, chấm dứt ách thống trị đế quốc trên cả nước.
+
 ---
 
 ## VNR202-Q0267
@@ -4863,6 +5335,8 @@
 - D. Kết hợp sức mạnh dân tộc với sức mạnh thời đại
 
 **Đáp án nguồn:** B — **B.** Có đường lối cách mạng đúng đắn, sáng tạo, độc lập, tự chủ
+
+**Giải thích nguồn:** Đảng lãnh đạo bằng đường lối đúng đắn, sáng tạo, độc lập, tự chủ: tiến hành đồng thời hai chiến lược cách mạng ở hai miền. Đó là nhân tố hàng đầu của thắng lợi.
 
 ---
 
@@ -4902,6 +5376,8 @@
 
 **Đáp án nguồn:** B — **B.** Hòa bình, độc lập, thống nhất, cả nước quá độ lên chủ nghĩa xã hội
 
+**Giải thích nguồn:** Sau thắng lợi năm 1975, đất nước hòa bình, độc lập, thống nhất, cả nước bước vào thời kỳ quá độ lên chủ nghĩa xã hội.
+
 ---
 
 ## VNR202-Q0270
@@ -4919,6 +5395,8 @@
 - D. Thống nhất đất nước về mặt Nhà nước
 
 **Đáp án nguồn:** D — **D.** Thống nhất đất nước về mặt Nhà nước
+
+**Giải thích nguồn:** Sau năm 1975, mỗi miền vẫn có một chính quyền riêng. Vì vậy nhiệm vụ cấp bách đầu tiên là thống nhất đất nước về mặt Nhà nước.
 
 ---
 
@@ -4938,6 +5416,8 @@
 
 **Đáp án nguồn:** B — **B.** Thống nhất
 
+**Giải thích nguồn:** Hội nghị Trung ương 24 (9/1975) khẳng định thống nhất đất nước vừa là nguyện vọng tha thiết của nhân dân, vừa là quy luật khách quan của cách mạng Việt Nam.
+
 ---
 
 ## VNR202-Q0272
@@ -4955,6 +5435,8 @@
 - D. Hà Nội
 
 **Đáp án nguồn:** A — **A.** Sài Gòn
+
+**Giải thích nguồn:** Hội nghị Hiệp thương chính trị thống nhất đất nước họp từ 15 đến 21/11/1975 tại Sài Gòn, nhất trí tổ chức tổng tuyển cử bầu Quốc hội chung.
 
 ---
 
@@ -4994,6 +5476,8 @@
 
 **Đáp án nguồn:** B — **B.** Chính phủ VNDCCH và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam
 
+**Giải thích nguồn:** Hai chính quyền được thống nhất là Chính phủ Việt Nam Dân chủ Cộng hòa ở miền Bắc và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam.
+
 ---
 
 ## VNR202-Q0275
@@ -5011,6 +5495,8 @@
 - D. Đại hội IV của Đảng (12/1976)
 
 **Đáp án nguồn:** C — **C.** Tổng tuyển cử bầu Quốc hội chung cả nước (4/1976) và kỳ họp đầu tiên của Quốc hội khóa VI
+
+**Giải thích nguồn:** Tổng tuyển cử ngày 25/4/1976 và kỳ họp thứ nhất Quốc hội khóa VI (6–7/1976) hoàn thành thống nhất đất nước về mặt Nhà nước.
 
 ---
 
@@ -5030,6 +5516,8 @@
 
 **Đáp án nguồn:** A — **A.** Phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín
 
+**Giải thích nguồn:** Tổng tuyển cử năm 1976 tiến hành theo nguyên tắc dân chủ: phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín.
+
 ---
 
 ## VNR202-Q0277
@@ -5047,6 +5535,8 @@
 - D. 12/1976
 
 **Đáp án nguồn:** C — **C.** 7/1976
+
+**Giải thích nguồn:** Ngày 2/7/1976, Quốc hội khóa VI quyết định tên nước, quốc kỳ, quốc ca, thủ đô. Từ đó Việt Nam hoàn thành thống nhất đất nước về mặt Nhà nước.
 
 ---
 
@@ -5066,6 +5556,8 @@
 
 **Đáp án nguồn:** B — **B.** 2/7/1976
 
+**Giải thích nguồn:** Ngày 2/7/1976, Quốc hội khóa VI quyết định đặt tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam.
+
 ---
 
 ## VNR202-Q0279
@@ -5083,6 +5575,8 @@
 - D. Việt Nam Dân chủ Cộng hòa
 
 **Đáp án nguồn:** A — **A.** Cộng hòa xã hội chủ nghĩa Việt Nam
+
+**Giải thích nguồn:** Kỳ họp thứ nhất Quốc hội khóa VI quyết định tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam, thủ đô Hà Nội, Sài Gòn đổi tên thành Thành phố Hồ Chí Minh.
 
 ---
 
@@ -5102,6 +5596,8 @@
 
 **Đáp án nguồn:** B — **B.** Tôn Đức Thắng
 
+**Giải thích nguồn:** Quốc hội khóa VI bầu Tôn Đức Thắng làm Chủ tịch nước, Phạm Văn Đồng làm Thủ tướng.
+
 ---
 
 ## VNR202-Q0281
@@ -5119,6 +5615,8 @@
 - D. Đảng Nhân dân cách mạng Việt Nam
 
 **Đáp án nguồn:** B — **B.** Đảng Cộng sản Việt Nam
+
+**Giải thích nguồn:** Đại hội IV (12/1976) đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam.
 
 ---
 
@@ -5158,6 +5656,8 @@
 
 **Đáp án nguồn:** A — **A.** Là Đại hội toàn thắng của sự nghiệp giải phóng dân tộc, thống nhất Tổ quốc
 
+**Giải thích nguồn:** Đại hội IV (12/1976) là Đại hội đầu tiên sau khi đất nước thống nhất, được gọi là "Đại hội toàn thắng của sự nghiệp giải phóng dân tộc, thống nhất Tổ quốc". C và D là Đại hội VI.
+
 ---
 
 ## VNR202-Q0284
@@ -5175,6 +5675,8 @@
 - D. 5
 
 **Đáp án nguồn:** B — **B.** 3
+
+**Giải thích nguồn:** Đại hội IV nêu 3 đặc điểm lớn, trong đó đặc điểm lớn nhất là từ nền sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn tư bản chủ nghĩa.
 
 ---
 
@@ -5194,7 +5696,7 @@
 
 **Đáp án nguồn:** C — **C.** Nước ta từ một xã hội mà nền kinh tế còn phổ biến là sản xuất nhỏ tiến thẳng lên CNXH, bỏ qua giai đoạn tư bản chủ nghĩa
 
-**Giải thích nguồn:** Nguồn Quizlet chọn A; theo Báo cáo chính trị Đại hội IV, đặc điểm lớn nhất là từ sản xuất nhỏ tiến thẳng lên CNXH. Cần đối chiếu đề thật.
+**Giải thích nguồn:** Theo Báo cáo chính trị Đại hội IV, đặc điểm lớn nhất là nước ta từ nền sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa. Phương án A là đặc điểm thứ nhất nên dễ gây nhầm.
 
 ---
 
@@ -5214,6 +5716,8 @@
 
 **Đáp án nguồn:** A — **A.** Kế hoạch nhà nước 5 năm 1976–1980
 
+**Giải thích nguồn:** Đại hội IV thông qua kế hoạch Nhà nước 5 năm lần thứ hai (1976–1980). Các phương án còn lại thuộc thời kỳ đổi mới.
+
 ---
 
 ## VNR202-Q0287
@@ -5231,6 +5735,8 @@
 - D. Bảo đảm nhu cầu đời sống nhân dân, tích lũy để xây dựng cơ sở vật chất – kỹ thuật của CNXH
 
 **Đáp án nguồn:** D — **D.** Bảo đảm nhu cầu đời sống nhân dân, tích lũy để xây dựng cơ sở vật chất – kỹ thuật của CNXH
+
+**Giải thích nguồn:** Kế hoạch 1976–1980 nhằm bảo đảm nhu cầu đời sống nhân dân, đồng thời tích lũy để xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội.
 
 ---
 
@@ -5250,6 +5756,8 @@
 
 **Đáp án nguồn:** A — **A.** Đặt mục tiêu cơ bản hoàn thành đưa nền kinh tế từ sản xuất nhỏ lên sản xuất lớn XHCN trong khoảng 20 năm
 
+**Giải thích nguồn:** Đại hội IV nóng vội khi đặt mục tiêu hoàn thành đưa nền kinh tế từ sản xuất nhỏ lên sản xuất lớn xã hội chủ nghĩa trong khoảng 20 năm. Đây là hạn chế chủ quan, duy ý chí.
+
 ---
 
 ## VNR202-Q0289
@@ -5268,6 +5776,8 @@
 
 **Đáp án nguồn:** D — **D.** Từ nền sản xuất nhỏ là phổ biến quá độ lên CNXH, không qua chế độ TBCN
 
+**Giải thích nguồn:** Đặc điểm lớn nhất là nước ta đi từ nền sản xuất nhỏ là phổ biến lên chủ nghĩa xã hội, không qua giai đoạn phát triển tư bản chủ nghĩa.
+
 ---
 
 ## VNR202-Q0290
@@ -5284,6 +5794,8 @@
 - C. Thời kỳ đổi mới
 
 **Đáp án nguồn:** A — **A.** Chuyên chính vô sản (1975–1986)
+
+**Giải thích nguồn:** Thời kỳ 1975–1986 xây dựng hệ thống chuyên chính vô sản, với cốt lõi là sự lãnh đạo toàn diện, tuyệt đối của Đảng.
 
 ---
 
@@ -5323,6 +5835,8 @@
 
 **Đáp án nguồn:** B — **B.** Nông nghiệp
 
+**Giải thích nguồn:** Đại hội V (3/1982) xác định nông nghiệp là mặt trận hàng đầu, thay vì ưu tiên công nghiệp nặng như trước.
+
 ---
 
 ## VNR202-Q0293
@@ -5340,6 +5854,8 @@
 - D. Vì là động lực công nghiệp hóa – hiện đại hóa
 
 **Đáp án nguồn:** C — **C.** Vì phù hợp điều kiện nước ta, khai thác tiềm năng lao động, đất đai, ngành nghề, tạo tiền đề cho chặng đường tiếp theo
+
+**Giải thích nguồn:** Nông nghiệp phù hợp điều kiện nước ta: tận dụng lao động, đất đai, ngành nghề, giải quyết lương thực, tạo tiền đề cho các chặng đường tiếp theo.
 
 ---
 
@@ -5359,6 +5875,8 @@
 
 **Đáp án nguồn:** B — **B.** Đại hội V (1982)
 
+**Giải thích nguồn:** Đại hội V (1982) lần đầu nêu hai nhiệm vụ chiến lược: xây dựng thành công chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc Việt Nam xã hội chủ nghĩa.
+
 ---
 
 ## VNR202-Q0295
@@ -5376,6 +5894,8 @@
 - D. Vấn đề cơ bản khi xây dựng CNXH
 
 **Đáp án nguồn:** A — **A.** Nhiệm vụ xây dựng chủ nghĩa xã hội
+
+**Giải thích nguồn:** Đại hội V xác định: không lơi lỏng quốc phòng, nhưng phải đặt nhiệm vụ xây dựng chủ nghĩa xã hội lên hàng đầu.
 
 ---
 
@@ -5395,6 +5915,8 @@
 
 **Đáp án nguồn:** C — **C.** Trung Quốc
 
+**Giải thích nguồn:** Ngày 17/2/1979, quân Trung Quốc tấn công dọc biên giới phía Bắc nước ta, từ Lai Châu đến Quảng Ninh.
+
 ---
 
 ## VNR202-Q0297
@@ -5412,6 +5934,8 @@
 - D. Liên minh
 
 **Đáp án nguồn:** B — **B.** Phức tạp, căng thẳng
+
+**Giải thích nguồn:** Từ cuộc chiến tranh biên giới năm 1979 đến khi bình thường hóa năm 1991, quan hệ Việt Nam - Trung Quốc phức tạp, căng thẳng.
 
 ---
 
@@ -5431,6 +5955,8 @@
 
 **Đáp án nguồn:** D — **D.** 3/1988
 
+**Giải thích nguồn:** Ngày 14/3/1988, Trung Quốc dùng vũ lực chiếm đảo Gạc Ma và một số bãi cạn thuộc quần đảo Trường Sa. 64 chiến sĩ Việt Nam hy sinh.
+
 ---
 
 ## VNR202-Q0299
@@ -5448,6 +5974,8 @@
 - D. 1995–2005
 
 **Đáp án nguồn:** B — **B.** Trước đổi mới (1975–1985)
+
+**Giải thích nguồn:** Thời kỳ 1975–1985, Việt Nam quan hệ chủ yếu với Liên Xô và các nước xã hội chủ nghĩa, nhận nhiều viện trợ để khôi phục sau chiến tranh.
 
 ---
 
@@ -5467,6 +5995,8 @@
 
 **Đáp án nguồn:** D — **D.** Phân bổ nguồn lực thông qua cơ chế thị trường định hướng XHCN
 
+**Giải thích nguồn:** Trước đổi mới, nguồn lực được phân bổ bằng cơ chế kế hoạch hóa tập trung, bao cấp. Cơ chế thị trường định hướng xã hội chủ nghĩa chỉ có từ thời đổi mới.
+
 ---
 
 ## VNR202-Q0301
@@ -5484,6 +6014,8 @@
 - D. Nhiều hiện tượng tiêu cực trong xã hội
 
 **Đáp án nguồn:** D — **D.** Nhiều hiện tượng tiêu cực trong xã hội
+
+**Giải thích nguồn:** Cơ chế bao cấp làm triệt tiêu động lực, giảm năng suất. Tác hại lâu dài, khó xóa nhất là các hiện tượng tiêu cực trong xã hội như quan liêu, tham ô, "chạy chọt", tâm lý ỷ lại.
 
 ---
 
@@ -5503,6 +6035,8 @@
 
 **Đáp án nguồn:** C — **C.** Đại hội VI (1986)
 
+**Giải thích nguồn:** Đại hội VI (12/1986) "nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật", mở đầu đường lối đổi mới toàn diện. Vì vậy được gọi là Đại hội đổi mới.
+
 ---
 
 ## VNR202-Q0303
@@ -5520,6 +6054,8 @@
 - D. Đỗ Mười
 
 **Đáp án nguồn:** C — **C.** Nguyễn Văn Linh
+
+**Giải thích nguồn:** Đại hội VI bầu Nguyễn Văn Linh làm Tổng Bí thư, người gắn với giai đoạn đầu của công cuộc đổi mới.
 
 ---
 
@@ -5539,6 +6075,8 @@
 
 **Đáp án nguồn:** A — **A.** Đổi mới cơ chế quản lý, xóa bỏ cơ chế tập trung quan liêu, bao cấp
 
+**Giải thích nguồn:** Trọng tâm đổi mới kinh tế là đổi mới cơ chế quản lý: xóa bỏ cơ chế tập trung quan liêu, bao cấp, chuyển sang hạch toán kinh doanh.
+
 ---
 
 ## VNR202-Q0305
@@ -5556,6 +6094,8 @@
 - D. Phát triển kinh tế nhiều thành phần
 
 **Đáp án nguồn:** D — **D.** Phát triển kinh tế nhiều thành phần
+
+**Giải thích nguồn:** Đại hội VI chủ trương phát triển nền kinh tế nhiều thành phần, thừa nhận sự tồn tại lâu dài của các thành phần kinh tế ngoài quốc doanh.
 
 ---
 
@@ -5575,6 +6115,8 @@
 
 **Đáp án nguồn:** C — **C.** Mở rộng và nâng cao hiệu quả kinh tế đối ngoại
 
+**Giải thích nguồn:** Đại hội VI chủ trương mở rộng và nâng cao hiệu quả kinh tế đối ngoại, chứ không phải kinh tế thị trường tự do hay ưu tiên riêng kinh tế tư nhân.
+
 ---
 
 ## VNR202-Q0307
@@ -5592,6 +6134,8 @@
 - D. Công nghiệp, thương nghiệp, dịch vụ
 
 **Đáp án nguồn:** A — **A.** Lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu
+
+**Giải thích nguồn:** Ba chương trình kinh tế lớn là lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu, nhằm ổn định đời sống và tạo nguồn ngoại tệ.
 
 ---
 
@@ -5611,6 +6155,8 @@
 
 **Đáp án nguồn:** B — **B.** Làm cho mục tiêu CNXH được thực hiện tốt hơn, có hiệu quả hơn
 
+**Giải thích nguồn:** Đổi mới không thay đổi mục tiêu chủ nghĩa xã hội, mà nhằm thực hiện mục tiêu đó tốt hơn, bằng hình thức, bước đi và biện pháp phù hợp.
+
 ---
 
 ## VNR202-Q0309
@@ -5628,6 +6174,8 @@
 - D. Làm cho mục tiêu phù hợp thực tiễn
 
 **Đáp án nguồn:** B — **B.** Làm cho mục tiêu ấy được thực hiện có hiệu quả
+
+**Giải thích nguồn:** Đảng khẳng định: đổi mới không phải thay đổi mục tiêu chủ nghĩa xã hội, mà làm cho mục tiêu ấy được thực hiện có hiệu quả hơn.
 
 ---
 
@@ -5647,6 +6195,8 @@
 
 **Đáp án nguồn:** D — **D.** Đổi mới quản lý kinh tế nông nghiệp
 
+**Giải thích nguồn:** Nghị quyết 10 (5/4/1988), còn gọi là "Khoán 10", đổi mới quản lý kinh tế nông nghiệp: giao khoán ruộng đất lâu dài cho hộ nông dân.
+
 ---
 
 ## VNR202-Q0311
@@ -5664,6 +6214,8 @@
 - D. Đảng lãnh đạo, Nhà nước quản lý, nhân dân làm chủ
 
 **Đáp án nguồn:** B — **B.** Hệ thống chính trị
+
+**Giải thích nguồn:** Hội nghị Trung ương 6 khóa VI (3/1989) lần đầu dùng khái niệm "hệ thống chính trị", thay cho "hệ thống chuyên chính vô sản".
 
 ---
 
@@ -5683,6 +6235,8 @@
 
 **Đáp án nguồn:** A — **A.** Chưa đầy đủ
 
+**Giải thích nguồn:** Giai đoạn 1986–1991 mới bắt đầu chuyển sang cơ chế thị trường. Cơ chế này còn sơ khai, chưa đầy đủ, chưa đồng bộ.
+
 ---
 
 ## VNR202-Q0313
@@ -5701,6 +6255,8 @@
 
 **Đáp án nguồn:** B — **B.** Kết hợp mục tiêu kinh tế với mục tiêu xã hội
 
+**Giải thích nguồn:** Đảng chủ trương kết hợp mục tiêu kinh tế với mục tiêu xã hội ngay từ đầu, không đợi kinh tế phát triển rồi mới giải quyết các vấn đề xã hội.
+
 ---
 
 ## VNR202-Q0314
@@ -5718,6 +6274,8 @@
 - D. Đại hội IX (2001)
 
 **Đáp án nguồn:** B — **B.** Đại hội VII (1991)
+
+**Giải thích nguồn:** Đại hội VII (6/1991) lần đầu khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động.
 
 ---
 
@@ -5757,6 +6315,8 @@
 
 **Đáp án nguồn:** B — **B.** Ký Hiệp định Paris (23/10/1991) về giải pháp toàn diện cho vấn đề Campuchia
 
+**Giải thích nguồn:** Hiệp định Paris về Campuchia (23/10/1991) giải quyết vấn đề Campuchia, phá thế bị bao vây, cấm vận, mở đường cho Việt Nam bình thường hóa quan hệ với Trung Quốc, ASEAN và Mỹ.
+
 ---
 
 ## VNR202-Q0317
@@ -5774,6 +6334,8 @@
 - D. 7/1995
 
 **Đáp án nguồn:** C — **C.** 11/1991
+
+**Giải thích nguồn:** Tháng 11/1991, Việt Nam và Trung Quốc bình thường hóa quan hệ, chấm dứt thời kỳ căng thẳng từ năm 1979.
 
 ---
 
@@ -5793,6 +6355,8 @@
 
 **Đáp án nguồn:** C — **C.** 1995
 
+**Giải thích nguồn:** Ngày 12/7/1995, Việt Nam và Hoa Kỳ chính thức thiết lập quan hệ ngoại giao. Mỹ đã bỏ cấm vận từ năm 1994.
+
 ---
 
 ## VNR202-Q0319
@@ -5810,6 +6374,8 @@
 - D. 1997
 
 **Đáp án nguồn:** C — **C.** 1995
+
+**Giải thích nguồn:** Ngày 28/7/1995, Việt Nam trở thành thành viên thứ 7 của ASEAN.
 
 ---
 
@@ -5829,6 +6395,8 @@
 
 **Đáp án nguồn:** B — **B.** APEC
 
+**Giải thích nguồn:** Năm 1998, Việt Nam gia nhập APEC (Diễn đàn Hợp tác kinh tế châu Á - Thái Bình Dương). Việt Nam vào ASEAN năm 1995, WTO năm 2007.
+
 ---
 
 ## VNR202-Q0321
@@ -5846,6 +6414,8 @@
 - D. Phong trào giải phóng dân tộc lên cao
 
 **Đáp án nguồn:** A — **A.** Cách mạng khoa học – công nghệ phát triển mạnh, CNXH hiện thực lâm vào thoái trào
+
+**Giải thích nguồn:** Đại hội VIII diễn ra khi cách mạng khoa học - công nghệ phát triển mạnh, còn chủ nghĩa xã hội hiện thực lâm vào thoái trào sau khi Liên Xô, Đông Âu sụp đổ.
 
 ---
 
@@ -5865,6 +6435,8 @@
 
 **Đáp án nguồn:** A — **A.** Nhiệm vụ chuẩn bị tiền đề cho CNH đã cơ bản hoàn thành, cho phép chuyển sang thời kỳ đẩy mạnh CNH, HĐH
 
+**Giải thích nguồn:** Đại hội VIII nhận định nhiệm vụ chuẩn bị tiền đề cho công nghiệp hóa đã cơ bản hoàn thành, cho phép chuyển sang thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa.
+
 ---
 
 ## VNR202-Q0323
@@ -5882,6 +6454,8 @@
 - D. Trong quá trình xây dựng thể chế thị trường
 
 **Đáp án nguồn:** B — **B.** Ngay trong từng bước và trong suốt quá trình phát triển
+
+**Giải thích nguồn:** Đại hội VIII chủ trương tăng trưởng kinh tế gắn với tiến bộ và công bằng xã hội ngay trong từng bước và suốt quá trình phát triển.
 
 ---
 
@@ -5901,6 +6475,8 @@
 
 **Đáp án nguồn:** B — **B.** Khoa học và công nghệ
 
+**Giải thích nguồn:** Đại hội VIII xác định khoa học và công nghệ là động lực của công nghiệp hóa, hiện đại hóa.
+
 ---
 
 ## VNR202-Q0325
@@ -5918,6 +6494,8 @@
 - D. Quốc sách quan trọng nhất
 
 **Đáp án nguồn:** B — **B.** Quốc sách hàng đầu
+
+**Giải thích nguồn:** Nghị quyết Trung ương 2 khóa VIII xác định giáo dục - đào tạo cùng với khoa học - công nghệ là quốc sách hàng đầu.
 
 ---
 
@@ -5937,6 +6515,8 @@
 
 **Đáp án nguồn:** D — **D.** Nhân tố quyết định tăng trưởng kinh tế và củng cố quốc phòng
 
+**Giải thích nguồn:** Hội nghị Trung ương 2 khóa VIII coi khoa học và công nghệ là nền tảng, động lực, là nhân tố quyết định tăng trưởng kinh tế và củng cố quốc phòng, an ninh.
+
 ---
 
 ## VNR202-Q0327
@@ -5954,6 +6534,8 @@
 - D. Chỉ phát triển giáo dục
 
 **Đáp án nguồn:** A — **A.** Thúc đẩy mạnh mẽ sự nghiệp công nghiệp hóa, hiện đại hóa
+
+**Giải thích nguồn:** Chiến lược phát triển khoa học - công nghệ và giáo dục - đào tạo năm 1996 nhằm thúc đẩy mạnh mẽ sự nghiệp công nghiệp hóa, hiện đại hóa đất nước.
 
 ---
 
@@ -5973,6 +6555,8 @@
 
 **Đáp án nguồn:** A — **A.** Quyền làm chủ của nhân dân
 
+**Giải thích nguồn:** Hội nghị Trung ương 3 khóa VIII (6/1997) bàn về phát huy quyền làm chủ của nhân dân, tiếp tục xây dựng Nhà nước trong sạch, vững mạnh.
+
 ---
 
 ## VNR202-Q0329
@@ -5990,6 +6574,8 @@
 - D. Củng cố liên minh công – nông – trí thức
 
 **Đáp án nguồn:** C — **C.** Xây dựng đội ngũ cán bộ các cấp có phẩm chất, năng lực, bản lĩnh chính trị vững vàng, đủ về số lượng, đồng bộ về cơ cấu
+
+**Giải thích nguồn:** Hội nghị Trung ương 3 khóa VIII đề ra chiến lược cán bộ: xây dựng đội ngũ cán bộ có phẩm chất, năng lực, bản lĩnh chính trị vững vàng, đủ về số lượng, đồng bộ về cơ cấu.
 
 ---
 
@@ -6009,6 +6595,8 @@
 
 **Đáp án nguồn:** A — **A.** Lê Khả Phiêu
 
+**Giải thích nguồn:** Hội nghị Trung ương 4 khóa VIII (12/1997) bầu Lê Khả Phiêu làm Tổng Bí thư, thay Đỗ Mười.
+
 ---
 
 ## VNR202-Q0331
@@ -6026,6 +6614,8 @@
 - D. Tuyên ngôn văn hóa thời toàn cầu hóa
 
 **Đáp án nguồn:** A — **A.** Tuyên ngôn văn hóa của Đảng trong thời kỳ CNH – HĐH
+
+**Giải thích nguồn:** Nghị quyết Trung ương 5 khóa VIII (7/1998) về xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc được coi là "Tuyên ngôn văn hóa" của Đảng thời kỳ công nghiệp hóa, hiện đại hóa.
 
 ---
 
@@ -6045,6 +6635,8 @@
 
 **Đáp án nguồn:** D — **D.** Xây dựng nền kinh tế hàng hóa nhiều thành phần vận hành theo cơ chế thị trường, có sự quản lý của Nhà nước theo định hướng XHCN
 
+**Giải thích nguồn:** Bài học kinh tế sau 10 năm đổi mới là xây dựng nền kinh tế hàng hóa nhiều thành phần, vận hành theo cơ chế thị trường, có sự quản lý của Nhà nước theo định hướng xã hội chủ nghĩa.
+
 ---
 
 ## VNR202-Q0333
@@ -6062,6 +6654,8 @@
 - D. Đổi mới chính trị trước, kinh tế sau
 
 **Đáp án nguồn:** A — **A.** Kết hợp chặt chẽ đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trọng tâm, từng bước đổi mới chính trị
+
+**Giải thích nguồn:** Đảng chủ trương kết hợp chặt chẽ đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trọng tâm, từng bước đổi mới chính trị.
 
 ---
 
@@ -6081,6 +6675,8 @@
 
 **Đáp án nguồn:** A — **A.** Nhiệm vụ then chốt
 
+**Giải thích nguồn:** Trong thời kỳ đổi mới, phát triển kinh tế là nhiệm vụ trung tâm, còn xây dựng Đảng là nhiệm vụ then chốt.
+
 ---
 
 ## VNR202-Q0335
@@ -6098,6 +6694,8 @@
 - D. Vẫn nghèo nàn, lạc hậu như trước
 
 **Đáp án nguồn:** A — **A.** Vẫn là nước nghèo, kém phát triển, còn nhiều tiêu cực và vấn đề phải giải quyết
+
+**Giải thích nguồn:** Sau 10 năm đổi mới, nước ta đã ra khỏi khủng hoảng nhưng vẫn là nước nghèo, kém phát triển, còn nhiều tiêu cực và vấn đề phải giải quyết.
 
 ---
 
@@ -6117,6 +6715,8 @@
 
 **Đáp án nguồn:** A — **A.** Toàn dân
 
+**Giải thích nguồn:** Đảng khẳng định công nghiệp hóa, hiện đại hóa là sự nghiệp của toàn dân, của mọi thành phần kinh tế, trong đó kinh tế nhà nước giữ vai trò chủ đạo.
+
 ---
 
 ## VNR202-Q0337
@@ -6134,6 +6734,8 @@
 - D. Lấy phát huy nguồn lực con người làm yếu tố cơ bản cho phát triển nhanh và bền vững
 
 **Đáp án nguồn:** D — **D.** Lấy phát huy nguồn lực con người làm yếu tố cơ bản cho phát triển nhanh và bền vững
+
+**Giải thích nguồn:** Một quan điểm về công nghiệp hóa, hiện đại hóa là lấy phát huy nguồn lực con người làm yếu tố cơ bản cho phát triển nhanh và bền vững. Các phương án khác là chức năng của Mặt trận.
 
 ---
 
@@ -6153,6 +6755,8 @@
 
 **Đáp án nguồn:** B — **B.** Con người
 
+**Giải thích nguồn:** Trong các yếu tố tăng trưởng, con người (nguồn lực con người) giữ vai trò quyết định.
+
 ---
 
 ## VNR202-Q0339
@@ -6170,6 +6774,8 @@
 - D. Đảng phải tự đổi mới, tự chỉnh đốn, nâng cao sức chiến đấu và năng lực lãnh đạo, khắc phục tiêu cực, yếu kém
 
 **Đáp án nguồn:** D — **D.** Đảng phải tự đổi mới, tự chỉnh đốn, nâng cao sức chiến đấu và năng lực lãnh đạo, khắc phục tiêu cực, yếu kém
+
+**Giải thích nguồn:** Để ngang tầm nhiệm vụ, Đảng phải tự đổi mới, tự chỉnh đốn, nâng cao sức chiến đấu và năng lực lãnh đạo, khắc phục tiêu cực, yếu kém.
 
 ---
 
@@ -6189,6 +6795,8 @@
 
 **Đáp án nguồn:** C — **C.** Kinh tế thị trường định hướng xã hội chủ nghĩa
 
+**Giải thích nguồn:** Đại hội IX (2001) xác định kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của thời kỳ quá độ.
+
 ---
 
 ## VNR202-Q0341
@@ -6206,6 +6814,8 @@
 - D. Đại hội IX
 
 **Đáp án nguồn:** D — **D.** Đại hội IX
+
+**Giải thích nguồn:** Đại hội IX (2001) lần đầu chính thức nêu kinh tế thị trường định hướng xã hội chủ nghĩa là mô hình kinh tế tổng quát của nước ta.
 
 ---
 
@@ -6245,6 +6855,8 @@
 
 **Đáp án nguồn:** A — **A.** Đã phát triển rộng khắp, đóng góp quan trọng vào phát triển kinh tế
 
+**Giải thích nguồn:** Hội nghị Trung ương 5 khóa IX (2002) ghi nhận kinh tế tư nhân đã phát triển rộng khắp, đóng góp quan trọng vào phát triển kinh tế, và chủ trương tiếp tục khuyến khích phát triển.
+
 ---
 
 ## VNR202-Q0344
@@ -6262,6 +6874,8 @@
 - D. Tài sản thuộc sở hữu tư nhân
 
 **Đáp án nguồn:** B — **B.** Tài nguyên quốc gia vô cùng quý giá, tư liệu sản xuất đặc biệt, nguồn nội lực và nguồn vốn to lớn của đất nước
+
+**Giải thích nguồn:** Hội nghị Trung ương 7 khóa IX coi đất đai là tài nguyên quốc gia vô cùng quý giá, là tư liệu sản xuất đặc biệt, là nguồn nội lực và nguồn vốn to lớn. Đất đai thuộc sở hữu toàn dân.
 
 ---
 
@@ -6281,6 +6895,8 @@
 
 **Đáp án nguồn:** C — **C.** Chiến lược bảo vệ Tổ quốc trong tình hình mới
 
+**Giải thích nguồn:** Hội nghị Trung ương 8 khóa IX (7/2003) ban hành Nghị quyết về Chiến lược bảo vệ Tổ quốc trong tình hình mới.
+
 ---
 
 ## VNR202-Q0346
@@ -6298,6 +6914,8 @@
 - D. Phát triển giáo dục
 
 **Đáp án nguồn:** C — **C.** Người Việt Nam ở nước ngoài
+
+**Giải thích nguồn:** Nghị quyết 36-NQ/TW (2004) về công tác đối với người Việt Nam ở nước ngoài, coi họ là bộ phận không tách rời của cộng đồng dân tộc.
 
 ---
 
@@ -6317,6 +6935,8 @@
 
 **Đáp án nguồn:** D — **D.** Nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển
 
+**Giải thích nguồn:** Chủ đề Đại hội X gồm đầy đủ: nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng, phát huy sức mạnh toàn dân tộc, đẩy mạnh toàn diện đổi mới, sớm đưa nước ta ra khỏi tình trạng kém phát triển.
+
 ---
 
 ## VNR202-Q0348
@@ -6335,6 +6955,8 @@
 
 **Đáp án nguồn:** A — **A.** Đảng viên làm kinh tế tư nhân
 
+**Giải thích nguồn:** Điểm mới của Đại hội X là cho phép đảng viên làm kinh tế tư nhân, nhưng phải chấp hành Điều lệ Đảng và quy định của Ban Chấp hành Trung ương.
+
 ---
 
 ## VNR202-Q0349
@@ -6352,6 +6974,8 @@
 - D. Đại hội XII (2016)
 
 **Đáp án nguồn:** B — **B.** Đại hội X (2006)
+
+**Giải thích nguồn:** Đại hội X (2006) chính thức cho phép đảng viên làm kinh tế tư nhân.
 
 ---
 
@@ -6391,6 +7015,8 @@
 
 **Đáp án nguồn:** D — **D.** Lấy đổi mới chính trị làm thứ yếu, từng bước đổi mới kinh tế
 
+**Giải thích nguồn:** Đại hội X rút ra bài học kết hợp đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trọng tâm. Không có bài học "lấy đổi mới chính trị làm thứ yếu".
+
 ---
 
 ## VNR202-Q0352
@@ -6408,6 +7034,8 @@
 - D. Toàn cầu hóa và phân cực giàu nghèo
 
 **Đáp án nguồn:** C — **C.** Tăng cường sự lãnh đạo của Đảng đối với công tác phòng, chống tham nhũng, lãng phí
+
+**Giải thích nguồn:** Nghị quyết Trung ương 3 khóa X (8/2006) về tăng cường sự lãnh đạo của Đảng đối với công tác phòng, chống tham nhũng, lãng phí.
 
 ---
 
@@ -6427,6 +7055,8 @@
 
 **Đáp án nguồn:** D — **D.** Học tập và làm theo tấm gương đạo đức Hồ Chí Minh
 
+**Giải thích nguồn:** Chỉ thị 06-CT/TW (11/2006) phát động cuộc vận động "Học tập và làm theo tấm gương đạo đức Hồ Chí Minh".
+
 ---
 
 ## VNR202-Q0354
@@ -6444,6 +7074,8 @@
 - D. Thay đổi hệ thống chính trị
 
 **Đáp án nguồn:** A — **A.** Tăng cường công tác kiểm tra, giám sát của Đảng
+
+**Giải thích nguồn:** Nghị quyết Trung ương 5 khóa X (7/2007) về tăng cường công tác kiểm tra, giám sát của Đảng.
 
 ---
 
@@ -6463,6 +7095,8 @@
 
 **Đáp án nguồn:** D — **D.** Đây là nội dung rất quan trọng trong lãnh đạo, là nhiệm vụ thường xuyên của toàn Đảng, trước hết là cấp ủy và người đứng đầu
 
+**Giải thích nguồn:** Kiểm tra, giám sát là nội dung rất quan trọng trong lãnh đạo của Đảng, là nhiệm vụ thường xuyên của toàn Đảng, trước hết là cấp ủy và người đứng đầu.
+
 ---
 
 ## VNR202-Q0356
@@ -6481,6 +7115,8 @@
 
 **Đáp án nguồn:** B — **B.** 11/1/2007
 
+**Giải thích nguồn:** Ngày 11/1/2007, Việt Nam chính thức trở thành thành viên thứ 150 của Tổ chức Thương mại thế giới (WTO).
+
 ---
 
 ## VNR202-Q0357
@@ -6497,6 +7133,8 @@
 - C. Trả lương đúng là đầu tư cho phát triển, tạo động lực phát triển kinh tế – xã hội, góp phần làm trong sạch và nâng cao hiệu lực bộ máy nhà nước
 
 **Đáp án nguồn:** C — **C.** Trả lương đúng là đầu tư cho phát triển, tạo động lực phát triển kinh tế – xã hội, góp phần làm trong sạch và nâng cao hiệu lực bộ máy nhà nước
+
+**Giải thích nguồn:** Đảng coi trả lương đúng là đầu tư cho phát triển, tạo động lực phát triển kinh tế - xã hội, góp phần làm trong sạch và nâng cao hiệu lực bộ máy nhà nước.
 
 ---
 
@@ -6516,6 +7154,8 @@
 
 **Đáp án nguồn:** A — **A.** Tình trạng quan liêu, hách dịch, nhũng nhiễu của một bộ phận công chức chưa được khắc phục
 
+**Giải thích nguồn:** Đảng thừa nhận tình trạng quan liêu, hách dịch, nhũng nhiễu của một bộ phận công chức chưa được khắc phục, chứ không phải tất cả công chức.
+
 ---
 
 ## VNR202-Q0359
@@ -6533,6 +7173,8 @@
 - D. Xây dựng nền kinh tế tự chủ
 
 **Đáp án nguồn:** A — **A.** Phát triển nhanh gắn liền với phát triển bền vững
+
+**Giải thích nguồn:** Chiến lược 2011–2020 có quan điểm phát triển nhanh gắn liền với phát triển bền vững. Phát triển bền vững là yêu cầu xuyên suốt.
 
 ---
 
@@ -6552,6 +7194,8 @@
 
 **Đáp án nguồn:** D — **D.** Phát triển nhanh nguồn nhân lực, nhất là nhân lực chất lượng cao
 
+**Giải thích nguồn:** Chiến lược 2011–2020 có 3 đột phá: hoàn thiện thể chế, phát triển nhanh nguồn nhân lực (nhất là nhân lực chất lượng cao), và xây dựng kết cấu hạ tầng đồng bộ.
+
 ---
 
 ## VNR202-Q0361
@@ -6569,6 +7213,8 @@
 - D. Dân giàu, nước mạnh, dân chủ, công bằng, văn minh; do nhân dân làm chủ
 
 **Đáp án nguồn:** D — **D.** Dân giàu, nước mạnh, dân chủ, công bằng, văn minh; do nhân dân làm chủ
+
+**Giải thích nguồn:** Cương lĩnh 2011 xác định xã hội xã hội chủ nghĩa là xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh, do nhân dân làm chủ.
 
 ---
 
@@ -6588,6 +7234,8 @@
 
 **Đáp án nguồn:** D — **D.** Có Nhà nước pháp quyền XHCN của nhân dân, do nhân dân, vì nhân dân, do Đảng Cộng sản lãnh đạo
 
+**Giải thích nguồn:** Cương lĩnh 2011 bổ sung đặc trưng có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân, do Đảng Cộng sản lãnh đạo.
+
 ---
 
 ## VNR202-Q0363
@@ -6605,6 +7253,8 @@
 - D. Cuối thế kỷ XXI
 
 **Đáp án nguồn:** C — **C.** Giữa thế kỷ XXI
+
+**Giải thích nguồn:** Cương lĩnh 2011 đặt mục tiêu đến giữa thế kỷ XXI, nước ta trở thành nước công nghiệp hiện đại, theo định hướng xã hội chủ nghĩa.
 
 ---
 
@@ -6624,6 +7274,8 @@
 
 **Đáp án nguồn:** C — **C.** Đại hội XII (2016)
 
+**Giải thích nguồn:** Đại hội XII (2016) rút ra bài học về bảo đảm lợi ích quốc gia - dân tộc là mục tiêu cao nhất trong đối ngoại và hội nhập.
+
 ---
 
 ## VNR202-Q0365
@@ -6641,6 +7293,8 @@
 - D. Xây dựng Đảng trong sạch, vững mạnh
 
 **Đáp án nguồn:** A — **A.** Đoàn kết – Dân chủ – Kỷ cương – Đổi mới
+
+**Giải thích nguồn:** Phương châm của Đại hội XII là "Đoàn kết - Dân chủ - Kỷ cương - Đổi mới".
 
 ---
 
@@ -6660,6 +7314,8 @@
 
 **Đáp án nguồn:** B — **B.** Đổi mới mô hình tăng trưởng, cơ cấu lại nền kinh tế
 
+**Giải thích nguồn:** Đại hội XII nhấn mạnh đổi mới mô hình tăng trưởng, cơ cấu lại nền kinh tế, chuyển từ tăng trưởng theo chiều rộng sang chiều sâu.
+
 ---
 
 ## VNR202-Q0367
@@ -6677,6 +7333,8 @@
 - D. Tập trung nâng cao chất lượng tăng trưởng, năng suất lao động và sức cạnh tranh của nền kinh tế
 
 **Đáp án nguồn:** D — **D.** Tập trung nâng cao chất lượng tăng trưởng, năng suất lao động và sức cạnh tranh của nền kinh tế
+
+**Giải thích nguồn:** Đại hội XII đặt nhiệm vụ tập trung nâng cao chất lượng tăng trưởng, năng suất lao động và sức cạnh tranh của nền kinh tế.
 
 ---
 
@@ -6696,6 +7354,8 @@
 
 **Đáp án nguồn:** D — **D.** Đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh
 
+**Giải thích nguồn:** Chỉ thị 05-CT/TW (5/2016) về đẩy mạnh học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh.
+
 ---
 
 ## VNR202-Q0369
@@ -6713,6 +7373,8 @@
 - D. Hoàn thiện thể chế kinh tế thị trường định hướng XHCN
 
 **Đáp án nguồn:** D — **D.** Hoàn thiện thể chế kinh tế thị trường định hướng XHCN
+
+**Giải thích nguồn:** Hội nghị Trung ương 5 khóa XII (2017) chủ trương hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa.
 
 ---
 
@@ -6732,6 +7394,8 @@
 
 **Đáp án nguồn:** A — **A.** Một động lực quan trọng để phát triển kinh tế
 
+**Giải thích nguồn:** Nghị quyết 10-NQ/TW (2017) xác định kinh tế tư nhân là một động lực quan trọng để phát triển kinh tế. Kinh tế nhà nước mới giữ vai trò chủ đạo.
+
 ---
 
 ## VNR202-Q0371
@@ -6748,6 +7412,8 @@
 - C. Thể chế bảo đảm đồng bộ các yếu tố thị trường
 
 **Đáp án nguồn:** B — **B.** Thể chế về sở hữu và các thành phần kinh tế
+
+**Giải thích nguồn:** Hoàn thiện thể chế về sở hữu và các thành phần kinh tế đòi hỏi thu hẹp, không mở rộng, các lĩnh vực độc quyền nhà nước, để mọi thành phần kinh tế cạnh tranh bình đẳng.
 
 ---
 
@@ -6767,6 +7433,8 @@
 
 **Đáp án nguồn:** A — **A.** Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn 2045
 
+**Giải thích nguồn:** Nghị quyết 36-NQ/TW (10/2018) về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045.
+
 ---
 
 ## VNR202-Q0373
@@ -6784,6 +7452,8 @@
 - D. Việt Nam phải trở thành quốc gia mạnh về biển, làm giàu từ biển, trên cơ sở phát huy mọi tiềm năng, phát triển toàn diện các ngành nghề biển
 
 **Đáp án nguồn:** D — **D.** Việt Nam phải trở thành quốc gia mạnh về biển, làm giàu từ biển, trên cơ sở phát huy mọi tiềm năng, phát triển toàn diện các ngành nghề biển
+
+**Giải thích nguồn:** Đảng xác định Việt Nam phải trở thành quốc gia mạnh về biển, làm giàu từ biển, trên cơ sở phát huy mọi tiềm năng, phát triển toàn diện các ngành nghề biển.
 
 ---
 
@@ -6803,6 +7473,8 @@
 
 **Đáp án nguồn:** D — **D.** Tăng cường bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân trong tình hình mới
 
+**Giải thích nguồn:** Nghị quyết 20-NQ/TW (10/2017) về tăng cường công tác bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân trong tình hình mới.
+
 ---
 
 ## VNR202-Q0375
@@ -6820,6 +7492,8 @@
 - D. Sức khỏe nhân dân
 
 **Đáp án nguồn:** A — **A.** Cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp
+
+**Giải thích nguồn:** Nghị quyết 27-NQ/TW (5/2018) về cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp.
 
 ---
 
@@ -6839,6 +7513,8 @@
 
 **Đáp án nguồn:** D — **D.** Cải cách chính sách bảo hiểm xã hội
 
+**Giải thích nguồn:** Nghị quyết 28-NQ/TW (5/2018) về cải cách chính sách bảo hiểm xã hội.
+
 ---
 
 ## VNR202-Q0377
@@ -6856,6 +7532,8 @@
 - D. 44
 
 **Đáp án nguồn:** A — **A.** 36
+
+**Giải thích nguồn:** Đến năm 2012, có khoảng 36 nước công nhận Việt Nam có nền kinh tế thị trường. Đây là kết quả của quá trình đổi mới, hội nhập.
 
 ---
 
@@ -6875,6 +7553,8 @@
 
 **Đáp án nguồn:** B — **B.** 25/1 – 1/2/2021
 
+**Giải thích nguồn:** Đại hội XIII của Đảng họp từ ngày 25/1 đến 1/2/2021 tại Hà Nội.
+
 ---
 
 ## VNR202-Q0379
@@ -6892,6 +7572,8 @@
 - D. Tiếp tục đẩy mạnh toàn diện, đồng bộ công cuộc đổi mới; xây dựng và bảo vệ vững chắc Tổ quốc...
 
 **Đáp án nguồn:** C — **C.** Tăng cường xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh; khơi dậy khát vọng phát triển đất nước...
+
+**Giải thích nguồn:** Chủ đề Đại hội XIII mở đầu bằng: "Tăng cường xây dựng, chỉnh đốn Đảng và hệ thống chính trị trong sạch, vững mạnh; khơi dậy khát vọng phát triển đất nước...".
 
 ---
 
@@ -6911,6 +7593,8 @@
 
 **Đáp án nguồn:** A — **A.** 3
 
+**Giải thích nguồn:** Đại hội XIII xác định 3 đột phá chiến lược: thể chế, nguồn nhân lực và kết cấu hạ tầng.
+
 ---
 
 ## VNR202-Q0381
@@ -6928,6 +7612,8 @@
 - D. Đổi mới an sinh xã hội
 
 **Đáp án nguồn:** A — **A.** Xây dựng hệ thống kết cấu hạ tầng đồng bộ, hiện đại cả về kinh tế và xã hội
+
+**Giải thích nguồn:** Một đột phá chiến lược của Đại hội XIII là xây dựng hệ thống kết cấu hạ tầng đồng bộ, hiện đại cả về kinh tế và xã hội.
 
 ---
 
@@ -6947,6 +7633,8 @@
 
 **Đáp án nguồn:** A, D — **A.** Hoàn thiện hệ thống luật pháp, cơ chế, chính sách; **D.** Tạo lập môi trường đầu tư, kinh doanh thuận lợi, lành mạnh, công bằng cho mọi thành phần kinh tế
 
+**Giải thích nguồn:** Hoàn thiện thể chế kinh tế thị trường trọng tâm là hoàn thiện pháp luật, cơ chế, chính sách và tạo môi trường đầu tư, kinh doanh thuận lợi, lành mạnh, công bằng cho mọi thành phần kinh tế.
+
 ---
 
 ## VNR202-Q0383
@@ -6965,6 +7653,8 @@
 
 **Đáp án nguồn:** A — **A.** Giáo dục – đào tạo và khoa học – công nghệ
 
+**Giải thích nguồn:** Đại hội XIII nhận định giáo dục - đào tạo và khoa học - công nghệ chưa thực sự trở thành động lực then chốt thúc đẩy phát triển.
+
 ---
 
 ## VNR202-Q0384
@@ -6981,6 +7671,8 @@
 - C. Tập trung công nghiệp nặng
 
 **Đáp án nguồn:** A — **A.** Đẩy mạnh xây dựng, chỉnh đốn Đảng, xây dựng Nhà nước pháp quyền XHCN và hệ thống chính trị trong sạch, vững mạnh toàn diện; đổi mới phương thức lãnh đạo, cầm quyền của Đảng
+
+**Giải thích nguồn:** Một nhiệm vụ trọng tâm của nhiệm kỳ XIII là đẩy mạnh xây dựng, chỉnh đốn Đảng, xây dựng Nhà nước pháp quyền và hệ thống chính trị trong sạch, vững mạnh toàn diện.
 
 ---
 
@@ -7000,6 +7692,8 @@
 
 **Đáp án nguồn:** A — **A.** Trung bình thấp
 
+**Giải thích nguồn:** Mục tiêu đến năm 2025: nước đang phát triển, có công nghiệp theo hướng hiện đại, vượt qua mức thu nhập trung bình thấp.
+
 ---
 
 ## VNR202-Q0386
@@ -7017,6 +7711,8 @@
 - D. Nước phát triển, thu nhập cao
 
 **Đáp án nguồn:** B — **B.** Nước đang phát triển có công nghiệp hiện đại, thu nhập trung bình cao
+
+**Giải thích nguồn:** Mục tiêu đến năm 2030: nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao. Đến năm 2045 trở thành nước phát triển, thu nhập cao.
 
 ---
 
@@ -7036,6 +7732,8 @@
 
 **Đáp án nguồn:** A — **A.** Đại hội XIII
 
+**Giải thích nguồn:** Đại hội XIII đặt mục tiêu đến giữa thế kỷ XXI (2045), nước ta trở thành nước phát triển, theo định hướng xã hội chủ nghĩa.
+
 ---
 
 ## VNR202-Q0388
@@ -7053,6 +7751,8 @@
 - D. Đã trở thành nước công nghiệp hiện đại
 
 **Đáp án nguồn:** C — **C.** Đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay
+
+**Giải thích nguồn:** Đại hội XIII khẳng định: đất nước ta chưa bao giờ có được cơ đồ, tiềm lực, vị thế và uy tín quốc tế như ngày nay.
 
 ---
 
@@ -7072,6 +7772,8 @@
 
 **Đáp án nguồn:** A — **A.** Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng
 
+**Giải thích nguồn:** Đại hội XIII bổ sung "dân giám sát, dân thụ hưởng" vào phương châm: dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng.
+
 ---
 
 ## VNR202-Q0390
@@ -7089,6 +7791,8 @@
 - D. Tập trung dân chủ
 
 **Đáp án nguồn:** D — **D.** Tập trung dân chủ
+
+**Giải thích nguồn:** Nguyên tắc tổ chức cơ bản của Đảng là tập trung dân chủ: vừa bảo đảm sự lãnh đạo tập trung, thống nhất, vừa phát huy dân chủ trong Đảng.
 
 ---
 
@@ -7108,6 +7812,8 @@
 
 **Đáp án nguồn:** A — **A.** Giữ vai trò chủ đạo
 
+**Giải thích nguồn:** Trong nền kinh tế nhiều thành phần, kinh tế nhà nước giữ vai trò chủ đạo.
+
 ---
 
 ## VNR202-Q0392
@@ -7125,6 +7831,8 @@
 - D. Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị – xã hội
 
 **Đáp án nguồn:** D — **D.** Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị – xã hội
+
+**Giải thích nguồn:** Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội đại diện cho quyền và lợi ích hợp pháp của nhân dân. Đảng lãnh đạo, Nhà nước quản lý.
 
 ---
 
@@ -7144,6 +7852,8 @@
 
 **Đáp án nguồn:** D — **D.** Các tổ chức chính trị – xã hội
 
+**Giải thích nguồn:** Mặt trận Tổ quốc, Công đoàn, Hội Nông dân, Đoàn Thanh niên, Hội Phụ nữ, Hội Cựu chiến binh được gọi chung là các tổ chức chính trị - xã hội.
+
 ---
 
 ## VNR202-Q0394
@@ -7161,6 +7871,8 @@
 - D. Vai trò thứ yếu
 
 **Đáp án nguồn:** B — **B.** Là trụ cột, lực lượng lãnh đạo hệ thống chính trị
+
+**Giải thích nguồn:** Đảng Cộng sản Việt Nam vừa là một bộ phận, vừa là lực lượng lãnh đạo hệ thống chính trị.
 
 ---
 
@@ -7180,6 +7892,8 @@
 
 **Đáp án nguồn:** C — **C.** Thực hiện thắng lợi sự nghiệp CNH, HĐH theo định hướng XHCN
 
+**Giải thích nguồn:** Trong thời kỳ đổi mới, nội dung chủ yếu của đấu tranh giai cấp là thực hiện thắng lợi sự nghiệp công nghiệp hóa, hiện đại hóa theo định hướng xã hội chủ nghĩa.
+
 ---
 
 ## VNR202-Q0396
@@ -7197,6 +7911,8 @@
 - D. Công nhân lãnh đạo cách mạng qua đội tiên phong là Đảng, đại diện phương thức sản xuất tiên tiến, đi đầu trong sự nghiệp CNH – HĐH
 
 **Đáp án nguồn:** D — **D.** Công nhân lãnh đạo cách mạng qua đội tiên phong là Đảng, đại diện phương thức sản xuất tiên tiến, đi đầu trong sự nghiệp CNH – HĐH
+
+**Giải thích nguồn:** Giai cấp công nhân lãnh đạo cách mạng thông qua Đảng, đại diện cho phương thức sản xuất tiên tiến và là lực lượng đi đầu trong công nghiệp hóa, hiện đại hóa.
 
 ---
 
@@ -7216,6 +7932,8 @@
 
 **Đáp án nguồn:** D — **D.** Dân giàu, nước mạnh, dân chủ, công bằng, văn minh
 
+**Giải thích nguồn:** Mục tiêu xây dựng chủ nghĩa xã hội ở Việt Nam là dân giàu, nước mạnh, dân chủ, công bằng, văn minh.
+
 ---
 
 ## VNR202-Q0398
@@ -7233,5 +7951,7 @@
 - D. Xây dựng con người mới XHCN
 
 **Đáp án nguồn:** D — **D.** Xây dựng con người mới XHCN
+
+**Giải thích nguồn:** Thời kỳ đổi mới, Đảng nhấn mạnh xây dựng con người mới xã hội chủ nghĩa, coi con người là trung tâm, vừa là mục tiêu vừa là động lực phát triển.
 
 ---

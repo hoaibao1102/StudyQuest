@@ -11,11 +11,13 @@ Web học và luyện thi trắc nghiệm theo phong cách game vượt ải, ch
 | ITE302c | 380 | 361 |
 | PRM393 | 158 | 151 |
 | VNR202 | 398 | 394 |
-| **Tổng** | **1.682** | **1.634** |
+| MLN131 | 476 | 474 |
+| HCM202 | 669 | 646 |
+| **Tổng** | **2.827** | **2.754** |
 
 ## Tính năng web MVP
 
-- Dashboard năm thế giới môn học.
+- Dashboard bảy thế giới môn học.
 - Adventure Map theo chapter/region.
 - Vòng lặp `Learn → Challenge → Review`.
 - Quiz single/multiple, exact-set scoring và feedback tức thì.
