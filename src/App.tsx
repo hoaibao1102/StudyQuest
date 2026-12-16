@@ -24,6 +24,7 @@ import {
   ListOrdered,
   LockKeyhole,
   Map,
+  Network,
   RotateCcw,
   ScrollText,
   Search,
@@ -60,6 +61,7 @@ import { allCheckpointsPassed, buildLessonSteps, checkpointStats, highlightKeywo
 import { sound } from "./lib/sound";
 import { translateConceptSentence, translateConceptTitle, translateQuestionPrompt } from "./lib/translate";
 import { getSimpleConceptExample } from "./lib/examples";
+import { ChapterMindmap } from "./components/ChapterMindmap";
 
 const DATA = (p: string) => `${import.meta.env.BASE_URL}data/${p}`;
 
@@ -720,7 +722,7 @@ function normalizeDifficultyValue(v: string): string {
 }
 
 function FreeStudyZone({ data }: { data: SubjectData }) {
-  const [activeSubTab, setActiveSubTab] = useState<"codex" | "practice" | "chapter-drill">("codex");
+  const [activeSubTab, setActiveSubTab] = useState<"codex" | "mindmap" | "practice" | "chapter-drill">("codex");
   const [selectedChapter, setSelectedChapter] = useState<string>("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [practiceConfig, setPracticeConfig] = useState<{
@@ -1022,6 +1024,15 @@ function FreeStudyZone({ data }: { data: SubjectData }) {
           <BookOpen size={16} /> Thư Viện Bí Kíp ({data.knowledge.length} Khái niệm)
         </button>
         <button
+          className={`free-subnav-btn mindmap-tab ${activeSubTab === "mindmap" ? "active" : ""}`}
+          onClick={() => {
+            sound.playClick();
+            setActiveSubTab("mindmap");
+          }}
+        >
+          <Network size={16} /> Sơ Đồ Tư Duy ({data.chapters.length} Chương)
+        </button>
+        <button
           className={`free-subnav-btn ${activeSubTab === "practice" ? "active" : ""}`}
           onClick={() => {
             sound.playClick();
@@ -1141,6 +1152,31 @@ function FreeStudyZone({ data }: { data: SubjectData }) {
             )}
           </div>
         </div>
+      ) : activeSubTab === "mindmap" ? (
+        <ChapterMindmap
+          data={data}
+          doneIds={doneIds}
+          onQuestionDone={handleQuestionDone}
+          onPracticeChapter={(chId) => {
+            setChapterDrillId(chId);
+            setChapterDrillScore(null);
+            setIsChapterDrilling(true);
+            setActiveSubTab("chapter-drill");
+          }}
+          onPracticeConcept={(conceptId) => {
+            const qs = pickQuestions(
+              cleanQuestions.filter((q) => q.conceptId === conceptId),
+              null,
+              practiceConfig.random
+            );
+            if (qs.length === 0) return;
+            setSessionQuestions(qs);
+            setRound((r) => r + 1);
+            setPracticeScore(null);
+            setIsPracticing(true);
+            setActiveSubTab("practice");
+          }}
+        />
       ) : activeSubTab === "practice" ? (
         <div className="free-practice-setup-card">
           <div className="practice-setup-header">

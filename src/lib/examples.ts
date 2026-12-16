@@ -6,6 +6,7 @@ export interface ConceptExample {
   tldr: string;
   icon?: string;
   trapWarning?: string;
+  isCurated?: boolean;
 }
 
 // Curated high-impact analogies & everyday stories
@@ -95,51 +96,51 @@ export function getSimpleConceptExample(concept?: Knowledge, subjectId?: string)
 
   // Check direct key matches
   if (CURATED_EXAMPLES[concept.id]) {
-    return CURATED_EXAMPLES[concept.id];
+    return { ...CURATED_EXAMPLES[concept.id], isCurated: true };
   }
   if (CURATED_EXAMPLES[concept.chapterId]) {
-    return CURATED_EXAMPLES[concept.chapterId];
+    return { ...CURATED_EXAMPLES[concept.chapterId], isCurated: true };
   }
 
   // Check keyword matches
   if (titleLower.includes("deontology") || titleLower.includes("kant") || titleLower.includes("categorical imperative")) {
-    return CURATED_EXAMPLES["deontology"];
+    return { ...CURATED_EXAMPLES["deontology"], isCurated: true };
   }
   if (titleLower.includes("utilitarian") || titleLower.includes("vị lợi") || titleLower.includes("consequential")) {
-    return CURATED_EXAMPLES["utilitarianism"];
+    return { ...CURATED_EXAMPLES["utilitarianism"], isCurated: true };
   }
   if (titleLower.includes("strict liability") || titleLower.includes("trách nhiệm nghiêm ngặt")) {
-    return CURATED_EXAMPLES["strict-liability"];
+    return { ...CURATED_EXAMPLES["strict-liability"], isCurated: true };
   }
   if (titleLower.includes("whistleblow") || titleLower.includes("tố giác")) {
-    return CURATED_EXAMPLES["whistleblowing"];
+    return { ...CURATED_EXAMPLES["whistleblowing"], isCurated: true };
   }
   if (titleLower.includes("copyright") || titleLower.includes("patent") || titleLower.includes("sở hữu trí tuệ") || titleLower.includes("trade secret")) {
-    return CURATED_EXAMPLES["copyright-patent"];
+    return { ...CURATED_EXAMPLES["copyright-patent"], isCurated: true };
   }
   if (titleLower.includes("bias") || titleLower.includes("định kiến") || titleLower.includes("selection")) {
-    return CURATED_EXAMPLES["selection-bias"];
+    return { ...CURATED_EXAMPLES["selection-bias"], isCurated: true };
   }
   if (titleLower.includes("sản xuất") || titleLower.includes("vật chất") || titleLower.includes("lao động")) {
-    return CURATED_EXAMPLES["MLN111-CH01"];
+    return { ...CURATED_EXAMPLES["MLN111-CH01"], isCurated: true };
   }
   if (titleLower.includes("hàng hóa") || titleLower.includes("tiền tệ") || titleLower.includes("thị trường")) {
-    return CURATED_EXAMPLES["MLN111-CH02"];
+    return { ...CURATED_EXAMPLES["MLN111-CH02"], isCurated: true };
   }
   if (titleLower.includes("thặng dư") || titleLower.includes("tư bản") || titleLower.includes("tiền công")) {
-    return CURATED_EXAMPLES["MLN111-CH03"];
+    return { ...CURATED_EXAMPLES["MLN111-CH03"], isCurated: true };
   }
   if (titleLower.includes("chất") && titleLower.includes("lượng")) {
-    return CURATED_EXAMPLES["MLN122-CH02"];
+    return { ...CURATED_EXAMPLES["MLN122-CH02"], isCurated: true };
   }
   if (titleLower.includes("vật chất") || titleLower.includes("ý thức")) {
-    return CURATED_EXAMPLES["MLN122-CH01"];
+    return { ...CURATED_EXAMPLES["MLN122-CH01"], isCurated: true };
   }
   if (titleLower.includes("activity") || titleLower.includes("lifecycle") || titleLower.includes("fragment")) {
-    return CURATED_EXAMPLES["PRM393-CH01"];
+    return { ...CURATED_EXAMPLES["PRM393-CH01"], isCurated: true };
   }
   if (titleLower.includes("recycler") || titleLower.includes("list") || titleLower.includes("adapter")) {
-    return CURATED_EXAMPLES["PRM393-CH02"];
+    return { ...CURATED_EXAMPLES["PRM393-CH02"], isCurated: true };
   }
 
   // Dynamic contextual fallback example from concept summary
@@ -150,5 +151,6 @@ export function getSimpleConceptExample(concept?: Knowledge, subjectId?: string)
     story: `Tưởng tượng trong cuộc sống hàng ngày: Khi bạn áp dụng "${concept.title.split(" (")[0]}", bạn đang thực hiện quy tắc: ${firstSummary.replace(/^[•\-*]\s*/, "")}`,
     tldr: `Chìa khóa ghi nhớ: Gắn liền "${concept.title.split(" (")[0]}" với đúng định nghĩa thực tế trên.`,
     trapWarning: firstTrap ? `Lưu ý bẫy: ${firstTrap}` : undefined,
+    isCurated: false,
   };
 }
