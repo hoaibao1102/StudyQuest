@@ -1,5 +1,6 @@
 import { describe, expect, test } from "vitest";
-import { buildLessonSteps, highlightKeywords, allCheckpointsPassed, selectLessonKnowledge } from "./lesson";
+import { buildLessonSteps, highlightKeywords, allCheckpointsPassed, selectLessonKnowledge, extractKeyAnchors } from "./lesson";
+import { translateConceptSentence } from "./translate";
 import type { Knowledge, Question } from "../types";
 
 const knowledge: Knowledge[] = [{
@@ -43,5 +44,51 @@ describe("interactive lesson builder", () => {
   test("highlights meaningful terms without matching tiny words", () => {
     const parts = highlightKeywords("CurvedAnimation dùng AnimationController và bounceOut", ["CurvedAnimation","AnimationController","bounceOut","và"]);
     expect(parts.filter(p=>p.highlight).map(p=>p.text)).toEqual(["CurvedAnimation","AnimationController","bounceOut"]);
+  });
+
+  test("extracts Vietnamese milestones, quoted terms, and concise exam answers instead of broken single syllables", () => {
+    const vnrConcept: Knowledge = {
+      id: "VNR202-C5-02",
+      subjectId: "vnr202",
+      chapterId: "VNR202-C5",
+      title: "Đường lối đổi mới của Đại hội VI (1986)",
+      summary: [
+        "Trọng tâm là đổi mới cơ chế quản lý: xóa bỏ cơ chế tập trung quan liêu, bao cấp; phát triển kinh tế nhiều thành phần.",
+        'Các mốc sau Đại hội VI: Khoán 10 trong nông nghiệp (4/1988); Hội nghị Trung ương 6 khóa VI (3/1989) lần đầu dùng thuật ngữ "hệ thống chính trị".',
+      ],
+      traps: [],
+    };
+    const vnrQs: Question[] = [{
+      id: "Q-VNR",
+      subjectId: "vnr202",
+      chapterId: "VNR202-C5",
+      conceptId: "VNR202-C5-02",
+      type: "single",
+      requiredAnswers: 1,
+      question: "Đại hội VI xác định trọng tâm đổi mới là lĩnh vực nào?",
+      options: [
+        { id: "A", label: "A", text: "Đổi mới tư duy kinh tế" },
+        { id: "B", label: "B", text: "Tất cả các phương án trên" },
+      ],
+      correctAnswerIds: ["A"],
+      explanation: "",
+      trap: "",
+      difficulty: 2,
+      tags: [],
+      frequency: 3,
+      qualityStatus: "clean",
+    }];
+    const anchors = extractKeyAnchors(vnrConcept, vnrQs);
+    const texts = anchors.map(a => a.text);
+    expect(texts).not.toContain("đường");
+    expect(texts.some(t => t.includes("Đại hội VI"))).toBe(true);
+    expect(texts).toContain("Khoán 10");
+    expect(texts).toContain("hệ thống chính trị");
+    expect(texts).toContain("Đổi mới tư duy kinh tế");
+  });
+
+  test("does not duplicate Vietnamese sentences containing semicolons when translating", () => {
+    const vi = 'Các mốc sau Đại hội VI: Khoán 10 (4/1988); Hội nghị Trung ương 6 khóa VI (3/1989).';
+    expect(translateConceptSentence(vi)).toBe(vi);
   });
 });

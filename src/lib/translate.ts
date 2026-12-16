@@ -102,13 +102,22 @@ export function translateConceptSentence(sentence: string): string {
   // If sentence has multiple parts separated by semicolon
   if (trimmed.includes(";")) {
     const parts = trimmed.split(";").map((p) => p.trim()).filter(Boolean);
+    let anyTranslated = false;
     const translatedParts = parts.map((part) => {
       const pClean = part.endsWith(".") ? part : part + ".";
-      if (EXACT_SENTENCE_MAP[part]) return EXACT_SENTENCE_MAP[part];
-      if (EXACT_SENTENCE_MAP[pClean]) return EXACT_SENTENCE_MAP[pClean];
-      return translateGeneralEnglish(part);
+      if (EXACT_SENTENCE_MAP[part]) {
+        anyTranslated = true;
+        return EXACT_SENTENCE_MAP[part];
+      }
+      if (EXACT_SENTENCE_MAP[pClean]) {
+        anyTranslated = true;
+        return EXACT_SENTENCE_MAP[pClean];
+      }
+      const gen = translateGeneralEnglish(part);
+      if (gen !== part) anyTranslated = true;
+      return gen;
     });
-    return translatedParts.join(" • ");
+    return anyTranslated ? translatedParts.join(" • ") : trimmed;
   }
 
   return translateGeneralEnglish(trimmed);

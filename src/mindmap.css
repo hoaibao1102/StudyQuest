@@ -1492,13 +1492,106 @@
 }
 
 .mm-pop-chip {
-  padding: 3px 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
   border-radius: 999px;
-  font-size: 11px;
+  font-size: 11.5px;
   font-weight: 600;
   background: rgba(168, 85, 247, 0.14);
   border: 1px solid rgba(168, 85, 247, 0.35);
   color: #e9d5ff;
+}
+
+.mm-pop-chip.kind-milestone {
+  background: rgba(6, 182, 212, 0.14);
+  border-color: rgba(6, 182, 212, 0.38);
+  color: #a5f3fc;
+}
+
+.mm-pop-chip.kind-answer {
+  background: rgba(34, 197, 94, 0.13);
+  border-color: rgba(34, 197, 94, 0.36);
+  color: #bbf7d0;
+}
+
+/* Exam Radar (Câu hay ra thi) */
+.mm-pop-sec-label.radar {
+  color: #fb923c;
+}
+
+.mm-radar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mm-radar-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid #223354;
+  color: #e2e8f0;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.mm-radar-item:hover {
+  border-color: #fb923c;
+  background: rgba(251, 146, 60, 0.1);
+  color: #ffffff;
+  transform: translateX(2px);
+}
+
+.mm-radar-item.is-done {
+  border-color: rgba(34, 197, 94, 0.3);
+}
+
+.mm-radar-freq {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+  font-family: var(--font-game);
+  font-size: 10.5px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.mm-radar-freq.hot {
+  background: rgba(251, 146, 60, 0.2);
+  border: 1px solid rgba(251, 146, 60, 0.4);
+  color: #fdba74;
+}
+
+.mm-radar-text {
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.mm-radar-go {
+  display: inline-flex;
+  align-items: center;
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.mm-radar-item:hover .mm-radar-go {
+  color: #fb923c;
+}
+
+.mm-radar-go .done-ic {
+  color: #4ade80;
 }
 
 .mm-practice-full-btn {

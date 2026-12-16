@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import {
   AlertTriangle,
   BookOpen,
+  Calendar,
   CheckCircle2,
   ChevronDown,
   ChevronLeft,
@@ -9,6 +10,7 @@ import {
   Crosshair,
   Eye,
   EyeOff,
+  Flame,
   GitBranch,
   HelpCircle,
   Keyboard,
@@ -33,7 +35,7 @@ import {
   ZoomOut,
 } from "lucide-react";
 import type { Knowledge, SubjectData } from "../types";
-import { lessonKeywords } from "../lib/lesson";
+import { extractKeyAnchors, type KeyAnchor } from "../lib/lesson";
 import { getSimpleConceptExample } from "../lib/examples";
 import { gradeAnswer } from "../lib/quiz";
 import { sound } from "../lib/sound";
@@ -127,11 +129,11 @@ function smartLeafLabel(text: string, max = 40): string {
   return `${clean.trimEnd()}…`;
 }
 
-function getAllLeafKeys(item: Knowledge): string[] {
+function getAllLeafKeys(item: Knowledge, hasAnchorLeaf: boolean): string[] {
   const keys: string[] = [];
   item.summary.forEach((_, idx) => keys.push(`${item.id}:sum:${idx}`));
   item.traps.forEach((_, idx) => keys.push(`${item.id}:trap:${idx}`));
-  if (lessonKeywords(item).length > 0) keys.push(`${item.id}:kw`);
+  if (hasAnchorLeaf) keys.push(`${item.id}:kw`);
   return keys;
 }
 
@@ -229,6 +231,15 @@ export function ChapterMindmap({
     return map;
   }, [cleanQuestions]);
 
+  // Map conceptId -> smart key anchors (Mốc & Cụm từ ăn điểm)
+  const conceptAnchorsMap = useMemo(() => {
+    const map = new Map<string, KeyAnchor[]>();
+    for (const item of data.knowledge) {
+      map.set(item.id, extractKeyAnchors(item, conceptQuestionMap.get(item.id) ?? [], 6));
+    }
+    return map;
+  }, [data.knowledge, conceptQuestionMap]);
+
   // Per-chapter concept stats for chapter strip progress bars
   const chapterMetaMap = useMemo(() => {
     const map = new Map<string, { total: number; mastered: number }>();
@@ -254,7 +265,7 @@ export function ChapterMindmap({
         if (st !== masteryFilter) return false;
       }
       if (!normalizedQuery) return true;
-      const kws = lessonKeywords(item);
+      const anchors = conceptAnchorsMap.get(item.id) ?? [];
       const viTitle = translateConceptTitle(item.title).toLowerCase();
       return (
         item.title.toLowerCase().includes(normalizedQuery) ||
@@ -265,10 +276,10 @@ export function ChapterMindmap({
             translateConceptSentence(s).toLowerCase().includes(normalizedQuery)
         ) ||
         item.traps.some((t) => t.toLowerCase().includes(normalizedQuery)) ||
-        kws.some((w) => w.toLowerCase().includes(normalizedQuery))
+        anchors.some((a) => a.text.toLowerCase().includes(normalizedQuery))
       );
     });
-  }, [chapterConceptsAll, masteryFilter, masteryMap, normalizedQuery]);
+  }, [chapterConceptsAll, masteryFilter, masteryMap, normalizedQuery, conceptAnchorsMap]);
 
   // Trigger smooth CSS transition briefly for programmatic zoom/pan
   const triggerSmoothTransform = useCallback(() => {
@@ -739,7 +750,9 @@ export function ChapterMindmap({
   // Reveal or hide all leaves for active recall
   const toggleRevealAllLeaves = () => {
     sound.playClick();
-    const allKeys = visibleConcepts.flatMap(getAllLeafKeys);
+    const allKeys = visibleConcepts.flatMap((c) =>
+      getAllLeafKeys(c, (conceptAnchorsMap.get(c.id)?.length ?? 0) >= 2)
+    );
     const allRevealed = allKeys.length > 0 && allKeys.every((k) => revealedLeafKeys.has(k));
     if (allRevealed) {
       setRevealedLeafKeys(new Set());
@@ -829,7 +842,9 @@ export function ChapterMindmap({
           if (selectedTarget) {
             e.preventDefault();
             if (recallMode) {
-              const keys = getAllLeafKeys(selectedTarget.item);
+              const hasAnchor =
+                (conceptAnchorsMap.get(selectedTarget.item.id)?.length ?? 0) >= 2;
+              const keys = getAllLeafKeys(selectedTarget.item, hasAnchor);
               setRevealedLeafKeys((prev) => {
                 const next = new Set(prev);
                 const allShown = keys.every((k) => next.has(k));
@@ -889,6 +904,7 @@ export function ChapterMindmap({
     fitToView,
     zoomAtPoint,
     resetZoom100,
+    conceptAnchorsMap,
   ]);
 
   // Pointer drag handlers for smooth pan + background click-to-clear
@@ -967,9 +983,10 @@ export function ChapterMindmap({
 
   const renderBranch = (item: Knowledge, idx: number, side: "left" | "right") => {
     const isExpanded = expandedIds.has(item.id);
-    const keywords = lessonKeywords(item);
+    const anchors = conceptAnchorsMap.get(item.id) ?? [];
+    const showAnchorLeaf = anchors.length >= 2;
     const leafCount =
-      item.summary.length + item.traps.length + (keywords.length > 0 ? 1 : 0);
+      item.summary.length + item.traps.length + (showAnchorLeaf ? 1 : 0);
     const isConceptSelected = selectedTarget?.item.id === item.id;
     const isDimmed = Boolean(selectedTarget) && !isConceptSelected;
     const branchColor = BRANCH_COLORS[idx % BRANCH_COLORS.length];
@@ -1108,7 +1125,7 @@ export function ChapterMindmap({
                   );
                 })}
 
-                {keywords.length > 0 && (
+                {showAnchorLeaf && (
                   <div className={`mm-leaf-row is-${side}`}>
                     <div className="mm-connector-h leaf" />
                     <button
@@ -1125,14 +1142,14 @@ export function ChapterMindmap({
                       onClick={() => openDetail(item, "keywords", undefined, `${item.id}:kw`)}
                       title={
                         recallMode && !revealedLeafKeys.has(`${item.id}:kw`)
-                          ? "Bấm để lật từ khóa"
-                          : keywords.join(", ")
+                          ? "Bấm để lật mốc & cụm từ ăn điểm"
+                          : anchors.map((a) => a.text).join(" • ")
                       }
                     >
                       <Sparkles size={12} className="mm-leaf-icon" />
                       <span className="mm-leaf-text">
-                        {keywords.slice(0, 3).join(" • ")}
-                        {keywords.length > 3 ? ` (+${keywords.length - 3})` : ""}
+                        {anchors.slice(0, 3).map((a) => a.text).join(" • ")}
+                        {anchors.length > 3 ? ` (+${anchors.length - 3})` : ""}
                       </span>
                       {recallMode && !revealedLeafKeys.has(`${item.id}:kw`) && (
                         <span className="mm-recall-pill">Lật</span>
@@ -1720,18 +1737,35 @@ export function ChapterMindmap({
                 const { item, kind, focusIndex } = selectedTarget;
                 const viTitle = translateConceptTitle(item.title);
                 const hasViTitle = viTitle !== item.title;
-                const keywords = lessonKeywords(item);
+                const anchors = conceptAnchorsMap.get(item.id) ?? [];
                 const mastery = masteryMap[item.id];
                 const cQuestions = conceptQuestionMap.get(item.id) ?? [];
                 const cDone = cQuestions.filter((q) => doneIds.has(q.id)).length;
                 const example = getSimpleConceptExample(item, data.id);
                 const curPos = visibleConcepts.findIndex((c) => c.id === item.id);
 
-                // Detect if concept has English text that benefits from language toggle
+                // Top 3 highest-frequency exam questions for Exam Radar
+                const topExamQuestions = cQuestions
+                  .map((q, origIdx) => ({ q, origIdx }))
+                  .sort((a, b) => (b.q.frequency || 1) - (a.q.frequency || 1))
+                  .slice(0, 3);
+
+                // Detect if concept has English text that actually translates to Vietnamese
                 const hasTranslation =
                   hasViTitle ||
-                  item.summary.some((s) => translateConceptSentence(s) !== s) ||
+                  item.summary.some((s) => {
+                    const cleaned = stripMarkdown(s);
+                    return translateConceptSentence(cleaned) !== cleaned;
+                  }) ||
                   cQuestions.some((q) => translateQuestionPrompt(q.question) !== q.question);
+
+                const jumpToMiniQuiz = (origIdx: number) => {
+                  sound.playClick();
+                  setMiniQuizIdx(origIdx);
+                  setMiniSelected([]);
+                  setMiniChecked(false);
+                  setInspectorTab("quiz");
+                };
 
                 const activeQuizQ = cQuestions[miniQuizIdx];
                 const miniIsRight = activeQuizQ
@@ -1774,7 +1808,7 @@ export function ChapterMindmap({
                           {kind === "trap"
                             ? "BẪY ĐỀ THI"
                             : kind === "keywords"
-                              ? "TỪ KHÓA CỐT LÕI"
+                              ? "MỐC & CỤM TỪ ĂN ĐIỂM"
                               : kind === "summary"
                                 ? "CHI TIẾT KIẾN THỨC"
                                 : "KHÁI NIỆM"}
@@ -1961,17 +1995,76 @@ export function ChapterMindmap({
                           </div>
                         )}
 
-                        {keywords.length > 0 && (
+                        {anchors.length > 0 && (
                           <div className="mm-pop-section">
                             <div className="mm-pop-sec-label kw">
-                              <Sparkles size={12} /> Từ khóa cốt lõi
+                              <Sparkles size={12} /> Mốc &amp; cụm từ ăn điểm
                             </div>
                             <div className="mm-pop-keywords">
-                              {keywords.map((kw, idx) => (
-                                <span key={idx} className="mm-pop-chip">
-                                  {kw}
+                              {anchors.map((a, idx) => (
+                                <span
+                                  key={idx}
+                                  className={`mm-pop-chip kind-${a.kind}`}
+                                  title={
+                                    a.kind === "milestone"
+                                      ? "Mốc thời gian / sự kiện"
+                                      : a.kind === "answer"
+                                        ? "Cụm đáp án hay gặp trong đề"
+                                        : "Thuật ngữ trọng tâm"
+                                  }
+                                >
+                                  {a.kind === "milestone" ? (
+                                    <Calendar size={11} />
+                                  ) : a.kind === "answer" ? (
+                                    <Target size={11} />
+                                  ) : (
+                                    <Sparkles size={11} />
+                                  )}
+                                  <span>{a.text}</span>
                                 </span>
                               ))}
+                            </div>
+                          </div>
+                        )}
+
+                        {topExamQuestions.length > 0 && (
+                          <div className="mm-pop-section mm-exam-radar">
+                            <div className="mm-pop-sec-label radar">
+                              <Flame size={12} /> Câu hay ra thi ({cQuestions.length} câu)
+                            </div>
+                            <div className="mm-radar-list">
+                              {topExamQuestions.map(({ q, origIdx }) => {
+                                const isDone = doneIds.has(q.id);
+                                const prompt =
+                                  langMode === "vi"
+                                    ? translateQuestionPrompt(q.question)
+                                    : q.question;
+                                return (
+                                  <button
+                                    key={q.id}
+                                    type="button"
+                                    className={`mm-radar-item ${isDone ? "is-done" : ""}`}
+                                    onClick={() => jumpToMiniQuiz(origIdx)}
+                                    title="Bấm để làm thử ngay câu này"
+                                  >
+                                    <span
+                                      className={`mm-radar-freq ${
+                                        (q.frequency || 1) >= 2 ? "hot" : ""
+                                      }`}
+                                    >
+                                      {(q.frequency || 1) >= 2 ? `×${q.frequency}` : "Đề"}
+                                    </span>
+                                    <span className="mm-radar-text">{prompt}</span>
+                                    <span className="mm-radar-go">
+                                      {isDone ? (
+                                        <CheckCircle2 size={13} className="done-ic" />
+                                      ) : (
+                                        <ChevronRight size={14} />
+                                      )}
+                                    </span>
+                                  </button>
+                                );
+                              })}
                             </div>
                           </div>
                         )}
