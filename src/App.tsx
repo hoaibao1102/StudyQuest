@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Routes, Route, Link, useParams } from "react-router-dom";
+import { Routes, Route, Link, useLocation, useParams } from "react-router-dom";
 import {
+  ArrowRight,
   BookOpen,
   Bot,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
+  Clock,
   Compass,
   Flame,
   HelpCircle,
@@ -14,6 +16,7 @@ import {
   Languages,
   Layers,
   Lightbulb,
+  Moon,
   Network,
   RotateCcw,
   ScrollText,
@@ -23,6 +26,7 @@ import {
   Smartphone,
   Sparkles,
   Star,
+  Sun,
   Swords,
   Target,
   Trophy,
@@ -42,6 +46,13 @@ import {
   removeMistake,
   type MistakeEntry,
 } from "./lib/mistakes";
+import {
+  applyTheme,
+  loadLastStudySession,
+  loadTheme,
+  saveLastStudySession,
+  type ThemeMode,
+} from "./lib/theme";
 import { sound } from "./lib/sound";
 import { translateQuestionPrompt } from "./lib/translate";
 import { ChapterMindmap } from "./components/ChapterMindmap";
@@ -160,6 +171,7 @@ function Shell({
   hudTick?: number;
 }) {
   const [muted, setMuted] = useState(sound.isMuted());
+  const [theme, setTheme] = useState<ThemeMode>(loadTheme);
   const streakInfo = useMemo(() => loadStreak(), [hudTick]);
   const totalDone = useMemo(() => countAllDoneAcrossSubjects(), [hudTick]);
   const totalMistakes = useMemo(() => countAllMistakesAcrossSubjects(), [hudTick]);
@@ -167,6 +179,13 @@ function Shell({
   const handleToggleSound = () => {
     const isNowMuted = sound.toggleMute();
     setMuted(isNowMuted);
+  };
+
+  const handleToggleTheme = () => {
+    sound.playClick();
+    const next: ThemeMode = theme === "light" ? "dark" : "light";
+    setTheme(next);
+    applyTheme(next);
   };
 
   return (
@@ -178,7 +197,7 @@ function Shell({
             <span className="brand-crest-text">SQ</span>
           </div>
           <div className="brand-title">
-            <span className="brand-name">STUDYQUEST</span>
+            <span className="brand-name">StudyQuest</span>
             <small className="brand-tagline">
               <Sparkles size={10} /> LUYỆN THI THÔNG MINH
             </small>
@@ -192,7 +211,7 @@ function Shell({
           </Link>
 
           <div className="hud-badge streak-badge" title="Chuỗi ngày học tập liên tục">
-            <Flame size={16} className="pulse-flame" />
+            <Flame size={15} className="pulse-flame" />
             <span>{streakInfo.streak > 0 ? `${streakInfo.streak} ngày` : "Khởi đầu"}</span>
           </div>
 
@@ -210,12 +229,22 @@ function Shell({
 
           <button
             type="button"
-            className={`sound-toggle ${muted ? "muted" : "active"}`}
+            className="icon-toggle-btn theme-toggle"
+            onClick={handleToggleTheme}
+            title={theme === "light" ? "Chuyển sang giao diện Tối" : "Chuyển sang giao diện Sáng"}
+            aria-label={theme === "light" ? "Chuyển sang giao diện Tối" : "Chuyển sang giao diện Sáng"}
+          >
+            {theme === "light" ? <Moon size={16} /> : <Sun size={16} />}
+          </button>
+
+          <button
+            type="button"
+            className={`icon-toggle-btn sound-toggle ${muted ? "muted" : "active"}`}
             onClick={handleToggleSound}
             title={muted ? "Bật âm thanh" : "Tắt âm thanh"}
             aria-label={muted ? "Bật âm thanh" : "Tắt âm thanh"}
           >
-            {muted ? <VolumeX size={17} /> : <Volume2 size={17} />}
+            {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
           </button>
         </nav>
       </header>
@@ -227,23 +256,48 @@ function Shell({
           <p>
             StudyQuest • <ShieldCheck size={14} /> Sơ đồ tư duy • Phản xạ 10 giây • Học từ lỗi sai
           </p>
-          <small>Tập trung ghi nhớ dài hạn, đánh giá chuẩn ≥ 95% theo từng nhánh kiến thức</small>
+          <small>Thiết kế cho sự tập trung và hứng thú học mỗi ngày — đạt chuẩn ≥ 95% từng nhánh kiến thức</small>
         </div>
       </footer>
     </div>
   );
 }
 
+const TAB_LABELS: Record<StudyTab, string> = {
+  mindmap: "Học theo Sơ đồ",
+  practice: "Luyện đề",
+  "chapter-drill": "Ôn toàn chương",
+  mistakes: "Sổ lỗi sai",
+};
+
 function Dashboard() {
   const manifest = useManifest();
   const streakInfo = useMemo(() => loadStreak(), []);
   const allMistakes = useMemo(() => loadAllMistakes(), []);
+  const lastSession = useMemo(() => loadLastStudySession(), []);
   const totalQuestions = manifest.reduce((a, s) => a + s.stats.clean, 0);
   const totalDone = useMemo(() => countAllDoneAcrossSubjects(), []);
   const totalMistakes = useMemo(
     () => Object.values(allMistakes).reduce((sum, map) => sum + Object.keys(map || {}).length, 0),
     [allMistakes],
   );
+
+  const resumeSubject = useMemo(() => {
+    if (!manifest.length) return null;
+    if (lastSession) {
+      const found = manifest.find((m) => m.id === lastSession.subjectId);
+      if (found) return found;
+    }
+    return manifest[0];
+  }, [manifest, lastSession]);
+
+  const isResuming = Boolean(lastSession && resumeSubject && lastSession.subjectId === resumeSubject.id);
+  const resumeDone = resumeSubject ? loadDoneIds(resumeSubject.id).size : 0;
+  const resumePct =
+    resumeSubject && resumeSubject.stats.clean > 0
+      ? Math.min(100, Math.round((resumeDone / resumeSubject.stats.clean) * 100))
+      : 0;
+  const resumeMistakes = resumeSubject ? Object.keys(allMistakes[resumeSubject.id] || {}).length : 0;
 
   return (
     <Shell>
@@ -258,38 +312,99 @@ function Dashboard() {
             <em>vào học ngay.</em>
           </h1>
           <p>
-            Học lý thuyết trực quan qua Sơ đồ tư duy, phản xạ nhanh 10 giây/câu, luyện đề tự chọn và tự động gom lỗi
-            sai để ôn tập trung — không rườm rà, không khóa ải.
+            Học lý thuyết trực quan bằng Sơ đồ tư duy, luyện phản xạ 10 giây/câu và tự động gom lỗi sai để sửa ngay
+            không phải làm lại cả chương.
           </p>
           <div className="hero-actions">
             <a href="#subjects" onClick={() => sound.playClick()} className="btn primary glow-btn">
-              <Network size={18} /> Chọn môn học ngay
+              <Network size={18} /> Khám phá {manifest.length || 7} môn học
             </a>
             <div className="hero-streak-pill">
               <Flame size={16} />{" "}
-              <span>{streakInfo.streak > 0 ? `Streak ${streakInfo.streak} ngày` : "Bắt đầu chuỗi học mới"}</span>
+              <span>
+                {streakInfo.streak > 0
+                  ? `Streak ${streakInfo.streak} ngày liên tiếp`
+                  : `${totalDone.toLocaleString("vi")} câu đã luyện`}
+              </span>
             </div>
           </div>
         </div>
 
-        <div className="hero-orb-container">
-          <div className="orb">
-            <div className="orb-inner">
-              <Trophy size={44} className="orb-trophy" />
-              <div className="orb-level-badge">
-                <Zap size={13} /> {manifest.length || 7} MÔN HỌC
+        {/* Continue Learning / Quick Start Card */}
+        {resumeSubject && (
+          <div
+            className="continue-card"
+            style={{ "--accent": resumeSubject.color } as React.CSSProperties}
+          >
+            <div className="continue-card-top">
+              <span className="continue-eyebrow">
+                <Clock size={13} /> {isResuming ? "TIẾP TỤC HỌC NGAY" : "BẮT ĐẦU NHANH"}
+              </span>
+              {resumeMistakes > 0 && (
+                <span className="subject-mistake-chip">
+                  <ShieldAlert size={11} /> {resumeMistakes} lỗi cần ôn
+                </span>
+              )}
+            </div>
+
+            <div className="continue-subject-row">
+              <div className="continue-icon-box">
+                <SubjectIcon name={resumeSubject.icon} size={26} />
               </div>
-              <b>{totalDone.toLocaleString("vi")} câu đã luyện</b>
+              <div className="continue-subject-info">
+                <div className="continue-code">{resumeSubject.code}</div>
+                <div className="continue-name">{resumeSubject.name}</div>
+              </div>
+            </div>
+
+            <div className="continue-context-pill">
+              <Zap size={13} />
               <span>
-                {totalMistakes > 0
-                  ? `${totalMistakes} câu trong Sổ lỗi sai`
-                  : "Sổ lỗi sai đang sạch bóng ✓"}
+                {isResuming && lastSession
+                  ? `${TAB_LABELS[lastSession.tab]}${lastSession.chapterTitle ? ` • ${lastSession.chapterTitle}` : ""}`
+                  : `${resumeSubject.stats.chapters} chương • ${resumeSubject.stats.clean} câu hỏi chuẩn hóa`}
               </span>
             </div>
-            <div className="orb-ring ring-1" />
-            <div className="orb-ring ring-2" />
+
+            <div className="continue-progress">
+              <div className="continue-prog-head">
+                <span>Tiến độ môn này</span>
+                <b>
+                  {resumeDone}/{resumeSubject.stats.clean} câu ({resumePct}%)
+                </b>
+              </div>
+              <div className="subject-prog-track large">
+                <div className="subject-prog-fill" style={{ width: `${resumePct}%` }} />
+              </div>
+            </div>
+
+            <div className="continue-card-actions">
+              <Link
+                to={`/world/${resumeSubject.id}`}
+                state={
+                  isResuming && lastSession
+                    ? { tab: lastSession.tab, chapterId: lastSession.chapterId }
+                    : { tab: "mindmap" }
+                }
+                onClick={() => sound.playClick()}
+                className="btn primary continue-cta-btn"
+              >
+                <span>{isResuming ? "Tiếp tục chỗ đang học" : `Bắt đầu học ${resumeSubject.code}`}</span>
+                <ArrowRight size={17} />
+              </Link>
+              {totalMistakes > 0 && resumeMistakes > 0 && (
+                <Link
+                  to={`/world/${resumeSubject.id}`}
+                  state={{ tab: "mistakes" }}
+                  onClick={() => sound.playClick()}
+                  className="btn ghost continue-mistakes-btn"
+                >
+                  <ShieldAlert size={15} /> Sửa ngay {resumeMistakes} lỗi
+                </Link>
+              )}
+            </div>
           </div>
-        </div>
+        )}
       </section>
 
       <section id="subjects" className="worlds-section">
@@ -748,11 +863,15 @@ type StudyTab = "mindmap" | "practice" | "chapter-drill" | "mistakes";
 function StudyWorkspace({
   data,
   activeTab,
+  initialChapterId,
+  onChapterChange,
   onTabChange,
   onStatsChange,
 }: {
   data: SubjectData;
   activeTab: StudyTab;
+  initialChapterId?: string;
+  onChapterChange?: (chapterId: string, chapterTitle: string) => void;
   onTabChange: (tab: StudyTab) => void;
   onStatsChange: (stats: { doneCount: number; mistakeCount: number }) => void;
 }) {
@@ -1224,6 +1343,8 @@ function StudyWorkspace({
         <ChapterMindmap
           data={data}
           doneIds={doneIds}
+          initialChapterId={initialChapterId}
+          onChapterChange={onChapterChange}
           onQuestionDone={handleQuestionDone}
           onPracticeChapter={(chId) => {
             setChapterDrillId(chId);
@@ -1475,14 +1596,41 @@ function StudyWorkspace({
 
 function SubjectPage() {
   const { id } = useParams();
+  const location = useLocation();
+  const navState = (location.state as { tab?: StudyTab; chapterId?: string } | null) || null;
   const data = useSubject(id);
-  const [activeTab, setActiveTab] = useState<StudyTab>("mindmap");
+  const [activeTab, setActiveTab] = useState<StudyTab>(() => navState?.tab || "mindmap");
+  const [activeChapter, setActiveChapter] = useState<{ id?: string; title?: string }>({
+    id: navState?.chapterId,
+  });
   const [liveStats, setLiveStats] = useState({ doneCount: 0, mistakeCount: 0 });
   const [hudTick, setHudTick] = useState(0);
 
   useEffect(() => {
-    setActiveTab("mindmap");
-  }, [id]);
+    setActiveTab(navState?.tab || "mindmap");
+    setActiveChapter({ id: navState?.chapterId });
+  }, [id, navState?.tab, navState?.chapterId]);
+
+  useEffect(() => {
+    if (!data) return;
+    saveLastStudySession({
+      subjectId: data.id,
+      subjectCode: data.code,
+      subjectName: data.name,
+      subjectColor: data.color,
+      subjectIcon: data.icon,
+      tab: activeTab,
+      chapterId: activeChapter.id,
+      chapterTitle: activeChapter.title,
+      updatedAt: Date.now(),
+    });
+  }, [data, activeTab, activeChapter.id, activeChapter.title]);
+
+  const handleChapterChange = useCallback((chapterId: string, chapterTitle: string) => {
+    setActiveChapter((prev) =>
+      prev.id === chapterId && prev.title === chapterTitle ? prev : { id: chapterId, title: chapterTitle }
+    );
+  }, []);
 
   const handleStatsChange = useCallback((stats: { doneCount: number; mistakeCount: number }) => {
     setLiveStats((prev) => {
@@ -1553,6 +1701,8 @@ function SubjectPage() {
         key={data.id}
         data={data}
         activeTab={activeTab}
+        initialChapterId={navState?.chapterId}
+        onChapterChange={handleChapterChange}
         onTabChange={setActiveTab}
         onStatsChange={handleStatsChange}
       />

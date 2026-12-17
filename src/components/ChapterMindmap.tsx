@@ -145,19 +145,26 @@ function getAllLeafKeys(item: Knowledge, hasAnchorLeaf: boolean): string[] {
 export function ChapterMindmap({
   data,
   doneIds,
+  initialChapterId,
+  onChapterChange,
   onQuestionDone,
   onPracticeChapter,
   onPracticeConcept,
 }: {
   data: SubjectData;
   doneIds: Set<string>;
+  initialChapterId?: string;
+  onChapterChange?: (chapterId: string, chapterTitle: string) => void;
   onQuestionDone?: (id: string, correct: boolean, selectedIds?: string[]) => void;
   onPracticeChapter?: (chapterId: string) => void;
   onPracticeConcept?: (conceptId: string) => void;
 }) {
-  const [selectedChapterId, setSelectedChapterId] = useState<string>(
-    () => data.chapters[0]?.id ?? ""
-  );
+  const [selectedChapterId, setSelectedChapterId] = useState<string>(() => {
+    if (initialChapterId && data.chapters.some((c) => c.id === initialChapterId)) {
+      return initialChapterId;
+    }
+    return data.chapters[0]?.id ?? "";
+  });
   const [layoutMode, setLayoutMode] = useState<LayoutMode>(loadLayoutMode);
   const [focusMode, setFocusMode] = useState(true);
   const [expandedIds, setExpandedIds] = useState<Set<string>>(() => new Set());
@@ -627,7 +634,10 @@ export function ChapterMindmap({
 
   // Sync if subject data changes
   useEffect(() => {
-    const firstId = data.chapters[0]?.id ?? "";
+    const firstId =
+      initialChapterId && data.chapters.some((c) => c.id === initialChapterId)
+        ? initialChapterId
+        : (data.chapters[0]?.id ?? "");
     setSelectedChapterId(firstId);
     setExpandedIds(new Set());
     setMasteryMap(loadMasteryMap(data.id));
@@ -636,7 +646,12 @@ export function ChapterMindmap({
     setSearchQuery("");
     setRevealedLeafKeys(new Set());
     setSelectedTarget(null);
-  }, [data]);
+  }, [data, initialChapterId]);
+
+  useEffect(() => {
+    const ch = data.chapters.find((c) => c.id === selectedChapterId);
+    if (ch) onChapterChange?.(ch.id, ch.title);
+  }, [selectedChapterId, data.chapters, onChapterChange]);
 
   const handleConceptQuizRecordUpdated = useCallback(
     (record: ConceptQuizRecord) => {
