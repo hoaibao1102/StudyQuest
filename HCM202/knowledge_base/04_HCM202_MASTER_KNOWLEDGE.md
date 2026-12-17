@@ -119,6 +119,8 @@
 - Đảng cầm quyền (khái niệm có trong Di chúc): vừa là người lãnh đạo, vừa là người đầy tớ thật trung thành của nhân dân; phải chịu sự kiểm soát của nhân dân; "Đảng ta là đạo đức, là văn minh" (1960).
 - Nguyên tắc xây dựng Đảng: lấy chủ nghĩa Mác - Lênin "làm cốt"; tập trung dân chủ; tập thể lãnh đạo, cá nhân phụ trách; tự phê bình và phê bình (như rửa mặt hằng ngày); kỷ luật nghiêm minh, tự giác; thường xuyên tự chỉnh đốn về chính trị, tư tưởng, tổ chức; đoàn kết thống nhất ("như giữ gìn con ngươi của mắt mình").
 - Cán bộ: "cán bộ là gốc của mọi công việc", "muôn việc thành công hoặc thất bại đều do cán bộ tốt hoặc kém"; huấn luyện cán bộ là công việc gốc của Đảng.
+- Xây dựng Đảng về đạo đức là yêu cầu sống còn để Đảng luôn xứng đáng là lực lượng tiên phong, không bị tha hóa khi cầm quyền.
+- Dễ nhầm: Đảng Cộng sản Việt Nam mang bản chất giai cấp công nhân KHÔNG phụ thuộc vào tỷ lệ đảng viên xuất thân công nhân mà do nền tảng Mác - Lênin, mục tiêu, đường lối và nguyên tắc tổ chức của Đảng quy định.
 
 ## Nhà nước của dân, do dân, vì dân
 
@@ -167,16 +169,19 @@
 - Vai trò: vừa là mục tiêu, vừa là động lực; "văn hóa phải soi đường cho quốc dân đi"; văn hóa là một mặt trận, văn nghệ sĩ là chiến sĩ.
 - Ba tính chất: dân tộc, khoa học, đại chúng. Ba chức năng: bồi dưỡng tư tưởng đúng đắn và tình cảm cao đẹp; nâng cao dân trí; bồi dưỡng phẩm chất, phong cách, lối sống lành mạnh.
 - Năm điểm lớn xây dựng văn hóa dân tộc: tâm lý, luân lý, xã hội, chính trị, kinh tế. "Văn hóa phải sửa đổi được tham nhũng, lười biếng, phù hoa, xa xỉ".
+- Quan hệ giữa văn hóa với chính trị và kinh tế: kinh tế là cơ sở để xây dựng văn hóa, nhưng văn hóa tác động tích cực trở lại thúc đẩy kinh tế và soi đường cho quốc dân đi.
+- Dễ nhầm: Hồ Chí Minh nêu định nghĩa văn hóa lần đầu vào tháng 8/1943 (cuối tập "Nhật ký trong tù"), không phải năm 1945 hay 1951.
 
 ## Đạo đức
 
 **ID:** `HCM202-C6-02`
 
 - Đạo đức là gốc của người cách mạng: "Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân" (Sửa đổi lối làm việc, 1947). Đạo đức tạo nên sức mạnh, sức hấp dẫn của chủ nghĩa xã hội.
-- Chuẩn mực: trung với nước, hiếu với dân (quan trọng nhất); cần, kiệm, liêm, chính, chí công vô tư; thương yêu con người, sống có tình nghĩa; tinh thần quốc tế trong sáng.
+- Chuẩn mực: trung với nước, hiếu với dân (quan trọng nhất, bao trùm nhất); cần, kiệm, liêm, chính, chí công vô tư; thương yêu con người, sống có tình nghĩa; tinh thần quốc tế trong sáng.
 - Cần: lao động cần cù, có kế hoạch, sáng tạo, năng suất cao, tự lực cánh sinh. Kiệm: tiết kiệm, không xa xỉ. Liêm: trong sạch, không tham lam. Chính: thẳng thắn, đứng đắn. Cán bộ phải thực hành chữ LIÊM trước.
 - Ba nguyên tắc: nói đi đôi với làm, nêu gương ("một tấm gương sống có giá trị hơn một trăm bài diễn văn tuyên truyền"); xây đi đôi với chống; tu dưỡng đạo đức suốt đời ("đạo đức cách mạng không phải trên trời sa xuống").
 - Chủ nghĩa cá nhân là "vi trùng rất độc", "bệnh mẹ". Tác phẩm: "Đời sống mới" (1947), "Cần, kiệm, liêm, chính" (1949), "Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân" (1969).
+- Dễ nhầm: đạo đức truyền thống là "trung với vua, hiếu với cha mẹ", còn Hồ Chí Minh nâng lên tầm cách mạng thành "trung với nước, hiếu với dân".
 
 ## Con người
 
@@ -187,3 +192,4 @@
 - Chiến lược "trồng người": "Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người"; biện pháp quan trọng bậc nhất là giáo dục - đào tạo; xây dựng con người vừa "hồng" vừa "chuyên".
 - Phương pháp xây dựng con người: nêu gương, tu dưỡng (tu thân, chính tâm), giáo dục.
 - Thanh niên, trẻ em: "Tuổi trẻ là mùa xuân của xã hội"; "Trẻ em như búp trên cành"; sinh viên có "5 yêu" (Tổ quốc, nhân dân, chủ nghĩa xã hội, lao động, khoa học và kỷ luật). Di chúc: "Bồi dưỡng thế hệ cách mạng cho đời sau là một việc rất quan trọng và rất cần thiết".
+- Dễ nhầm: "hồng" là phẩm chất chính trị và đạo đức cách mạng, "chuyên" là trình độ chuyên môn, nghiệp vụ — phải kết hợp cả hai, trong đó đạo đức là gốc.

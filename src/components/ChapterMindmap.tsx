@@ -37,7 +37,11 @@ import {
 import type { Knowledge, SubjectData } from "../types";
 import { extractKeyAnchors, type KeyAnchor } from "../lib/lesson";
 import { getSimpleConceptExample } from "../lib/examples";
-import { gradeAnswer } from "../lib/quiz";
+import {
+  loadConceptQuizRecords,
+  saveConceptQuizRecord,
+  type ConceptQuizRecord,
+} from "../lib/mindmap-quiz";
 import { sound } from "../lib/sound";
 import {
   translateConceptSentence,
@@ -45,6 +49,7 @@ import {
   translateQuestionPrompt,
   type LanguageMode,
 } from "../lib/translate";
+import { MindmapQuickQuiz } from "./MindmapQuickQuiz";
 
 type SelectedTarget = {
   item: Knowledge;
@@ -146,7 +151,7 @@ export function ChapterMindmap({
 }: {
   data: SubjectData;
   doneIds: Set<string>;
-  onQuestionDone?: (id: string, correct: boolean) => void;
+  onQuestionDone?: (id: string, correct: boolean, selectedIds?: string[]) => void;
   onPracticeChapter?: (chapterId: string) => void;
   onPracticeConcept?: (conceptId: string) => void;
 }) {
@@ -194,9 +199,10 @@ export function ChapterMindmap({
 
   // Inspector selection & mini-quiz state
   const [selectedTarget, setSelectedTarget] = useState<SelectedTarget | null>(null);
-  const [miniQuizIdx, setMiniQuizIdx] = useState(0);
-  const [miniSelected, setMiniSelected] = useState<string[]>([]);
-  const [miniChecked, setMiniChecked] = useState(false);
+  const [miniJumpIdx, setMiniJumpIdx] = useState<number | null>(null);
+  const [conceptQuizRecords, setConceptQuizRecords] = useState<Record<string, ConceptQuizRecord>>(() =>
+    loadConceptQuizRecords(data.id)
+  );
 
   // Refs
   const canvasRef = useRef<HTMLDivElement | null>(null);
@@ -615,9 +621,7 @@ export function ChapterMindmap({
   // Reset mini-quiz when selected concept changes
   const selectedConceptId = selectedTarget?.item.id ?? "";
   useEffect(() => {
-    setMiniQuizIdx(0);
-    setMiniSelected([]);
-    setMiniChecked(false);
+    setMiniJumpIdx(null);
     setInspectorTab("knowledge");
   }, [selectedConceptId]);
 
@@ -627,11 +631,30 @@ export function ChapterMindmap({
     setSelectedChapterId(firstId);
     setExpandedIds(new Set());
     setMasteryMap(loadMasteryMap(data.id));
+    setConceptQuizRecords(loadConceptQuizRecords(data.id));
     setMasteryFilter("all");
     setSearchQuery("");
     setRevealedLeafKeys(new Set());
     setSelectedTarget(null);
   }, [data]);
+
+  const handleConceptQuizRecordUpdated = useCallback(
+    (record: ConceptQuizRecord) => {
+      const nextRecords = saveConceptQuizRecord(data.id, record);
+      setConceptQuizRecords(nextRecords);
+      setMasteryMap((prev) => {
+        const next = { ...prev };
+        if (record.passed) {
+          next[record.conceptId] = "mastered";
+        } else if (next[record.conceptId] !== "mastered") {
+          next[record.conceptId] = "review";
+        }
+        saveMasteryMap(data.id, next);
+        return next;
+      });
+    },
+    [data.id]
+  );
 
   const selectChapter = (chapterId: string) => {
     if (chapterId === selectedChapterId) return;
@@ -1761,44 +1784,17 @@ export function ChapterMindmap({
 
                 const jumpToMiniQuiz = (origIdx: number) => {
                   sound.playClick();
-                  setMiniQuizIdx(origIdx);
-                  setMiniSelected([]);
-                  setMiniChecked(false);
+                  setMiniJumpIdx(origIdx);
                   setInspectorTab("quiz");
                 };
 
-                const activeQuizQ = cQuestions[miniQuizIdx];
-                const miniIsRight = activeQuizQ
-                  ? gradeAnswer(miniSelected, activeQuizQ.correctAnswerIds)
-                  : false;
-
-                const toggleMiniOpt = (optId: string) => {
-                  if (!activeQuizQ || miniChecked) return;
-                  sound.playClick();
-                  setMiniSelected((prev) =>
-                    activeQuizQ.type === "single"
-                      ? [optId]
-                      : prev.includes(optId)
-                        ? prev.filter((x) => x !== optId)
-                        : [...prev, optId]
-                  );
-                };
-
-                const confirmMiniAnswer = () => {
-                  if (!activeQuizQ) return;
-                  setMiniChecked(true);
-                  if (miniIsRight) sound.playCorrect(1);
-                  else sound.playWrong();
-                  onQuestionDone?.(activeQuizQ.id, miniIsRight);
-                };
-
-                const stepMiniQuiz = (dir: -1 | 1) => {
-                  if (cQuestions.length <= 1) return;
-                  sound.playClick();
-                  setMiniQuizIdx((i) => (i + dir + cQuestions.length) % cQuestions.length);
-                  setMiniSelected([]);
-                  setMiniChecked(false);
-                };
+                const savedQuizRec = conceptQuizRecords[item.id];
+                const hasNextConcept = curPos !== -1 && curPos < visibleConcepts.length - 1;
+                const nextConceptItem = hasNextConcept ? visibleConcepts[curPos + 1] : undefined;
+                const hasNextChapter = selectedChapterIndex < data.chapters.length - 1;
+                const nextChapterItem = hasNextChapter
+                  ? data.chapters[selectedChapterIndex + 1]
+                  : undefined;
 
                 return (
                   <>
@@ -1917,13 +1913,27 @@ export function ChapterMindmap({
                         </button>
                         <button
                           type="button"
-                          className={`mm-ins-tab ${inspectorTab === "quiz" ? "active" : ""}`}
+                          className={`mm-ins-tab ${inspectorTab === "quiz" ? "active" : ""} ${
+                            savedQuizRec?.passed ? "passed" : ""
+                          }`}
                           onClick={() => {
                             sound.playClick();
                             setInspectorTab("quiz");
                           }}
                         >
-                          <HelpCircle size={13} /> Thử nhanh ({cDone}/{cQuestions.length})
+                          {savedQuizRec?.passed ? (
+                            <>
+                              <CheckCircle2 size={13} /> Thử nhanh • {savedQuizRec.accuracy}%
+                            </>
+                          ) : savedQuizRec ? (
+                            <>
+                              <HelpCircle size={13} /> Thử nhanh • {savedQuizRec.accuracy}%
+                            </>
+                          ) : (
+                            <>
+                              <HelpCircle size={13} /> Thử nhanh ({cDone}/{cQuestions.length})
+                            </>
+                          )}
                         </button>
                       </div>
                     )}
@@ -2084,165 +2094,50 @@ export function ChapterMindmap({
                         )}
                       </div>
                     ) : (
-                      /* Quick Mini-Quiz inside Inspector */
-                      <div className="mm-detail-scroll mm-miniquiz">
-                        {activeQuizQ && (() => {
-                          const translatedQ = translateQuestionPrompt(activeQuizQ.question);
-                          const hasQVi =
-                            translatedQ.trim().toLowerCase() !==
-                            activeQuizQ.question.trim().toLowerCase();
-                          const isDoneBefore = doneIds.has(activeQuizQ.id);
-
-                          return (
-                            <>
-                              <div className="mm-mq-meta">
-                                <span className="mm-mq-pill">
-                                  <Target size={11} /> Câu {miniQuizIdx + 1}/{cQuestions.length}
-                                </span>
-                                <span className="mm-mq-pill type">
-                                  {activeQuizQ.type === "multiple"
-                                    ? `Chọn ${activeQuizQ.requiredAnswers}`
-                                    : "Chọn 1"}
-                                </span>
-                                {isDoneBefore && (
-                                  <span className="mm-mq-pill done">
-                                    <CheckCircle2 size={11} /> Đã làm
-                                  </span>
-                                )}
-                                {cQuestions.length > 1 && (
-                                  <div className="mm-mq-nav">
-                                    <button
-                                      type="button"
-                                      className="mm-pop-step-btn"
-                                      onClick={() => stepMiniQuiz(-1)}
-                                      aria-label="Câu trước"
-                                    >
-                                      <ChevronLeft size={14} />
-                                    </button>
-                                    <button
-                                      type="button"
-                                      className="mm-pop-step-btn"
-                                      onClick={() => stepMiniQuiz(1)}
-                                      aria-label="Câu sau"
-                                    >
-                                      <ChevronRight size={14} />
-                                    </button>
-                                  </div>
-                                )}
-                              </div>
-
-                              <div className="mm-mq-question">
-                                {langMode === "vi" && hasQVi ? translatedQ : activeQuizQ.question}
-                              </div>
-                              {langMode === "bilingual" && hasQVi && (
-                                <div className="mm-mq-vi">{translatedQ}</div>
-                              )}
-
-                              <div className="mm-mq-options">
-                                {activeQuizQ.options.map((opt) => {
-                                  const sel = miniSelected.includes(opt.id);
-                                  const isAns = activeQuizQ.correctAnswerIds.includes(opt.id);
-                                  const ok = miniChecked && isAns;
-                                  const bad = miniChecked && sel && !isAns;
-                                  return (
-                                    <button
-                                      key={opt.id}
-                                      type="button"
-                                      disabled={miniChecked}
-                                      className={`mm-mq-opt ${sel ? "selected" : ""} ${
-                                        ok ? "correct" : ""
-                                      } ${bad ? "wrong" : ""}`}
-                                      onClick={() => toggleMiniOpt(opt.id)}
-                                    >
-                                      <span className="mm-mq-letter">{opt.id}</span>
-                                      <span className="mm-mq-opt-text">{opt.text}</span>
-                                    </button>
-                                  );
-                                })}
-                              </div>
-
-                              {miniChecked && (
-                                <div className={`mm-mq-feedback ${miniIsRight ? "ok" : "bad"}`}>
-                                  <div className="mm-mq-fb-head">
-                                    {miniIsRight ? (
-                                      <>
-                                        <CheckCircle2 size={15} /> Chính xác!
-                                      </>
-                                    ) : (
-                                      <>
-                                        <ShieldAlert size={15} /> Chưa đúng — Đáp án:{" "}
-                                        {activeQuizQ.correctAnswerIds.join(", ")}
-                                      </>
-                                    )}
-                                  </div>
-                                  {activeQuizQ.explanation && (
-                                    <p className="mm-mq-fb-exp">{activeQuizQ.explanation}</p>
-                                  )}
-                                  {activeQuizQ.trap && (
-                                    <p className="mm-mq-fb-trap">
-                                      <AlertTriangle size={12} /> {activeQuizQ.trap}
-                                    </p>
-                                  )}
-                                </div>
-                              )}
-
-                              <div className="mm-mq-actions">
-                                {!miniChecked ? (
-                                  <button
-                                    type="button"
-                                    className="btn primary mm-mq-submit"
-                                    disabled={
-                                      activeQuizQ.type === "single"
-                                        ? miniSelected.length !== 1
-                                        : miniSelected.length !== (activeQuizQ.requiredAnswers || 2)
-                                    }
-                                    onClick={confirmMiniAnswer}
-                                  >
-                                    <CheckCircle2 size={14} /> Kiểm tra đáp án
-                                  </button>
-                                ) : (
-                                  <>
-                                    <button
-                                      type="button"
-                                      className="btn ghost mm-mq-retry"
-                                      onClick={() => {
-                                        sound.playClick();
-                                        setMiniSelected([]);
-                                        setMiniChecked(false);
-                                      }}
-                                    >
-                                      <RotateCcw size={13} /> Thử lại
-                                    </button>
-                                    {cQuestions.length > 1 && (
-                                      <button
-                                        type="button"
-                                        className="btn primary mm-mq-next"
-                                        onClick={() => stepMiniQuiz(1)}
-                                      >
-                                        Câu tiếp <ChevronRight size={14} />
-                                      </button>
-                                    )}
-                                  </>
-                                )}
-                              </div>
-
-                              {onPracticeConcept && (
-                                <button
-                                  type="button"
-                                  className="mm-practice-full-btn subtle"
-                                  onClick={() => {
-                                    sound.playClick();
-                                    setIsFullscreen(false);
-                                    onPracticeConcept(item.id);
-                                  }}
-                                >
-                                  <Swords size={13} /> Mở Đấu trường toàn bộ ({cQuestions.length} câu)
-                                </button>
-                              )}
-                            </>
-                          );
-                        })()}
-                      </div>
+                      /* Upgraded Mini-Quiz with >= 95% Evaluation, Next-Branch Flow & 10s Speed Drill */
+                      <MindmapQuickQuiz
+                        key={item.id}
+                        concept={item}
+                        questions={cQuestions}
+                        doneIds={doneIds}
+                        langMode={langMode}
+                        savedRecord={savedQuizRec}
+                        hasNextConcept={hasNextConcept}
+                        nextConceptTitle={nextConceptItem?.title}
+                        hasNextChapter={hasNextChapter}
+                        nextChapterTitle={nextChapterItem?.title}
+                        initialJumpIdx={miniJumpIdx}
+                        onClearJumpIdx={() => setMiniJumpIdx(null)}
+                        onQuestionDone={onQuestionDone}
+                        onRecordUpdated={handleConceptQuizRecordUpdated}
+                        onGoNextConcept={() => {
+                          if (nextConceptItem) {
+                            openDetail(nextConceptItem, "concept");
+                          }
+                        }}
+                        onGoNextChapter={
+                          nextChapterItem
+                            ? () => {
+                                selectChapter(nextChapterItem.id);
+                                const firstNext = data.knowledge.find(
+                                  (k) => k.chapterId === nextChapterItem.id
+                                );
+                                if (firstNext) {
+                                  requestAnimationFrame(() => openDetail(firstNext, "concept"));
+                                }
+                              }
+                            : undefined
+                        }
+                        onReadTheory={() => setInspectorTab("knowledge")}
+                        onPracticeConcept={
+                          onPracticeConcept
+                            ? (cid) => {
+                                setIsFullscreen(false);
+                                onPracticeConcept(cid);
+                              }
+                            : undefined
+                        }
+                      />
                     )}
                   </>
                 );

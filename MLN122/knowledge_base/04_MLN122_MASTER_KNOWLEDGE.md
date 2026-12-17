@@ -81,10 +81,16 @@
 **Max exact frequency:** 4  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Tiền công thực tế là số lượng hàng hóa và dịch vụ mà người công nhân mua được bằng tiền công danh nghĩa.
-- Trình độ phát triển KTTT ở nước ta gồm nhiều cấp độ đan xen từ sản xuất hàng hóa nhỏ, KTTT sơ khai tới các yếu tố của KTTT hiện đại.
+- Hàng hóa có 2 thuộc tính: (1) Giá trị sử dụng (công dụng thỏa mãn nhu cầu con người, do lao động cụ thể tạo ra, là phạm trù vĩnh viễn); (2) Giá trị (hao phí lao động xã hội kết tinh trong hàng hóa, do lao động trừu tượng tạo ra, là phạm trù lịch sử).
+- Tính hai mặt của lao động sản xuất hàng hóa: Lao động cụ thể (tạo ra giá trị sử dụng, phản ánh phân công lao động xã hội) và Lao động trừu tượng (tạo ra giá trị hàng hóa, là cơ sở so sánh khi trao đổi).
 - Lượng giá trị của hàng hóa được đo lường bằng thời gian lao động xã hội cần thiết để sản xuất ra hàng hóa đó trong điều kiện sản xuất trung bình của xã hội.
+- Năng suất lao động tăng làm tăng số lượng sản phẩm trong 1 đơn vị thời gian và làm GIẢM lượng giá trị của 1 đơn vị hàng hóa (tổng giá trị không đổi). Ngược lại, tăng cường độ lao động làm tăng tổng giá trị nhưng lượng giá trị của 1 đơn vị hàng hóa KHÔNG ĐỔI.
+- Lao động giản đơn không cần qua đào tạo chuyên môn; lao động phức tạp là bội số của lao động giản đơn trong cùng một đơn vị thời gian.
 - Kinh tế thị trường là giai đoạn phát triển cao của kinh tế hàng hóa, xuất hiện và phát triển phổ biến lần đầu tiên trong xã hội tư bản chủ nghĩa.
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm tác động của tăng năng suất lao động (giá trị 1 sản phẩm GIẢM) với tăng cường độ lao động (giá trị 1 sản phẩm KHÔNG ĐỔI, tổng giá trị tăng).
+- Dễ nhầm: giá trị trao đổi chỉ là hình thức biểu hiện bên ngoài, còn nội dung bên trong là GIÁ TRỊ (lao động trừu tượng kết tinh).
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-642DF26F` (freq 4): Phương hướng cơ bản, lâu dài để tăng sản phẩm xã hội là gì?
@@ -104,10 +110,14 @@
 **Max exact frequency:** 3  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Sự phát triển lịch sử của các hình thái giá trị trao đổi trải qua 4 hình thái từ thấp đến cao: (1) Hình thái giá trị giản đơn hay ngẫu nhiên; (2) Hình thái giá trị đầy đủ hay mở rộng; (3) Hình thái giá trị chung; (4) Hình thái tiền tệ.
-- Tuần hoàn tư bản là sự vận động liên tục qua 3 giai đoạn gắn với 3 hình thái tư bản: Tư bản tiền tệ ($T$) $\rightarrow$ Tư bản sản xuất ($SX$) $\rightarrow$ Tư bản hàng hóa ($H'$).
-- Triết gia Cổ đại Hy Lạp Aristoteles là tác giả của quan điểm này.
-- Lịch sử phát triển giá trị trải qua 4 hình thái: Đơn giản $\rightarrow$ Mở rộng $\rightarrow$ Chung $\rightarrow$ Tiền tệ. Khi Vàng đóng vai trò vật ngang giá chung độc tôn thì hình thái tiền chính thức ra đời.
+- Sự phát triển lịch sử của các hình thái giá trị trải qua 4 hình thái từ thấp đến cao: (1) Hình thái giá trị giản đơn hay ngẫu nhiên; (2) Hình thái giá trị đầy đủ hay mở rộng; (3) Hình thái giá trị chung; (4) Hình thái tiền tệ (khi vàng trở thành vật ngang giá chung độc tôn).
+- Theo C. Mác, tiền tệ có 5 chức năng cơ bản: (1) Thước đo giá trị, (2) Phương tiện lưu thông, (3) Phương tiện cất trữ, (4) Phương tiện thanh toán, (5) Tiền tệ thế giới.
+- Chức năng Thước đo giá trị không nhất thiết cần tiền mặt thực tế (chỉ cần tiền tưởng tượng/quy ước), nhưng phải gắn với giá trị vàng; chức năng Phương tiện cất trữ và Tiền tệ thế giới đòi hỏi tiền đủ giá trị (tiền vàng hoặc tiền quy đổi ra vàng).
+- Lạm phát là tình trạng mức giá chung tăng liên tục trong một thời gian dài làm giảm sức mua thực tế của đồng tiền.
+- Triết gia Cổ đại Hy Lạp Aristoteles là người đầu tiên phân loại thương nghiệp và kinh doanh trong lịch sử tư tưởng kinh tế cổ đại.
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm chức năng Phương tiện lưu thông (tiền làm môi giới trao đổi ngay H–T–H, có thể dùng tiền giấy) với Phương tiện thanh toán (trả nợ, nộp thuế, mua bán chịu).
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-1989DE41` (freq 1): Những chức năng nào của tiền tệ đòi hỏi phải có tiền vàng?
@@ -127,10 +137,14 @@
 **Max exact frequency:** 4  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Quy luật giá trị là quy luật kinh tế căn bản của sản xuất và lưu thông hàng hóa, giữ vai trò tự động điều tiết phân bổ nguồn lực và giá cả trên thị trường.
-- Cạnh tranh nội bộ ngành dẫn tới hình thành Giá trị thị trường (giá trị xã hội) của hàng hóa.
-- Theo C. Mác, tiền tệ có 5 chức năng cơ bản: (1) Thước đo giá trị, (2) Phương tiện lưu thông, (3) Phương tiện cất trữ, (4) Phương tiện thanh toán, (5) Tiền tệ thế giới.
+- Quy luật giá trị là quy luật kinh tế căn bản của sản xuất và lưu thông hàng hóa: yêu cầu sản xuất và trao đổi dựa trên hao phí lao động xã hội cần thiết (ngang giá), với 3 tác động: điều tiết sản xuất và lưu thông; kích thích cải tiến kỹ thuật tăng năng suất; phân hóa giàu nghèo giữa người sản xuất.
+- Quy luật cung – cầu điều tiết quan hệ giữa sản xuất và tiêu dùng, làm giá cả thị trường xoay quanh giá trị hàng hóa (cung > cầu → giá < giá trị; cung < cầu → giá > giá trị).
+- Quy luật cạnh tranh gồm: cạnh tranh nội bộ ngành (hình thành giá trị thị trường của hàng hóa) và cạnh tranh giữa các ngành (hình thành tỷ suất lợi nhuận bình quân).
+- Quy luật lưu thông tiền tệ xác định lượng tiền cần thiết cho lưu thông tỷ lệ thuận với tổng giá cả hàng hóa và tỷ lệ nghịch với tốc độ lưu thông của tiền tệ.
 - Phân công lao động xã hội lần thứ ba xuất hiện ngành Thương nghiệp độc lập thực hiện vai trò lưu thông hàng hóa.
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm kết quả của cạnh tranh nội bộ ngành (hình thành GIÁ TRỊ THỊ TRƯỜNG) với cạnh tranh giữa các ngành (hình thành TỶ SUẤT LỢI NHUẬN BÌNH QUÂN).
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-CE349C14` (freq 3): Lĩnh vực nghiên cứu trọng tâm của chủ nghĩa trọng thương là gì?
@@ -150,7 +164,13 @@
 **Max exact frequency:** 3  
 
 ### Kiến thức cốt lõi rút từ nguồn
+- Thị trường có 4 nhóm chủ thể chính: (1) Người sản xuất (cung cấp hàng hóa/dịch vụ, mục tiêu tối đa hóa lợi nhuận và trách nhiệm xã hội); (2) Người tiêu dùng (mua hàng hóa thỏa mãn nhu cầu, định hướng sản xuất); (3) Các chủ thể trung gian (thương nhân, môi giới, ngân hàng kết nối sản xuất – tiêu dùng); (4) Nhà nước (quản lý vĩ mô, khắc phục khuyết tật thị trường).
+- Người tiêu dùng giữ vai trò định hướng sản xuất vì sức mua và nhu cầu của họ quyết định sản phẩm nào tồn tại được trên thị trường.
+- Nhà nước thực hiện chức năng quản lý nhà nước về kinh tế thông qua pháp luật, chính sách tài khóa, tiền tệ và các công cụ điều tiết vĩ mô.
 - Chức năng thực tiễn của Kinh tế chính trị Mác - Lênin giúp các chủ thể kinh tế và Nhà nước vận dụng đúng các quy luật kinh tế khách quan vào việc đề ra chính sách, kế hoạch và điều chỉnh hành vi nhằm thúc đẩy kinh tế - xã hội phát triển tiến bộ.
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm vai trò Nhà nước trong KTTT: Nhà nước KHÔNG làm thay thị trường mà kiến tạo môi trường pháp lý và khắc phục các khuyết tật của thị trường.
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-3ABFB3E4` (freq 3): Chức năng nào của kinh tế chính trị Mác - Lênin thể hiện sự vận dụng đúng các quy luật kinh tế khách quan thông qua điều chỉnh hành vi cá nhân hoặc các chính sách kinh tế sẽ góp phần thúc đẩy kinh tế - xã hội phát triển theo hướng tiến bộ?
@@ -189,10 +209,15 @@
 **Max exact frequency:** 3  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Tái sản xuất là quá trình sản xuất được lặp đi lặp lại và đổi mới, phục hồi không ngừng theo thời gian.
-- Đây là định nghĩa lợi nhuận của Paul A. Samuelson (nhà kinh tế học đoạt giải Nobel).
-- Công thức tổng quát biểu thị giá trị hàng hóa: $W = c + v + m$, trong đó $c$ là tư bản bất biến (giá trị cũ tái hiện), $v$ là tư bản khả biến, $m$ là giá trị thặng dư ($v+m$ là giá trị mới tạo ra).
-- - Tư bản bất biến $c = 100.000 + 5.000 = 105.000$ USD
+- Công thức tổng quát biểu thị giá trị hàng hóa: W = c + v + m, trong đó c là tư bản bất biến (máy móc, nguyên liệu — giá trị chỉ được bảo tồn và chuyển nguyên vẹn sang sản phẩm), v là tư bản khả biến (sức lao động — nguồn gốc trực tiếp tạo ra giá trị mới v + m), m là giá trị thặng dư.
+- Ngày lao động của công nhân chia làm 2 phần: thời gian lao động tất yếu (tạo ra giá trị ngang bằng v) và thời gian lao động thặng dư (tạo ra giá trị thặng dư m cho nhà tư bản).
+- Tỷ suất giá trị thặng dư m' = (m / v) × 100% phản ánh TRÌNH ĐỘ bóc lột; khối lượng giá trị thặng dư M = m' × V phản ánh QUY MÔ bóc lột.
+- Tuần hoàn tư bản vận động qua 3 giai đoạn gắn với 3 hình thái: Tư bản tiền tệ (T) → Tư bản sản xuất (SX) → Tư bản hàng hóa (H'); tái sản xuất là quá trình sản xuất lặp đi lặp lại không ngừng.
+- Bản chất của tư bản là giá trị mang lại giá trị thặng dư bằng cách bóc lột lao động không công của công nhân làm thuê (phản ánh quan hệ xã hội, không đơn thuần là tiền hay máy móc).
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm vai trò của c và v: chỉ tư bản khả biến (v) mới tạo ra giá trị thặng dư m; máy móc (c) dù hiện đại đến đâu cũng chỉ là điều kiện vật chất chứ không tự đẻ ra m.
+- Dễ nhầm m' (trình độ bóc lột, chia cho v) với tỷ suất lợi nhuận p' = m / (c + v) × 100% (mức doanh lợi của toàn bộ tư bản ứng trước).
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-323EED22` (freq 2): Để làm rõ vai trò của các bộ phận tư bản trong việc tạo ra giá trị thặng dư, tư bản được chia thành các bộ phận nào?
@@ -212,10 +237,14 @@
 **Max exact frequency:** 2  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Bản chất địa tô TBCN là phần giá trị thặng dư siêu ngạch còn lại sau khi trừ đi lợi nhuận bình quân mà nhà tư bản kinh doanh nông nghiệp phải nộp cho địa chủ.
-- Bản chất của khủng hoảng kinh tế trong CNTB là khủng hoảng "thừa" tương đối, có nguyên nhân sâu xa bắt nguồn từ mâu thuẫn cơ bản của CNTB (mâu thuẫn giữa trình độ xã hội hóa cao của LLSX với chế độ chiếm hữu tư nhân TBCN về TLSX).
 - C. Mác khẳng định: "Sản xuất giá trị thặng dư đó là quy luật tuyệt đối của phương thức sản xuất tư bản chủ nghĩa".
-- Phương pháp sản xuất giá trị thặng dư tuyệt đối là kéo dài ngày lao động vượt quá thời gian lao động tất yếu (làm kéo dài thời gian lao động thặng dư) trong điều kiện năng suất lao động không đổi.
+- Giá trị thặng dư tuyệt đối: thu được bằng cách kéo dài ngày lao động hoặc tăng cường độ lao động vượt quá thời gian lao động tất yếu, khi năng suất lao động xã hội không đổi (phổ biến ở giai đoạn đầu CNTB).
+- Giá trị thặng dư tương đối: thu được bằng cách rút ngắn thời gian lao động tất yếu nhờ tăng năng suất lao động XÃ HỘI (làm giảm giá trị tư liệu sinh hoạt → giảm giá trị sức lao động) trong khi độ dài ngày lao động không đổi.
+- Giá trị thặng dư siêu ngạch: phần giá trị thặng dư thu thêm nhờ áp dụng công nghệ mới làm tăng năng suất lao động CÁ BIỆT, khiến giá trị cá biệt thấp hơn giá trị xã hội. Đây là động lực trực tiếp mạnh nhất thúc đẩy cải tiến kỹ thuật và là hình thái biến tướng của giá trị thặng dư tương đối.
+- Bản chất của khủng hoảng kinh tế trong CNTB là khủng hoảng "thừa" tương đối, bắt nguồn từ mâu thuẫn cơ bản giữa tính chất xã hội hóa cao của LLSX với chế độ chiếm hữu tư nhân TBCN về TLSX.
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm giá trị thặng dư tương đối (tăng năng suất lao động XÃ HỘI, toàn giai cấp tư sản cùng hưởng) với giá trị thặng dư siêu ngạch (tăng năng suất lao động CÁ BIỆT, từng nhà tư bản riêng lẻ thu được tạm thời).
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-5D85DCCB` (freq 1): Những nhận xét dưới đây về phương pháp sản xuất giá trị thặng dư tuyệt đối, nhận xét nào là không đúng?
@@ -235,10 +264,15 @@
 **Max exact frequency:** 5  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Tư bản cố định (máy móc, nhà xưởng) chịu 2 loại hao mòn: Hao mòn hữu hình (sự mất mát về giá trị sử dụng do ma sát, vận hành hoặc thiên nhiên) và Hao mòn vô hình (sự mất giá do sự tăng năng suất lao động chế tạo máy móc mới).
-- Chủ nghĩa trọng nông (thế kỷ XVII - XVIII ở Pháp) chuyển trọng tâm nghiên cứu từ lĩnh vực lưu thông (của chủ nghĩa trọng thương) sang lĩnh vực sản xuất nông nghiệp, coi nông nghiệp là ngành duy nhất tạo ra sản phẩm thuần túy (của cải).
-- Tích lũy tư bản làm cấu tạo hữu cơ $c/v$ tăng lên, gây ra nạn thất nghiệp.
-- Tư bản cố định (máy móc, nhà xưởng) là phương tiện vật chất kỹ thuật quyết định để tăng năng suất lao động.
+- Tích lũy tư bản là quá trình tư bản hóa giá trị thặng dư (biến một phần giá trị thặng dư thành tư bản phụ thêm để mở rộng quy mô sản xuất). Hệ quả: làm tăng cấu tạo hữu cơ c/v, tăng tích tụ & tập trung tư bản, và gây ra nạn thất nghiệp tương đối.
+- Tích tụ tư bản là tăng quy mô tư bản cá biệt bằng cách tư bản hóa giá trị thặng dư (làm tăng quy mô tư bản XÃ HỘI); còn Tập trung tư bản là hợp nhất nhiều tư bản cá biệt có sẵn thành một tư bản lớn hơn (KHÔNG làm tăng tổng tư bản xã hội).
+- Tư bản cố định (máy móc, nhà xưởng) chuyển giá trị dần từng phần vào sản phẩm và chịu 2 loại hao mòn: Hao mòn hữu hình (vật lý, ma sát, thiên nhiên) và Hao mòn vô hình (mất giá do tiến bộ kỹ thuật, máy mới rẻ/hiệu quả hơn). Tư bản lưu động (nguyên liệu, nhiên liệu, sức lao động) chuyển toàn bộ giá trị 1 lần trong 1 chu kỳ.
+- Lợi nhuận (p) là hình thức biểu hiện bên ngoài của giá trị thặng dư (m) được quan niệm là con đẻ của toàn bộ tư bản ứng trước (k = c + v); tỷ suất lợi nhuận p' = m / (c + v) × 100% luôn nhỏ hơn m'.
+- Địa tô TBCN là phần giá trị thặng dư siêu ngạch còn lại sau khi trừ lợi nhuận bình quân mà nhà tư bản nông nghiệp nộp cho địa chủ (gồm địa tô chênh lệch I, II và địa tô tuyệt đối).
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm Tích tụ tư bản (tăng quy mô cả tư bản cá biệt lẫn xã hội) với Tập trung tư bản (chỉ tăng quy mô tư bản cá biệt, tổng tư bản xã hội không đổi).
+- Dễ nhầm phân loại c/v (căn cứ vào vai trò tạo ra m) với Tư bản cố định / Tư bản lưu động (căn cứ vào phương thức chuyển dịch giá trị sang sản phẩm).
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-F78B4BA8` (freq 1): Quy luật chung của tích luỹ tư bản là gì? Ý nào sau đây không đúng:
@@ -258,10 +292,14 @@
 **Max exact frequency:** 4  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Trong giai đoạn độc quyền phát sinh thêm các hình thức cạnh tranh: giữa độc quyền với ngoài độc quyền, giữa các độc quyền với nhau và trong nội bộ độc quyền.
-- Một trong những vai trò/tác động tích cực của độc quyền đối với nền kinh tế là tạo ra khả năng và động lực tập trung vốn đầu tư nghiên cứu khoa học - kỹ thuật.
-- Tư bản tài chính hình thành do sự thâm nhập, liên kết hơp nhất giữa tư bản độc quyền ngân hàng với tư bản độc quyền công nghiệp.
-- Trong nền kinh tế thế giới hiện đại, tích tụ và tập trung tư bản mang biểu hiện mới nổi bật là sự bùng nổ của các công ty độc quyền xuyên quốc gia (TNCs).
+- 5 đặc điểm kinh tế cơ bản của độc quyền trong CNTB (theo Lênin): (1) Tập trung sản xuất và các tổ chức độc quyền; (2) Tư bản tài chính và hệ thống tài phiệt chi phối; (3) Xuất khẩu tư bản trở nên phổ biến (thay cho xuất khẩu hàng hóa); (4) Phân chia thị trường thế giới giữa các tập đoàn độc quyền; (5) Phân chia lãnh thổ thế giới giữa các cường quốc đế quốc.
+- Tư bản tài chính hình thành do sự thâm nhập, liên kết hợp nhất giữa tư bản độc quyền ngân hàng với tư bản độc quyền công nghiệp; đầu sỏ tài chính thống trị bằng "chế độ tham dự".
+- Độc quyền sinh ra từ cạnh tranh tự do nhưng KHÔNG thủ tiêu cạnh tranh mà làm cạnh tranh gay gắt hơn với 3 loại mới: giữa độc quyền với ngoài độc quyền, giữa các độc quyền với nhau và trong nội bộ độc quyền.
+- Giá cả độc quyền = Chi phí sản xuất + Lợi nhuận độc quyền (bán cao khi bán, mua thấp khi mua), vẫn xoay quanh giá trị.
+- Tác động tích cực của độc quyền: tập trung nguồn lực tài chính lớn thúc đẩy nghiên cứu khoa học – kỹ thuật và nâng cao năng suất; biểu hiện mới hiện nay là sự bùng nổ các công ty xuyên quốc gia (TNCs).
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm: xuất khẩu hàng hóa là đặc trưng của giai đoạn cạnh tranh tự do, còn XUẤT KHẨU TƯ BẢN (đầu tư vốn trực tiếp/gián tiếp ra nước ngoài) là đặc trưng của giai đoạn độc quyền.
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-29FEE1C1` (freq 1): Cuộc khủng hoảng nào đã làm phá sản doanh nghiệp vừa và nhỏ, các doanh nghiệp lớn còn tồn tại dẫn tới hình thành các doanh nghiệp độc quyền đầu tiên?
@@ -396,10 +434,15 @@
 **Max exact frequency:** 4  
 
 ### Kiến thức cốt lõi rút từ nguồn
-- Nội dung kỹ thuật cốt lõi của Cách mạng công nghiệp 1.0 là sự chuyển biến từ lao động thủ công sang lao động sử dụng máy móc (cơ khí hóa sản xuất).
-- Cách mạng công nghiệp lần thứ hai (cuối TK XIX - đầu TK XX) tạo ra bước tiến nhảy vọt về giao thông vận tải (ô tô, máy bay) và thông tin liên lạc (điện thoại, điện báo).
-- Bản chất kỹ thuật của các cuộc cách mạng công nghiệp là sự phát triển nhảy vọt về tư liệu lao động (trực tiếp là công cụ lao động).
-- OECD là viết tắt của Organisation for Economic Co-operation and Development.
+- Bản chất kỹ thuật của các cuộc cách mạng công nghiệp là sự phát triển nhảy vọt về tư liệu lao động (trực tiếp là công cụ lao động) dựa trên đột phá khoa học – kỹ thuật.
+- CMCN 1.0 (giữa TK XVIII – giữa TK XIX, khởi phát ở Anh): chuyển từ lao động thủ công sang cơ khí hóa, gắn với động cơ hơi nước (James Watt). C. Mác khái quát 3 giai đoạn: hiệp tác giản đơn → công trường thủ công → đại công nghiệp cơ khí.
+- CMCN 2.0 (nửa cuối TK XIX – đầu TK XX): chuyển sang sản xuất hàng loạt bằng dây chuyền, gắn với điện năng, động cơ đốt trong, giao thông vận tải (ô tô, máy bay) và thông tin liên lạc (điện thoại, điện báo).
+- CMCN 3.0 (từ thập niên 1960): tự động hóa nhờ công nghệ thông tin, máy tính điện tử và Internet.
+- CMCN 4.0 (đầu TK XXI, thuật ngữ ra đời tại Đức 2011): kết nối vạn vật (IoT), trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), điện toán đám mây, công nghệ sinh học và vật liệu mới.
+- Kinh tế tri thức là nền kinh tế trong đó sản sinh, phổ cập và sử dụng tri thức giữ vai trò quyết định nhất đối với sự phát triển kinh tế; OECD viết tắt của Organisation for Economic Co-operation and Development.
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm đặc trưng kỹ thuật từng cuộc CMCN: 1.0 = hơi nước/cơ khí hóa; 2.0 = điện năng/sản xuất hàng loạt; 3.0 = máy tính/CNTT/tự động hóa; 4.0 = AI/IoT/Big Data liên kết số – vật lý – sinh học.
 
 ### Các câu hỏi tiêu biểu
 - `MLN122-Q-C43E2D5F` (freq 4): Khi nghiên cứu về cách mạng công nghiệp lần thứ nhất, C. Mác đã khái quát tính quy luật của các mạng công nghiệp qua các giai đoạn phát triển đó là gì?

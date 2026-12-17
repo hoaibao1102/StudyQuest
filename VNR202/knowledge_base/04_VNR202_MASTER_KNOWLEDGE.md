@@ -116,6 +116,7 @@
 - Chỉ thị Kháng chiến kiến quốc (25/11/1945) xác định nhiệm vụ trung tâm là củng cố, bảo vệ chính quyền và kẻ thù chính là thực dân Pháp. Khẩu hiệu là "Dân tộc trên hết, Tổ quốc trên hết". Chính sách đối ngoại là "ít kẻ thù hơn hết, nhiều bạn đồng minh hơn hết".
 - Ngày 23/9/1945 Pháp gây hấn ở Nam Bộ, cả nước hưởng ứng bằng phong trào Nam tiến. Từ 9/1945 đến 3/1946 ta hòa với Tưởng ("Hoa – Việt thân thiện"), chấp nhận cho tiêu tiền Trung Quốc và cung cấp một phần lương thực.
 - Sau Hiệp ước Trùng Khánh (28/2/1946), ta hòa với Pháp để đuổi Tưởng theo sách lược "hòa để tiến": ký Hiệp định Sơ bộ 6/3/1946 (Việt Nam là "quốc gia tự do", ngừng bắn ở Nam Bộ) và Tạm ước 14/9/1946. Hiến pháp đầu tiên được thông qua ngày 9/11/1946.
+- Dễ nhầm: 9/1945–3/1946 là HÒA VỚI TƯỞNG để đánh Pháp ở Nam Bộ; từ 3/1946 trở đi mới đổi sang HÒA VỚI PHÁP để đuổi quân Tưởng.
 
 ## Đường lối kháng chiến toàn quốc chống Pháp
 
@@ -126,16 +127,18 @@
 - Phương châm: kháng chiến toàn dân, toàn diện, lâu dài, tự lực cánh sinh. Toàn diện nghĩa là trên mọi mặt quân sự, chính trị, kinh tế, văn hóa, ngoại giao.
 - Tự lực cánh sinh nghĩa là phải tự cấp, tự túc về mọi mặt. Giai đoạn 1947–1949 ta kháng chiến chủ yếu dựa vào sức mình.
 - Triển vọng: kháng chiến lâu dài, gian khổ nhưng nhất định thắng lợi. Căn cứ địa kháng chiến là Việt Bắc.
+- Dễ nhầm: "Toàn dân" là mọi người dân tham gia (không phân biệt giai cấp, tôn giáo); còn "Toàn diện" là đánh trên mọi mặt trận (quân sự, chính trị, kinh tế, văn hóa, ngoại giao).
 
 ## Đẩy mạnh kháng chiến và Đại hội II (1951)
 
 **ID:** `VNR202-C3-03`
 
-- Chiến dịch Việt Bắc thu – đông 1947 đánh bại chiến lược "đánh nhanh thắng nhanh" của Pháp. Năm 1950 ta đặt quan hệ ngoại giao với Trung Quốc, Liên Xô và các nước Đông Âu.
+- Chiến dịch Việt Bắc thu – đông 1947 đánh bại chiến lược "đánh nhanh thắng nhanh" của Pháp. Chiến dịch Biên giới thu – đông 1950 giúp ta giành quyền chủ động trên chiến trường chính Bắc Bộ. Năm 1950 ta đặt quan hệ ngoại giao với Trung Quốc, Liên Xô và các nước Đông Âu.
 - Đại hội II (2/1951) họp ở Tuyên Quang và được gọi là "Đại hội kháng chiến thắng lợi". Đảng ở Việt Nam ra hoạt động công khai với tên Đảng Lao động Việt Nam; Lào và Campuchia lập đảng riêng. Trường Chinh làm Tổng Bí thư.
 - Chính cương xác định tính chất xã hội là dân chủ nhân dân, một phần thuộc địa và nửa phong kiến. Đối tượng là đế quốc xâm lược và phong kiến phản động; triển vọng là tiến tới chủ nghĩa xã hội qua ba giai đoạn.
 - Nhiệm vụ: đánh đuổi đế quốc, xóa bỏ tàn tích phong kiến, thực hiện người cày có ruộng, phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội.
 - Tháng 3/1951 thành lập liên minh nhân dân Việt – Lào – Campuchia.
+- Dễ nhầm: Việt Bắc 1947 phá sản kế hoạch "đánh nhanh thắng nhanh"; Biên giới 1950 mới là chiến dịch giúp ta giành quyền chủ động chiến lược trên chiến trường Bắc Bộ.
 
 ## Điện Biên Phủ và Hiệp định Genève 1954
 
@@ -146,6 +149,7 @@
 - Hội nghị Genève kéo dài 75 ngày, trưởng đoàn ta là Phạm Văn Đồng. Hiệp định công nhận các quyền dân tộc cơ bản (độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ) và lấy vĩ tuyến 17 làm giới tuyến tạm thời.
 - Kháng chiến kết thúc bằng giải pháp chính trị. Genève là thắng lợi ngoại giao lớn nhất của thời kỳ này. Điểm chung giữa Genève và Paris là đều cam kết tôn trọng các quyền dân tộc cơ bản của Việt Nam.
 - Nguyên nhân căn bản nhất của thắng lợi là Đảng lãnh đạo với đường lối kháng chiến đúng đắn.
+- Dễ nhầm: vĩ tuyến 17 chỉ là giới tuyến QUÂN SỰ TẠM THỜI, tuyệt đối không phải biên giới chính trị hay lãnh thổ chia cắt hai quốc gia.
 
 # C4 — Kháng chiến chống Mỹ, giải phóng miền Nam (1954–1975)
 
@@ -233,6 +237,7 @@
 - Đại hội đề ra ba chương trình kinh tế lớn: lương thực – thực phẩm, hàng tiêu dùng, hàng xuất khẩu.
 - Đổi mới không thay đổi mục tiêu chủ nghĩa xã hội mà làm cho mục tiêu đó được thực hiện có hiệu quả hơn.
 - Các mốc sau Đại hội VI: Khoán 10 trong nông nghiệp (4/1988); Hội nghị Trung ương 6 khóa VI (3/1989) lần đầu dùng thuật ngữ "hệ thống chính trị".
+- Dễ nhầm: Đại hội VI (1986) chỉ mới nêu đường lối đổi mới và 3 chương trình kinh tế lớn; khái niệm "Kinh tế thị trường định hướng XHCN" phải đến Đại hội IX (2001) mới được xác định là mô hình kinh tế tổng quát.
 
 ## Đại hội VII – VIII (1991–2001)
 
@@ -243,6 +248,7 @@
 - Đại hội VIII (1996) xác định đã hoàn thành chặng chuẩn bị tiền đề, chuyển sang đẩy mạnh công nghiệp hóa, hiện đại hóa. Công nghiệp hóa là sự nghiệp của toàn dân, lấy nguồn lực con người làm yếu tố cơ bản.
 - Nghị quyết Trung ương 2 khóa VIII coi giáo dục – đào tạo và khoa học – công nghệ là quốc sách hàng đầu. Trung ương 3 bàn về quyền làm chủ của nhân dân và chiến lược cán bộ. Trung ương 5 ra Nghị quyết 03, "tuyên ngôn văn hóa" (1998).
 - Bài học 10 năm đổi mới: kết hợp đổi mới kinh tế với đổi mới chính trị, lấy đổi mới kinh tế làm trọng tâm; xây dựng Đảng là nhiệm vụ then chốt.
+- Dễ nhầm: Cương lĩnh 1991 (Đại hội VII) có 6 đặc trưng; Cương lĩnh bổ sung 2011 (Đại hội XI) mở rộng thành 8 đặc trưng.
 
 ## Đại hội IX – X (2001–2011)
 

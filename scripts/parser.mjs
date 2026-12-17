@@ -67,15 +67,55 @@ export function countConcepts(questions, knowledge) {
   ]).size;
 }
 
+const SKIP_SECTION_RE =
+  /^(?:từ khóa phải nhớ|các cách đề từng hỏi|các dạng câu đã xuất hiện|các câu hỏi tiêu biểu|source exams|frequency|importance|quality note)(?:\s|$|:)/i;
+const TRAP_SECTION_RE = /^(?:bẫy|dễ nhầm)/i;
+const INLINE_TRAP_RE = /^(?:dễ nhầm|bẫy|lưu ý bẫy|nhiễu từng xuất hiện)(?:\s|$|:)/i;
+
 export function parseKnowledge(text, subject) {
   const ids = [...text.matchAll(/^\*\*ID:\*\*\s*`([^`]+)`/gm)];
-  return ids.map((m,i) => {
+  return ids.map((m, i) => {
     const headings = [...text.slice(0, m.index).matchAll(/^#{1,2}\s+(.+)$/gm)];
     const title = (headings.at(-1)?.[1] || m[1]).replace(/^Concept:\s*/i, "").trim();
-    const block = text.slice(m.index, ids[i+1]?.index ?? text.length);
-    const bullets = [...block.matchAll(/^- (.+)$/gm)].map(x=>x[1].trim()).filter(x=>!x.startsWith("`"));
+    const block = text.slice(m.index, ids[i + 1]?.index ?? text.length);
     const explicitChapter = block.match(/^\*\*Chapter:\*\*.*?`([^`]+)`/m)?.[1];
-    const inferredChapter = (m[1].match(/^[^-]+-C\d+/)||[`${subject.chapterPrefix}-C1`])[0];
-    return { id:m[1], subjectId:subject.id, chapterId:explicitChapter || inferredChapter, title, summary:bullets.slice(0,5), traps:bullets.filter(x=>/nhầm|trap|nhiễu/i.test(x)).slice(0,3) };
+    const inferredChapter = (m[1].match(/^[^-]+-C\d+/) || [`${subject.chapterPrefix}-C1`])[0];
+
+    const summary = [];
+    const traps = [];
+    let section = "summary";
+
+    for (const rawLine of block.split(/\r?\n/)) {
+      const line = rawLine.trim();
+      const headingMatch = line.match(/^#{2,3}\s+(.+)$/);
+      if (headingMatch) {
+        const hText = headingMatch[1].trim();
+        if (SKIP_SECTION_RE.test(hText)) section = "skip";
+        else if (TRAP_SECTION_RE.test(hText)) section = "trap";
+        else section = "summary";
+        continue;
+      }
+
+      if (section === "skip") continue;
+      const bulletMatch = line.match(/^- (.+)$/);
+      if (!bulletMatch) continue;
+      const content = bulletMatch[1].trim();
+      if (!content || content.startsWith("`")) continue;
+
+      if (section === "trap" || INLINE_TRAP_RE.test(content)) {
+        if (traps.length < 6) traps.push(content);
+      } else {
+        if (summary.length < 12) summary.push(content);
+      }
+    }
+
+    return {
+      id: m[1],
+      subjectId: subject.id,
+      chapterId: explicitChapter || inferredChapter,
+      title,
+      summary,
+      traps,
+    };
   });
 }

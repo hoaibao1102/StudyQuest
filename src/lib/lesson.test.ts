@@ -91,4 +91,28 @@ describe("interactive lesson builder", () => {
     const vi = 'Các mốc sau Đại hội VI: Khoán 10 (4/1988); Hội nghị Trung ương 6 khóa VI (3/1989).';
     expect(translateConceptSentence(vi)).toBe(vi);
   });
+
+  test("includes all concepts and all summary bullets without truncating at 4, while capping checkpoints at 5", () => {
+    const manyConcepts: Knowledge[] = Array.from({ length: 7 }, (_, i) => ({
+      id: `MLN122-C2-0${i + 1}`,
+      subjectId: "mln122",
+      chapterId: "MLN122-C2",
+      title: `Khái niệm ${i + 1}`,
+      summary: ["Ý 1", "Ý 2", "Ý 3", "Ý 4", "Ý 5", "Ý 6"],
+      traps: ["Bẫy mẫu"],
+    }));
+    const manyQuestions: Question[] = manyConcepts.map((c, i) => ({
+      ...questions[0],
+      id: `QM${i + 1}`,
+      subjectId: "mln122",
+      chapterId: "MLN122-C2",
+      conceptId: c.id,
+    }));
+    const steps = buildLessonSteps(manyConcepts, manyQuestions);
+    const conceptSteps = steps.filter((s) => s.type === "concept");
+    const checkpointSteps = steps.filter((s) => s.type === "checkpoint");
+    expect(conceptSteps).toHaveLength(7);
+    expect(conceptSteps[0].content).toHaveLength(6);
+    expect(checkpointSteps).toHaveLength(5);
+  });
 });

@@ -75,6 +75,7 @@
 - Điều kiện chủ quan: giai cấp công nhân phát triển về số lượng và chất lượng, có Đảng Cộng sản lãnh đạo (nhân tố quan trọng nhất), và liên minh với nông dân cùng các tầng lớp khác.
 - Quy luật chung ra đời Đảng là chủ nghĩa xã hội khoa học kết hợp với phong trào công nhân. Ở Việt Nam còn thêm phong trào yêu nước (tính đặc thù).
 - Phong trào công nhân châu Âu thế kỷ XIX thất bại vì "đơn độc", không liên minh với nông dân.
+- Dễ nhầm: nhân tố chủ quan quan trọng nhất quyết định thực hiện thắng lợi sứ mệnh lịch sử của giai cấp công nhân là ĐẢNG CỘNG SẢN lãnh đạo (không phải bản thân số lượng công nhân).
 
 ## Giai cấp công nhân hiện nay và ở Việt Nam
 
@@ -97,6 +98,7 @@
 - 6 đặc trưng bản chất: giải phóng con người (đặc trưng đầu tiên); nhân dân lao động làm chủ; kinh tế phát triển cao dựa trên công hữu; nhà nước kiểu mới; văn hóa giàu bản sắc; quan hệ bình đẳng, hữu nghị giữa các dân tộc.
 - Nguyên tắc phân phối: làm theo năng lực, hưởng theo lao động. "Hưởng theo nhu cầu" là của giai đoạn cộng sản.
 - Theo Lênin, mục đích cao cả của chủ nghĩa xã hội là xóa bỏ giai cấp, biến mọi người thành người lao động, tiêu diệt cơ sở của bóc lột.
+- Dễ nhầm: Chủ nghĩa xã hội chỉ là giai đoạn ĐẦU (giai đoạn thấp) của hình thái KT-XH cộng sản chủ nghĩa, KHÔNG phải một hình thái kinh tế - xã hội độc lập riêng biệt.
 
 ## Thời kỳ quá độ lên chủ nghĩa xã hội
 
@@ -106,6 +108,7 @@
 - Quá độ trực tiếp là từ tư bản phát triển lên (chưa từng xảy ra). Quá độ gián tiếp là từ tiền tư bản hoặc tư bản kém phát triển lên (Liên Xô, Việt Nam...), cần các "nhịp cầu nhỏ", "phương sách trung gian".
 - Đặc điểm: kinh tế nhiều thành phần (Nga thời Lênin có 5 thành phần), nhiều giai cấp, đấu tranh giai cấp trong điều kiện mới (giai cấp công nhân đã cầm quyền), tư tưởng vô sản và tư sản đan xen.
 - Thực chất: cải tạo cách mạng xã hội cũ và từng bước xây dựng cơ sở của chủ nghĩa xã hội.
+- Dễ nhầm: trong thời kỳ quá độ, kinh tế còn tồn tại NHIỀU thành phần (kể cả tư nhân, cá thể) đan xen nhau, chưa thể xóa bỏ ngay lập tức các thành phần phi XHCN.
 
 ## Quá độ lên chủ nghĩa xã hội ở Việt Nam
 
@@ -133,8 +136,11 @@
 **ID:** `MLN131-C4-02`
 
 - Phôi thai từ Công xã Pari (1871), chính thức xác lập từ Cách mạng Tháng Mười Nga (1917). Đây là nền dân chủ cao nhất về chất, phát triển từ thấp đến cao.
-- Bản chất chính trị: Đảng Cộng sản lãnh đạo duy nhất (nhất nguyên). Bản chất kinh tế: công hữu về tư liệu sản xuất chủ yếu, phân phối theo lao động. Bản chất tư tưởng - văn hóa: chủ nghĩa Mác - Lênin là chủ đạo, kế thừa tinh hoa dân tộc và nhân loại.
-- Nguyên tắc: không ngừng mở rộng dân chủ, thu hút người lao động tham gia quản lý. Điều kiện tiên quyết là vai trò lãnh đạo của Đảng.
+- Bản chất chính trị: Đảng Cộng sản lãnh đạo duy nhất (nhất nguyên chính trị), nhân dân lao động là chủ thể quyền lực nhà nước.
+- Bản chất kinh tế: dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu, thực hiện phân phối chủ yếu theo kết quả lao động.
+- Bản chất tư tưởng - văn hóa - xã hội: lấy chủ nghĩa Mác - Lênin làm hệ tư tưởng chủ đạo, kế thừa tinh hoa văn hóa dân tộc và nhân loại, kết hợp hài hòa lợi ích cá nhân – tập thể – xã hội.
+- Nguyên tắc: không ngừng mở rộng dân chủ, thu hút người lao động tham gia quản lý. Điều kiện tiên quyết là vai trò lãnh đạo của Đảng Cộng sản.
+- Dễ nhầm: dân chủ XHCN mang bản chất giai cấp công nhân nhưng có tính nhân dân rộng rãi và tính dân tộc sâu sắc, KHÔNG phải dân chủ đa nguyên đa đảng.
 
 ## Nhà nước xã hội chủ nghĩa
 
@@ -199,9 +205,11 @@
 
 **ID:** `MLN131-C6-02`
 
-- Đặc điểm: dân số chênh lệch giữa các tộc người; các dân tộc cư trú xen kẽ; dân tộc thiểu số sống ở địa bàn chiến lược; trình độ phát triển không đều; truyền thống đoàn kết; văn hóa đa dạng trong thống nhất.
-- Đại hội XII: vấn đề dân tộc và đoàn kết dân tộc có vị trí chiến lược. Nghị quyết về đại đoàn kết dân tộc ban hành tại Hội nghị Trung ương 7 khóa IX.
-- Chính sách: phát triển kinh tế hàng hóa ở vùng dân tộc thiểu số; ưu tiên hạ tầng, xóa đói giảm nghèo, y tế, giáo dục; giữ gìn bản sắc văn hóa; mục tiêu chung là "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh".
+- Việt Nam là quốc gia đa dân tộc gồm 54 dân tộc anh em (dân tộc Kinh chiếm đa số, 53 dân tộc thiểu số chiếm hơn 14% dân số).
+- 6 đặc điểm nổi bật: chênh lệch về số dân giữa các tộc người; các dân tộc cư trú xen kẽ nhau; dân tộc thiểu số phân bố chủ yếu ở địa bàn chiến lược quan trọng (biên giới, hải đảo, vùng sâu); trình độ phát triển kinh tế - xã hội không đồng đều; có truyền thống đoàn kết gắn bó lâu đời; mỗi dân tộc có bản sắc văn hóa riêng tạo nên sự thống nhất trong đa dạng.
+- Đại hội XII: vấn đề dân tộc và đoàn kết dân tộc có vị trí chiến lược cơ bản, lâu dài và cấp bách. Nghị quyết về đại đoàn kết dân tộc ban hành tại Hội nghị Trung ương 7 khóa IX.
+- Chính sách dân tộc toàn diện trên 5 lĩnh vực (chính trị, kinh tế, văn hóa, xã hội, an ninh – quốc phòng): phát triển kinh tế hàng hóa ở vùng dân tộc thiểu số, ưu tiên hạ tầng, xóa đói giảm nghèo, y tế, giáo dục, giữ gìn bản sắc văn hóa với mục tiêu chung "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh".
+- Dễ nhầm: các dân tộc ở Việt Nam KHÔNG cư trú biệt lập theo lãnh thổ riêng mà cư trú XEN KẼ, tạo điều kiện giao lưu nhưng cũng dễ bị thế lực thù địch lợi dụng chia rẽ.
 
 ## Tôn giáo theo chủ nghĩa Mác - Lênin
 

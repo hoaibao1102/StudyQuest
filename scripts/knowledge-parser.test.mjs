@@ -8,4 +8,37 @@ describe("knowledge parser", () => {
     expect(knowledge.chapterId).toBe("PRM393-CH-ANIMATION");
     expect(knowledge.title).toBe("CurvedAnimation and animation curves");
   });
+
+  test("keeps up to 12 theory bullets, separates traps cleanly, and skips metadata sections", () => {
+    const input = `## Hàng hóa và giá trị
+**ID:** \`MLN122-C2-01\`
+
+### Kiến thức cốt lõi rút từ nguồn
+- Ý 1 về giá trị sử dụng.
+- Ý 2 về giá trị trao đổi.
+- Ý 3 về lao động cụ thể.
+- Ý 4 về lao động trừu tượng.
+- Ý 5 về lượng giá trị hàng hóa.
+- Ý 6 về năng suất lao động.
+- Ý 7 về cường độ lao động.
+
+### Bẫy / điểm dễ nhầm
+- Dễ nhầm tăng năng suất với tăng cường độ lao động.
+- Dễ nhầm lao động cụ thể với lao động trừu tượng.
+
+### Từ khóa phải nhớ
+- hàng hóa, giá trị
+
+### Các câu hỏi tiêu biểu
+- Câu Q001 hỏi về giá trị thặng dư.`;
+
+    const [knowledge] = parseKnowledge(input, { id: "mln122", chapterPrefix: "MLN122" });
+    expect(knowledge.summary).toHaveLength(7);
+    expect(knowledge.traps).toEqual([
+      "Dễ nhầm tăng năng suất với tăng cường độ lao động.",
+      "Dễ nhầm lao động cụ thể với lao động trừu tượng.",
+    ]);
+    expect(knowledge.summary.some((s) => s.includes("hàng hóa, giá trị"))).toBe(false);
+    expect(knowledge.summary.some((s) => s.includes("Q001"))).toBe(false);
+  });
 });

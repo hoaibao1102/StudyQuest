@@ -25,28 +25,63 @@ export function selectLessonKnowledge(
 
 export function buildLessonSteps(knowledge: Knowledge[], questions: Question[]): LessonStep[] {
   if (!knowledge.length) return [];
-  const questionConceptIds = new Set(questions.map(question => question.conceptId));
-  const selected = selectLessonKnowledge(knowledge, questionConceptIds, 4);
+  const allConcepts = knowledge;
+  const maxCheckpoints = 5;
+
+  // Pick up to 5 evenly-distributed checkpoint questions across the chapter's concepts
+  const conceptQuestionPairs = allConcepts
+    .map((concept, index) => {
+      const candidates = questions
+        .filter((q) => q.conceptId === concept.id && q.qualityStatus === "clean" && q.correctAnswerIds.length > 0)
+        .sort((a, b) => (b.frequency || 1) - (a.frequency || 1));
+      return candidates.length > 0 ? { index, conceptId: concept.id, question: candidates[0] } : null;
+    })
+    .filter((item): item is { index: number; conceptId: string; question: Question } => item !== null);
+
+  const checkpointByConceptId = new Map<string, Question>();
+  if (conceptQuestionPairs.length <= maxCheckpoints) {
+    for (const pair of conceptQuestionPairs) {
+      checkpointByConceptId.set(pair.conceptId, pair.question);
+    }
+  } else {
+    for (let slot = 0; slot < maxCheckpoints; slot++) {
+      const pickIdx = Math.round((slot * (conceptQuestionPairs.length - 1)) / (maxCheckpoints - 1));
+      const pair = conceptQuestionPairs[pickIdx];
+      if (pair) checkpointByConceptId.set(pair.conceptId, pair.question);
+    }
+  }
+
+  const totalCheckpoints = checkpointByConceptId.size;
   const steps: LessonStep[] = [{
-    id: "intro", type: "intro", eyebrow: "NHIỆM VỤ MỚI",
-    title: `Giải mã ${selected.length} mảnh kiến thức`,
-    content: ["Mỗi mảnh kiến thức là một chìa khóa cho thử thách phía trước.", "Đọc lý thuyết kết hợp ví dụ minh họa trực quan để vượt checkpoint mở cổng chiến đấu."]
+    id: "intro",
+    type: "intro",
+    eyebrow: "NHIỆM VỤ MỚI",
+    title: `Giải mã trọn vẹn ${allConcepts.length} mảnh kiến thức`,
+    content: [
+      `Chương này gồm ${allConcepts.length} mục lý thuyết cốt lõi, kèm bẫy dễ nhầm và điểm hay ra thi.`,
+      totalCheckpoints > 0
+        ? `Hoàn thành ${totalCheckpoints} checkpoint nhanh để mở cổng chiến đấu ngay phía trước.`
+        : "Đọc kỹ các ý cốt lõi để sẵn sàng chinh phục thử thách trắc nghiệm.",
+    ],
   }];
-  selected.forEach((concept, index) => {
+
+  let checkpointOrder = 0;
+  allConcepts.forEach((concept, index) => {
     steps.push({
       id: `${concept.id}:concept`,
       type: "concept",
-      eyebrow: `MẢNH GHÉP ${index + 1}/${selected.length}`,
+      eyebrow: `MẢNH GHÉP ${index + 1}/${allConcepts.length}`,
       title: concept.title,
-      content: concept.summary.slice(0, 4),
+      content: concept.summary,
       concept,
     });
-    const question = questions.find(q => q.conceptId === concept.id && q.qualityStatus === "clean" && q.correctAnswerIds.length > 0);
+    const question = checkpointByConceptId.get(concept.id);
     if (question) {
+      checkpointOrder += 1;
       steps.push({
         id: `${concept.id}:checkpoint`,
         type: "checkpoint",
-        eyebrow: `CHECKPOINT ${index + 1}/${selected.length}`,
+        eyebrow: `CHECKPOINT ${checkpointOrder}/${totalCheckpoints}`,
         title: "Kiểm tra trí nhớ",
         content: [],
         concept,
@@ -55,6 +90,34 @@ export function buildLessonSteps(knowledge: Knowledge[], questions: Question[]):
     }
   });
   return steps;
+}
+
+export interface ExamTakeaway {
+  id: string;
+  question: string;
+  answer: string;
+  explanation: string;
+  frequency: number;
+}
+
+export function getExamTakeaways(conceptId: string, questions: Question[], limit = 3): ExamTakeaway[] {
+  return questions
+    .filter((q) => q.conceptId === conceptId && q.qualityStatus === "clean" && q.correctAnswerIds.length > 0)
+    .sort((a, b) => (b.frequency || 1) - (a.frequency || 1) || (b.explanation.length > 0 ? 1 : 0) - (a.explanation.length > 0 ? 1 : 0))
+    .slice(0, limit)
+    .map((q) => {
+      const answer = q.correctAnswerIds
+        .map((id) => q.options.find((o) => o.id === id)?.text)
+        .filter(Boolean)
+        .join(" / ");
+      return {
+        id: q.id,
+        question: q.question,
+        answer,
+        explanation: q.explanation,
+        frequency: q.frequency || 1,
+      };
+    });
 }
 
 export interface HighlightPart { text:string; highlight:boolean }
